@@ -9,6 +9,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { daysBetween } from "../engine/src/dates.js";
 import { MIN_GROUP, type Summary } from "../engine/src/stats.js";
+import { replayTokens } from "./replay.js";
 import { CATEGORIES, SAMPLE_SEED, SAMPLE_SIZE, SAMPLE_COLLAPSE_FROM } from "../scripts/lib/datasets.js";
 
 export const SITE_URLS = {
@@ -37,7 +38,17 @@ export interface SelectionFile { rules: { living: string; sample: string }; livi
 export interface Receipt { source: string; endpoint: string; url: string; fetchedAt: string; bodySha256: string }
 export interface ManifestFile { snapshotDate: string; startedAt: string; finishedAt: string; coingeckoCallsThisRun: number | null; responses: number; fingerprint: string; note: string; receipts: Receipt[] }
 
-export interface Inputs { lifecycle: LifecycleFile; events: EventFile; signals: SignalFile; thresholds: ThresholdFile; celebrities: CelebrityFile; matches: MatchFile; selection: SelectionFile; manifest: ManifestFile }
+export interface SurvivalFile {
+  asOf: string; method: string;
+  definitions: { leftLaunchStage: string; stillTrades: string; activelyTraded: string; notSupported: string };
+  thresholds: { window: number; tradesMinVolume: number; activeMinVolume: number };
+  population: { pumpFunCategory: number; withHistory: number; noHistory: number };
+  evidence: { bondingCurveDex: string; deepSampleTokens: number; withPoolOutsideBondingCurve: number; onlyBondingCurve: number };
+  horizons: { days: number; followed: number; trading: number; share: number | null; active: { followed: number; trading: number; share: number | null } }[];
+  curve: { day: number; followed: number; trades: number | null; active: number | null }[];
+}
+
+export interface Inputs { lifecycle: LifecycleFile; events: EventFile; signals: SignalFile; thresholds: ThresholdFile; celebrities: CelebrityFile; matches: MatchFile; selection: SelectionFile; manifest: ManifestFile; survival: SurvivalFile }
 
 /** The files the site publishes under /data/, relative to the repository root. */
 export const PUBLISHED_FILES: Record<string, string> = {
@@ -48,6 +59,7 @@ export const PUBLISHED_FILES: Record<string, string> = {
   "celebrity-coins.json": "data/celebrity-coins.json",
   "avoid-matches.json": "data/avoid-matches.json",
   "deep-selection.json": "data/deep-selection.json",
+  "results/pumpfun-survival.json": "data/results/pumpfun-survival.json",
   "snapshot-manifest.json": "data/snapshot-manifest.json",
 };
 
@@ -62,6 +74,7 @@ export function loadInputs(root: string): Inputs {
     matches: read("data/avoid-matches.json"),
     selection: read("data/deep-selection.json"),
     manifest: read("data/snapshot-manifest.json"),
+    survival: read("data/results/pumpfun-survival.json"),
   };
 }
 
@@ -151,7 +164,7 @@ function receiptIndex(manifest: ManifestFile) {
 
 // ---------- The summary ----------
 export function buildSummary(inp: Inputs) {
-  const { lifecycle: lc, events: ev, signals: sg, thresholds: th, celebrities: cc, matches, selection, manifest } = inp;
+  const { lifecycle: lc, events: ev, signals: sg, thresholds: th, celebrities: cc, matches, selection, manifest, survival } = inp;
   const { chartOf, avoidOf } = receiptIndex(manifest);
   const receipts: Record<string, Receipt> = {};
   const keepReceipt = (r: Receipt | undefined) => { if (!r) return null; const k = r.bodySha256.slice(0, 12); receipts[k] = r; return k; };
@@ -255,6 +268,8 @@ export function buildSummary(inp: Inputs) {
     asOf: lc.asOf,
     headline: { tokens: lc.withHistory, title: `What happens to Solana meme tokens: ${countText(lc.withHistory)} tokens, measured.` },
     lifecycle, events, signals, celebrities, celebSummary, method, receipts,
+    survival,
+    replay: replayTokens(inp),
     links: { sentinel: SITE_URLS.sentinelHome, repo: "https://github.com/Chadjective/long-tail-ledger", sentinelRepo: "https://github.com/Chadjective/avoid-sentinel", coingeckoApi: "https://www.coingecko.com/en/api", avoid: "https://avoid.net" },
   };
   return { ...base, findings: findings(base) };

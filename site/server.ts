@@ -1,13 +1,21 @@
 /**
- * Long Tail Ledger website: serves the static pages in site/web/ and the
- * published study results under /data/. It reads only the committed result
- * files; it never creates a CoinGecko client and needs no API key.
+ * Long Tail Ledger website: serves the static pages in site/web/, the
+ * published study results under /data/, CSV downloads of the derived results,
+ * and token replay pages.
  *
- *   npm start            (PORT, default 3000)
+ *   npm start            (PORT, default 3000; COINGECKO_PRO_API_KEY for replay pages only)
+ *
+ * Everything except replay reads only committed result files. Replay fetches a
+ * token's price and holder history from CoinGecko at request time, keeps it in
+ * memory for at most six hours and never writes it to disk. Without a key the
+ * replay pages say live data is not configured and the rest of the site works.
  *
  * Routes:
  *   /data/summary.json          figures the pages show, derived at startup (site/summary.ts)
  *   /data/results/*.json, /data/thresholds.json, ...   the study files, as committed
+ *   /data/csv/*.csv             derived results as CSV, attribution first
+ *   /api/replay                 replay token list and whether live data is configured
+ *   /api/replay/<coingecko id>  one token's replay (CoinGecko + AVOID.NET, with receipts)
  *   /api/health                 status
  *   everything else             the static site
  */
@@ -18,6 +26,12 @@ import { createHash } from "node:crypto";
 import { extname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildSummary, loadInputs, PUBLISHED_FILES } from "./summary.js";
+import { buildCsvs } from "./csv.js";
+import { Replay, committedEvents } from "./replay.js";
+import { CoinGecko } from "../engine/src/coingecko.js";
+import { AvoidClient } from "../engine/src/avoid.js";
+import { loadConfig } from "../engine/src/config.js";
+import { HttpError } from "../engine/src/http.js";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const PUBLIC_DIR = fileURLToPath(new URL("./web/", import.meta.url));
@@ -29,20 +43,36 @@ interface Asset { body: Buffer; gz: Buffer; type: string; etag: string }
 const asset = (body: Buffer, type: string): Asset => ({ body, gz: gzipSync(body), type, etag: `"${createHash("sha256").update(body).digest("hex").slice(0, 16)}"` });
 
 // Everything is built once at startup: the results do not change while the server runs.
-const summary = buildSummary(loadInputs(ROOT));
+const inputs = loadInputs(ROOT);
+const summary = buildSummary(inputs);
 const data = new Map<string, Asset>();
 data.set("summary.json", asset(Buffer.from(JSON.stringify(summary)), TYPES[".json"]!));
 for (const [path, rel] of Object.entries(PUBLISHED_FILES)) data.set(path, asset(readFileSync(join(ROOT, rel)), TYPES[".json"]!));
+const csvs = buildCsvs(summary);
+for (const f of csvs) data.set(`csv/${f.name}`, asset(Buffer.from(f.body), "text/csv; charset=utf-8"));
+
+// ---- Replay: the only part that calls CoinGecko, and only with a key. ----
+const config = loadConfig({ cwd: ROOT });
+const apiKey = config.coingeckoApiKey || (process.env.CG_KEY_FROM_PROXY === "1" ? "injected-by-proxy" : "");
+const replay = apiKey
+  ? new Replay(summary.replay, new CoinGecko({ apiKey, baseUrl: config.coingeckoBaseUrl, perMinute: 100 }), new AvoidClient({ baseUrl: config.avoidApiBase }), committedEvents(ROOT, inputs.manifest))
+  : null;
+if (replay) setInterval(() => replay.sweep(), 600_000).unref();
 
 // ---- A light per-IP limit; nothing here is expensive, it only stops floods. ----
-const hits = new Map<string, number[]>();
-function allowed(ip: string, perMinute: number): boolean {
-  const now = Date.now();
-  const recent = (hits.get(ip) ?? []).filter((t) => now - t < 60_000);
-  if (recent.length >= perMinute) { hits.set(ip, recent); return false; }
-  recent.push(now); hits.set(ip, recent); return true;
+function limiter(windowMs: number) {
+  const hits = new Map<string, number[]>();
+  setInterval(() => { const now = Date.now(); for (const [ip, t] of hits) if (!t.some((x) => now - x < windowMs)) hits.delete(ip); }, 300_000).unref();
+  return (ip: string, max: number): boolean => {
+    const now = Date.now();
+    const recent = (hits.get(ip) ?? []).filter((t) => now - t < windowMs);
+    if (recent.length >= max) { hits.set(ip, recent); return false; }
+    recent.push(now); hits.set(ip, recent); return true;
+  };
 }
-setInterval(() => { const now = Date.now(); for (const [ip, t] of hits) if (!t.some((x) => now - x < 60_000)) hits.delete(ip); }, 300_000).unref();
+const allowed = limiter(60_000);
+/** Replay pages can cost CoinGecko calls, so each visitor gets a smaller hourly allowance. */
+const replayAllowed = limiter(3_600_000);
 
 const clientIp = (req: IncomingMessage) => String(req.headers["x-forwarded-for"] ?? req.socket.remoteAddress ?? "?").split(",")[0]!.trim();
 
@@ -69,17 +99,29 @@ function serveStatic(req: IncomingMessage, res: ServerResponse, path: string) {
   sendAsset(req, res, a, extname(file) === ".html" ? "no-cache" : "public, max-age=3600");
 }
 
-function handle(req: IncomingMessage, res: ServerResponse) {
+async function handle(req: IncomingMessage, res: ServerResponse) {
   if (req.method !== "GET" && req.method !== "HEAD") return sendJson(res, 405, { error: "GET only" });
   if (!allowed(clientIp(req), 300)) return sendJson(res, 429, { error: "Too many requests. Try again in a minute." });
   let url: URL;
   try { url = new URL(req.url ?? "/", "http://local"); } catch { return sendJson(res, 400, { error: "Bad request" }); }
   const p = url.pathname;
 
-  if (p === "/api/health") return sendJson(res, 200, { ok: true, asOf: summary.asOf, snapshotFingerprint: summary.method.snapshot.fingerprint, files: summary.method.files });
+  if (p === "/api/health") return sendJson(res, 200, { ok: true, asOf: summary.asOf, snapshotFingerprint: summary.method.snapshot.fingerprint, files: summary.method.files, liveData: !!replay });
+  if (p === "/api/replay") return sendJson(res, 200, { configured: !!replay, tokens: summary.replay }, { "cache-control": "public, max-age=300" });
+  const rp = p.match(/^\/api\/replay\/([a-z0-9-]{1,80})$/);
+  if (rp) {
+    const id = rp[1]!;
+    if (!summary.replay.some((t) => t.id === id)) return sendJson(res, 404, { error: "No replay for that token." });
+    if (!replay) return sendJson(res, 503, { error: "Live data not configured.", configured: false });
+    if (!replayAllowed(clientIp(req), 60)) return sendJson(res, 429, { error: "Too many replays this hour. Try again later." });
+    const r = await replay.get(id);
+    return sendJson(res, 200, r, { "cache-control": "private, max-age=600" });
+  }
+  if (p === "/data/csv/") return sendJson(res, 200, csvs.map((f) => ({ file: `/data/csv/${f.name}`, title: f.title })));
   if (p.startsWith("/data/")) {
     const a = data.get(p.slice("/data/".length));
-    if (!a) return sendJson(res, 404, { error: "No such data file.", files: ["/data/summary.json", ...summary.method.files] });
+    if (!a) return sendJson(res, 404, { error: "No such data file.", files: ["/data/summary.json", ...summary.method.files, ...csvs.map((f) => `/data/csv/${f.name}`)] });
+    if (p.endsWith(".csv")) res.setHeader("content-disposition", `attachment; filename="long-tail-ledger-${p.split("/").pop()}"`);
     return sendAsset(req, res, a, "public, max-age=3600");
   }
   if (p.startsWith("/api/")) return sendJson(res, 404, { error: "Not found" });
@@ -87,6 +129,8 @@ function handle(req: IncomingMessage, res: ServerResponse) {
 }
 
 createServer((req, res) => {
-  try { handle(req, res); }
-  catch (err) { console.error("request failed:", req.url, err); if (!res.headersSent) sendJson(res, 500, { error: "Server error" }); }
-}).listen(port, () => console.log(`Long Tail Ledger listening on ${port}; results as of ${summary.asOf}; ${summary.lifecycle.withHistory} tokens`));
+  handle(req, res).catch((err) => {
+    console.error("request failed:", req.url, err instanceof HttpError ? `${err.status} ${err.url}` : err);
+    if (!res.headersSent) sendJson(res, 502, { error: "Data source error. Try again shortly." });
+  });
+}).listen(port, () => console.log(`Long Tail Ledger listening on ${port}; results as of ${summary.asOf}; ${summary.lifecycle.withHistory} tokens; replay ${replay ? "on" : "off (no CoinGecko key)"}`));

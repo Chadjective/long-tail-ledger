@@ -3,29 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Long Tail Ledger</title>
+<title>Long Tail Ledger · AVOID.NET</title>
 <meta name="description" content="What happens to Solana meme tokens after launch, measured from CoinGecko price history, with AVOID.NET's dated events and the warning signs that came before collapses.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='4' y='6' width='5' height='20' rx='1.5' fill='%23d9480f'/><rect x='12' y='14' width='5' height='12' rx='1.5' fill='%23d9480f'/><rect x='20' y='20' width='5' height='6' rx='1.5' fill='%23d9480f'/></svg>">
-<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230a0a0a'/><rect x='6' y='8' width='5' height='18' fill='%23f4f4f5'/><rect x='14' y='15' width='5' height='11' fill='%23a1a1aa'/><rect x='22' y='21' width='5' height='5' fill='%23f87171'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/avoid-theme.css">
+<link rel="stylesheet" href="/ledger.css">
+<script src="/avoid-theme.js"></script>
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="#/"><span class="dot"></span>Long Tail Ledger</a>
-  <nav>
+<header class="av-header"><div class="av-header-inner">
+  <a class="av-brand" href="#/"><span class="av-wordmark">AVOID.NET</span><span class="av-slash">/</span><span class="av-product">LONG TAIL LEDGER</span></a>
+  <nav class="av-nav" aria-label="Sections">
     <a href="#/" data-route="findings">Findings</a>
     <a href="#/lifecycle" data-route="lifecycle">Lifecycle</a>
-    <a href="#/news" data-route="news">News and price</a>
+    <a href="#/news" data-route="news">News</a>
     <a href="#/signs" data-route="signs">Warning signs</a>
-    <a href="#/celebrity" data-route="celebrity">Celebrity coins</a>
+    <a href="#/celebrity" data-route="celebrity">Celebrities</a>
+    <a href="#/replay" data-route="replay">Replay</a>
+    <a href="#/pumpfun" data-route="pumpfun">Pump.fun</a>
     <a href="#/method" data-route="method">Method</a>
+    <a href="#/data" data-route="data">Data</a>
   </nav>
-</header>
+  <button class="av-theme-toggle" data-theme-toggle aria-label="Switch light or dark">◐</button>
+</div></header>
 
-<main id="app"><p class="skeleton">Loading the study…</p></main>
+<main id="app" class="av-main"><p class="skeleton">Loading the study…</p></main>
 <div id="tip" role="status" hidden></div>
 
-<footer>
-  Data provided by <a href="https://www.coingecko.com/en/api" rel="noopener">CoinGecko</a> · Events from <a href="https://avoid.net" rel="noopener">AVOID.NET</a> · <span id="asof"></span> · Not financial advice · MIT licence
+<footer class="av-footer">
+  <div class="av-family"><a href="https://avoid.net">AVOID.NET</a> · <a href="https://avoid-sentinel-production.up.railway.app/">Sentinel</a> · <a href="https://wallet-hindsight-production.up.railway.app/">Wallet Hindsight</a> · <a href="https://repeat-winners-production.up.railway.app/">Repeat Winners</a> · <a href="https://long-tail-ledger-production.up.railway.app/">Long Tail Ledger</a></div>
+  Data provided by <a href="https://www.coingecko.com/en/api">CoinGecko</a> · Events from <a href="https://avoid.net">AVOID.NET</a> · <span id="asof"></span> · Not financial advice · MIT licence
 </footer>
 <script src="/app.js" type="module"></script>
 </body>
