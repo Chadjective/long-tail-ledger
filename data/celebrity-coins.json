@@ -38,7 +38,8 @@
    "person": "Haliey Welch (Hawk Tuah)",
    "symbol": "hawktuah",
    "mint": "4GFe6MBDorSy5bLbiUMrgETr6pZcjyfxMDm5ehSgpump",
-   "avoid_slug": null
+   "avoid_slug": "hawk",
+   "avoid_match": "by name, checked against the page"
   },
   {
    "coingecko_id": "daddy-tate",
