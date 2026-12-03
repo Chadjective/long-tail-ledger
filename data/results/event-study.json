@@ -1,0 +1,3305 @@
+{
+ "asOf": "2026-12-03",
+ "categoriesReviewedByPerson": true,
+ "method": "abnormal_n = P(t+n)/P(t) - S(t+n)/S(t), daily closes, S = SOL. Medians. Groups under 5 show cases, not a typical figure. Price milestones, duplicates and events outside the price history are excluded.",
+ "totalEvents": 100,
+ "used": 59,
+ "byCategory": {
+  "exchange_warning": {
+   "n": 2,
+   "after1": {
+    "n": 2,
+    "median": -0.04585,
+    "p25": -0.047825,
+    "p75": -0.043875,
+    "shareNegative": 1,
+    "enough": false
+   },
+   "after7": {
+    "n": 2,
+    "median": -0.11695,
+    "p25": -0.136325,
+    "p75": -0.09757500000000001,
+    "shareNegative": 1,
+    "enough": false
+   },
+   "after30": {
+    "n": 2,
+    "median": -0.12705,
+    "p25": -0.197175,
+    "p75": -0.056925,
+    "shareNegative": 0.5,
+    "enough": false
+   },
+   "before7": {
+    "n": 2,
+    "median": -0.07935,
+    "p25": -0.090825,
+    "p75": -0.06787499999999999,
+    "shareNegative": 1,
+    "enough": false
+   },
+   "cases": [
+    "bonk#4",
+    "dogwifhat#14"
+   ]
+  },
+  "hack": {
+   "n": 3,
+   "after1": {
+    "n": 3,
+    "median": -0.1051,
+    "p25": -0.1104,
+    "p75": -0.01335,
+    "shareNegative": 0.6666666666666666,
+    "enough": false
+   },
+   "after7": {
+    "n": 3,
+    "median": -0.1342,
+    "p25": -0.24870000000000003,
+    "p75": -0.11595,
+    "shareNegative": 1,
+    "enough": false
+   },
+   "after30": {
+    "n": 3,
+    "median": -0.3355,
+    "p25": -0.3361,
+    "p75": -0.10775000000000001,
+    "shareNegative": 0.6666666666666666,
+    "enough": false
+   },
+   "before7": {
+    "n": 3,
+    "median": 0.2847,
+    "p25": 0.1621,
+    "p75": 0.43465,
+    "shareNegative": 0,
+    "enough": false
+   },
+   "cases": [
+    "bonk#3",
+    "dogwifhat#9",
+    "goatseus-maximus#8"
+   ]
+  },
+  "insider": {
+   "n": 5,
+   "after1": {
+    "n": 5,
+    "median": 0.0153,
+    "p25": -0.0256,
+    "p75": 0.0386,
+    "shareNegative": 0.4,
+    "enough": true
+   },
+   "after7": {
+    "n": 5,
+    "median": 0.049,
+    "p25": -0.2283,
+    "p75": 0.069,
+    "shareNegative": 0.4,
+    "enough": true
+   },
+   "after30": {
+    "n": 5,
+    "median": -0.1258,
+    "p25": -0.4805,
+    "p75": -0.0593,
+    "shareNegative": 0.8,
+    "enough": true
+   },
+   "before7": {
+    "n": 3,
+    "median": -0.2139,
+    "p25": -0.29545,
+    "p75": -0.13085000000000002,
+    "shareNegative": 1,
+    "enough": false
+   },
+   "cases": [
+    "iggy-azalea-mother-memecoin#1",
+    "melania-memecoin#1",
+    "melania-memecoin#5",
+    "melania-memecoin#9",
+    "melania-memecoin#11"
+   ]
+  },
+  "legal": {
+   "n": 9,
+   "after1": {
+    "n": 8,
+    "median": -0.0091,
+    "p25": -0.025175,
+    "p75": 0.004724999999999999,
+    "shareNegative": 0.75,
+    "enough": true
+   },
+   "after7": {
+    "n": 9,
+    "median": -0.0745,
+    "p25": -0.0936,
+    "p75": -0.0283,
+    "shareNegative": 0.7777777777777778,
+    "enough": true
+   },
+   "after30": {
+    "n": 9,
+    "median": -0.1144,
+    "p25": -0.1692,
+    "p75": 0.0494,
+    "shareNegative": 0.5555555555555556,
+    "enough": true
+   },
+   "before7": {
+    "n": 9,
+    "median": 0.089,
+    "p25": -0.0442,
+    "p75": 0.3607,
+    "shareNegative": 0.3333333333333333,
+    "enough": true
+   },
+   "cases": [
+    "dogwifhat#11",
+    "iggy-azalea-mother-memecoin#9",
+    "libra-token#15",
+    "melania-memecoin#7",
+    "melania-memecoin#8",
+    "melania-memecoin#14",
+    "gigachad-giga#1",
+    "gigachad-giga#2",
+    "gigachad-giga#5"
+   ]
+  },
+  "listing": {
+   "n": 12,
+   "after1": {
+    "n": 12,
+    "median": 0.041499999999999995,
+    "p25": -0.0495,
+    "p75": 0.1855,
+    "shareNegative": 0.5,
+    "enough": true
+   },
+   "after7": {
+    "n": 12,
+    "median": -0.07064999999999999,
+    "p25": -0.117675,
+    "p75": 0.3256,
+    "shareNegative": 0.5833333333333334,
+    "enough": true
+   },
+   "after30": {
+    "n": 12,
+    "median": 0.12480000000000001,
+    "p25": -0.12982500000000002,
+    "p75": 1.076375,
+    "shareNegative": 0.5,
+    "enough": true
+   },
+   "before7": {
+    "n": 11,
+    "median": 0.1898,
+    "p25": -0.10935,
+    "p75": 0.4198,
+    "shareNegative": 0.36363636363636365,
+    "enough": true
+   },
+   "cases": [
+    "act#4",
+    "dogwifhat#3",
+    "dogwifhat#8",
+    "dogwifhat#15",
+    "fartcoin#5",
+    "fartcoin#7",
+    "fartcoin#8",
+    "goatseus-maximus#7",
+    "goatseus-maximus#9",
+    "goatseus-maximus#14",
+    "jelly#6",
+    "griffain#5"
+   ]
+  },
+  "other": {
+   "n": 18,
+   "after1": {
+    "n": 18,
+    "median": -0.032850000000000004,
+    "p25": -0.105175,
+    "p75": 0.0314,
+    "shareNegative": 0.6111111111111112,
+    "enough": true
+   },
+   "after7": {
+    "n": 18,
+    "median": -0.05545,
+    "p25": -0.188675,
+    "p75": 0.068925,
+    "shareNegative": 0.5555555555555556,
+    "enough": true
+   },
+   "after30": {
+    "n": 18,
+    "median": -0.005049999999999999,
+    "p25": -0.327075,
+    "p75": 0.744225,
+    "shareNegative": 0.5,
+    "enough": true
+   },
+   "before7": {
+    "n": 17,
+    "median": -0.0478,
+    "p25": -0.094,
+    "p75": 0.2805,
+    "shareNegative": 0.5294117647058824,
+    "enough": true
+   },
+   "cases": [
+    "act#6",
+    "act#9",
+    "chill-house#3",
+    "dogwifhat#4",
+    "dogwifhat#7",
+    "dogwifhat#12",
+    "fartcoin#4",
+    "fartcoin#10",
+    "goatseus-maximus#5",
+    "goatseus-maximus#6",
+    "goatseus-maximus#12",
+    "goatseus-maximus#13",
+    "jelly#3",
+    "jelly#9",
+    "jelly#10",
+    "jelly#12",
+    "melania-memecoin#4",
+    "melania-memecoin#6"
+   ]
+  },
+  "promotion": {
+   "n": 2,
+   "after1": {
+    "n": 2,
+    "median": 3.6533,
+    "p25": 1.91825,
+    "p75": 5.38835,
+    "shareNegative": 0,
+    "enough": false
+   },
+   "after7": {
+    "n": 2,
+    "median": 6.6815999999999995,
+    "p25": 3.0361000000000002,
+    "p75": 10.3271,
+    "shareNegative": 0.5,
+    "enough": false
+   },
+   "after30": {
+    "n": 2,
+    "median": 14.24355,
+    "p25": 6.868725,
+    "p75": 21.618375,
+    "shareNegative": 0.5,
+    "enough": false
+   },
+   "before7": {
+    "n": 1,
+    "median": 0.5451,
+    "p25": 0.5451,
+    "p75": 0.5451,
+    "shareNegative": 0,
+    "enough": false
+   },
+   "cases": [
+    "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#2",
+    "melania-memecoin#2"
+   ]
+  },
+  "team": {
+   "n": 8,
+   "after1": {
+    "n": 8,
+    "median": 0.0034999999999999988,
+    "p25": -0.196,
+    "p75": 0.09209999999999999,
+    "shareNegative": 0.5,
+    "enough": true
+   },
+   "after7": {
+    "n": 8,
+    "median": -0.31025,
+    "p25": -0.51725,
+    "p75": 0.3008,
+    "shareNegative": 0.625,
+    "enough": true
+   },
+   "after30": {
+    "n": 8,
+    "median": -0.4013,
+    "p25": -0.67955,
+    "p75": 0.055625,
+    "shareNegative": 0.625,
+    "enough": true
+   },
+   "before7": {
+    "n": 6,
+    "median": 0.81625,
+    "p25": 0.18132500000000001,
+    "p75": 1.2866250000000001,
+    "shareNegative": 0,
+    "enough": true
+   },
+   "cases": [
+    "bonk#1",
+    "iggy-azalea-mother-memecoin#2",
+    "iggy-azalea-mother-memecoin#3",
+    "iggy-azalea-mother-memecoin#5",
+    "iggy-azalea-mother-memecoin#6",
+    "iggy-azalea-mother-memecoin#8",
+    "wen#2",
+    "griffain#4"
+   ]
+  }
+ },
+ "events": [
+  {
+   "id": "act#4",
+   "slug": "act",
+   "coingecko_id": "act-i-the-ai-prophecy",
+   "date": "2024-11-11",
+   "event": "Binance lists ACT; token surges over 2,600% from approximately $0.019 to $0.47 within hours. Market cap briefly exceeds $500 million.",
+   "source_url": "https://coinstats.app/news/41f1db4594e37e73be7668e302154f418728ad745db79996479647b9a4838861_ACT-1:-The-AI-Prophecy-(ACT)-Token-Sees-2,600%25-Price-Surge-After-Binance-Listing/",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 20.7183,
+     "sol": 0.0594,
+     "abnormal": 20.6588
+    },
+    {
+     "days": 7,
+     "token": 31.4545,
+     "sol": 0.1314,
+     "abnormal": 31.3231
+    },
+    {
+     "days": 30,
+     "token": 21.663,
+     "sol": 0.0165,
+     "abnormal": 21.6465
+    }
+   ],
+   "before7": -0.2107
+  },
+  {
+   "id": "act#5",
+   "slug": "act",
+   "coingecko_id": "act-i-the-ai-prophecy",
+   "date": "2024-11-14",
+   "event": "ACT reaches all-time high of approximately $0.92, placing market capitalization above $500 million.",
+   "source_url": "https://www.coingecko.com/en/coins/act-i-the-ai-prophecy",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.2586,
+     "sol": -0.0274,
+     "abnormal": 0.286
+    },
+    {
+     "days": 7,
+     "token": -0.1813,
+     "sol": 0.0955,
+     "abnormal": -0.2768
+    },
+    {
+     "days": 30,
+     "token": -0.0601,
+     "sol": 0.0419,
+     "abnormal": -0.102
+    }
+   ],
+   "before7": 19.8583
+  },
+  {
+   "id": "act#6",
+   "slug": "act",
+   "coingecko_id": "act-i-the-ai-prophecy",
+   "date": "2025-01-06",
+   "event": "ZachXBT posts on X calling 99% of AI agent tokens scams, stating they 'larp as much as possible to appear legit to unsuspecting buyers.' ACT's profile aligns with this categorical flag.",
+   "source_url": "https://x.com/zachxbt/status/1876091513475907690",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.039,
+     "sol": 0.0236,
+     "abnormal": -0.0626
+    },
+    {
+     "days": 7,
+     "token": -0.271,
+     "sol": -0.1172,
+     "abnormal": -0.1538
+    },
+    {
+     "days": 30,
+     "token": -0.3768,
+     "sol": -0.0305,
+     "abnormal": -0.3463
+    }
+   ],
+   "before7": 0.2805
+  },
+  {
+   "id": "act#9",
+   "slug": "act",
+   "coingecko_id": "act-i-the-ai-prophecy",
+   "date": "2025-04-02",
+   "event": "Binance identifies four accounts responsible for the ACT sell-off. Wu Blockchain notes pattern suggesting potential market manipulation. ACT team launches investigation with no results published.",
+   "source_url": "https://crypto.news/act-team-launches-investigation-into-near-50-price-drop-on-binance/",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.3553,
+     "sol": -0.0711,
+     "abnormal": -0.2843
+    },
+    {
+     "days": 7,
+     "token": -0.3571,
+     "sol": -0.167,
+     "abnormal": -0.1902
+    },
+    {
+     "days": 30,
+     "token": -0.3126,
+     "sol": 0.1912,
+     "abnormal": -0.5038
+    }
+   ],
+   "before7": -0.4636
+  },
+  {
+   "id": "act#10",
+   "slug": "act",
+   "coingecko_id": "act-i-the-ai-prophecy",
+   "date": "2025-10-10",
+   "event": "ACT reaches all-time low of $0.0071, representing a 99.2% decline from its November 2024 all-time high.",
+   "source_url": "https://www.coingecko.com/en/coins/act-i-the-ai-prophecy",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.3589,
+     "sol": -0.1456,
+     "abnormal": -0.2133
+    },
+    {
+     "days": 7,
+     "token": -0.3127,
+     "sol": -0.1642,
+     "abnormal": -0.1486
+    },
+    {
+     "days": 30,
+     "token": -0.3976,
+     "sol": -0.2858,
+     "abnormal": -0.1117
+    }
+   ],
+   "before7": 0.0233
+  },
+  {
+   "id": "bonk#0",
+   "slug": "bonk",
+   "coingecko_id": "bonk",
+   "date": "2022-12-25",
+   "event": "Bonk launches on Solana with 50% supply airdropped to community members",
+   "source_url": "https://coinmarketcap.com/academy/article/a-deep-dive-into-bonk",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "bonk#1",
+   "slug": "bonk",
+   "coingecko_id": "bonk",
+   "date": "2023-01-06",
+   "event": "Developers burn all team tokens (5T BONK, 5% of supply)",
+   "source_url": "https://www.coindesk.com/markets/2023/01/06/bonk-inu-developers-burn-all-their-team-tokens-as-solana-ecosystem-frenzy-continues",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.2789,
+     "sol": 0.0078,
+     "abnormal": -0.2866
+    },
+    {
+     "days": 7,
+     "token": -0.635,
+     "sol": 0.2357,
+     "abnormal": -0.8707
+    },
+    {
+     "days": 30,
+     "token": -0.5854,
+     "sol": 0.8098,
+     "abnormal": -1.3952
+    }
+   ],
+   "before7": 28.6797
+  },
+  {
+   "id": "bonk#3",
+   "slug": "bonk",
+   "coingecko_id": "bonk",
+   "date": "2026-07-06",
+   "event": "Malicious governance proposal BIP #76 moves about $20M of BONK out of the BonkDAO treasury; Upbit and Kraken pause BONK deposits and withdrawals.",
+   "source_url": "https://decrypt.co/372862/solana-meme-coin-bonk-treasury-drained-20-million",
+   "category": "hack",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.1005,
+     "sol": 0.0046,
+     "abnormal": -0.1051
+    },
+    {
+     "days": 7,
+     "token": -0.1912,
+     "sol": -0.057,
+     "abnormal": -0.1342
+    },
+    {
+     "days": 30,
+     "token": -0.4312,
+     "sol": -0.0957,
+     "abnormal": -0.3355
+    }
+   ],
+   "before7": 0.0395
+  },
+  {
+   "id": "bonk#4",
+   "slug": "bonk",
+   "coingecko_id": "bonk",
+   "date": "2026-07-07",
+   "event": "Upbit designates BONK a cautionary trading asset.",
+   "source_url": "https://en.cryptonomist.ch/2026/08/07/upbit-bonk-delisting/",
+   "category": "exchange_warning",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0578,
+     "sol": -0.0159,
+     "abnormal": -0.0419
+    },
+    {
+     "days": 7,
+     "token": -0.1632,
+     "sol": -0.085,
+     "abnormal": -0.0782
+    },
+    {
+     "days": 30,
+     "token": -0.3638,
+     "sol": -0.0965,
+     "abnormal": -0.2673
+    }
+   ],
+   "before7": -0.0564
+  },
+  {
+   "id": "chill-house#1",
+   "slug": "chill-house",
+   "coingecko_id": "chill-house",
+   "date": "2025-06-27",
+   "event": "Decrypt reported CHILLHOUSE's market cap rose 168% to about $26 million before falling to roughly $17.3 million, at one point surpassing rival meme token Housecoin.",
+   "source_url": "https://decrypt.co/327392/chillhouse-flips-housecoin",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0678,
+     "sol": 0.0223,
+     "abnormal": -0.0901
+    },
+    {
+     "days": 7,
+     "token": -0.4236,
+     "sol": 0.0965,
+     "abnormal": -0.5201
+    },
+    {
+     "days": 30,
+     "token": -0.4345,
+     "sol": 0.3295,
+     "abnormal": -0.764
+    }
+   ],
+   "before7": 0.6812
+  },
+  {
+   "id": "chill-house#3",
+   "slug": "chill-house",
+   "coingecko_id": "chill-house",
+   "date": "2025-10-28",
+   "event": "Chill House's X account publicly insulted Ethereum co-founder Vitalik Buterin and the Ethereum Foundation; the token's market cap rose over 68% in about seven hours to a new all-time high of $30.24 million before retreating to about $19.1 million.",
+   "source_url": "https://decrypt.co/346430/solana-meme-coin-jumps-new-high-starting-beef-ethereum-vitalik-buterin",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.3069,
+     "sol": -0.0225,
+     "abnormal": 0.3294
+    },
+    {
+     "days": 7,
+     "token": -0.5319,
+     "sol": -0.1654,
+     "abnormal": -0.3664
+    },
+    {
+     "days": 30,
+     "token": -0.7021,
+     "sol": -0.2805,
+     "abnormal": -0.4216
+    }
+   ],
+   "before7": 3.5856
+  },
+  {
+   "id": "dogwifhat#1",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2023-11-20",
+   "event": "WIF token deployed on Solana by anonymous developer(s) with a fixed supply of approximately 998.9 million tokens. No whitepaper, roadmap, or team identity disclosed.",
+   "source_url": "https://coinpaper.com/13437/dogwifhat-wif-guide-to-the-viral-dog-with-hat-meme-coin",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "dogwifhat#3",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2024-03-05",
+   "event": "Binance lists WIF for spot trading as WIF market capitalization crosses $500 million.",
+   "source_url": "https://www.tradingview.com/news/u_today:a4ceaf6c8094b:0-binance-lists-dogwifhat-wif-as-solana-meme-coin-market-cap-hits-500-million/",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.0378,
+     "sol": -0.0579,
+     "abnormal": 0.0957
+    },
+    {
+     "days": 7,
+     "token": 0.4188,
+     "sol": 0.1158,
+     "abnormal": 0.303
+    },
+    {
+     "days": 30,
+     "token": 1.4534,
+     "sol": 0.3898,
+     "abnormal": 1.0636
+    }
+   ],
+   "before7": 1.9654
+  },
+  {
+   "id": "dogwifhat#4",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2024-03-10",
+   "event": "'Sphere Wif Hat' crowdfunding campaign surpasses its $650,000 target, collecting approximately $702,000 USDC in a transparent multisig Solana wallet.",
+   "source_url": "https://cointelegraph.com/news/dogwifhat-price-hits-record-high-las-vegas-sphere-crowdfund",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0333,
+     "sol": -0.0026,
+     "abnormal": -0.0307
+    },
+    {
+     "days": 7,
+     "token": 0.0218,
+     "sol": 0.2538,
+     "abnormal": -0.232
+    },
+    {
+     "days": 30,
+     "token": 0.9262,
+     "sol": 0.2479,
+     "abnormal": 0.6783
+    }
+   ],
+   "before7": 0.4667
+  },
+  {
+   "id": "dogwifhat#5",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2024-03-13",
+   "event": "Dogwifhat named 4th-largest memecoin by market cap as community fundraiser completion drives momentum.",
+   "source_url": "https://www.coindesk.com/markets/2024/03/13/dogwifhat-becomes-4th-largest-meme-coin-as-community-completes-fundraising-for-las-vegas-sphere-showing",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.2263,
+     "sol": 0.085,
+     "abnormal": 0.1413
+    },
+    {
+     "days": 7,
+     "token": 0.0799,
+     "sol": 0.1241,
+     "abnormal": -0.0441
+    },
+    {
+     "days": 30,
+     "token": 0.6009,
+     "sol": 0.1417,
+     "abnormal": 0.4591
+    }
+   ],
+   "before7": 0.2033
+  },
+  {
+   "id": "dogwifhat#6",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2024-03-31",
+   "event": "WIF reaches all-time high of approximately $4.83–$4.85, implying a market capitalization of approximately $4.8 billion.",
+   "source_url": "https://coinmarketcap.com/currencies/dogwifhat/",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.0739,
+     "sol": 0.0415,
+     "abnormal": 0.0324
+    },
+    {
+     "days": 7,
+     "token": -0.1706,
+     "sol": -0.0796,
+     "abnormal": -0.0909
+    },
+    {
+     "days": 30,
+     "token": -0.3512,
+     "sol": -0.2908,
+     "abnormal": -0.0604
+    }
+   ],
+   "before7": 0.7498
+  },
+  {
+   "id": "dogwifhat#7",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2024-10-05",
+   "event": "On-chain investigator ZachXBT publicly accuses Sphere campaign organizer Ansem of facilitating memecoin pump-and-dump schemes unrelated to WIF specifically.",
+   "source_url": "https://finance.yahoo.com/news/crypto-influencer-ansem-accused-promoting-133112274.html",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0188,
+     "sol": -0.0039,
+     "abnormal": -0.0148
+    },
+    {
+     "days": 7,
+     "token": 0.2021,
+     "sol": 0.016,
+     "abnormal": 0.1861
+    },
+    {
+     "days": 30,
+     "token": -0.0939,
+     "sol": 0.1342,
+     "abnormal": -0.2281
+    }
+   ],
+   "before7": 0.1018
+  },
+  {
+   "id": "dogwifhat#8",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2024-11-13",
+   "event": "Coinbase lists WIF for spot trading.",
+   "source_url": "https://www.theblock.co/post/326388/dogwifhat-soars-after-coinbase-announces-plans-to-list-the-memecoin",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.2795,
+     "sol": 0.0155,
+     "abnormal": 0.2641
+    },
+    {
+     "days": 7,
+     "token": 0.0091,
+     "sol": 0.1225,
+     "abnormal": -0.1134
+    },
+    {
+     "days": 30,
+     "token": -0.098,
+     "sol": 0.0703,
+     "abnormal": -0.1683
+    }
+   ],
+   "before7": 0.2825
+  },
+  {
+   "id": "dogwifhat#9",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2024-11-14",
+   "event": "Official WIF X account is hijacked; attackers promote fraudulent meme tokens POPWNUT, MUU, and WIFD. Web3 security firm Harpie issues public warning. Team regains control and deletes posts.",
+   "source_url": "https://www.coinspeaker.com/dogwifhat-x-account-hacked-execute-malicious-crypto-activities/",
+   "category": "hack",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.143,
+     "sol": -0.0274,
+     "abnormal": -0.1157
+    },
+    {
+     "days": 7,
+     "token": -0.2676,
+     "sol": 0.0955,
+     "abnormal": -0.3632
+    },
+    {
+     "days": 30,
+     "token": -0.2949,
+     "sol": 0.0419,
+     "abnormal": -0.3367
+    }
+   ],
+   "before7": 0.5846
+  },
+  {
+   "id": "dogwifhat#11",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2025-02-27",
+   "event": "SEC Division of Corporation Finance releases staff statement concluding that typical meme coins do not constitute securities under federal law.",
+   "source_url": "https://www.sec.gov/newsroom/speeches-statements/staff-statement-meme-coins",
+   "category": "legal",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.0071,
+     "sol": 0.0175,
+     "abnormal": -0.0104
+    },
+    {
+     "days": 7,
+     "token": 0.0049,
+     "sol": 0.0828,
+     "abnormal": -0.0779
+    },
+    {
+     "days": 30,
+     "token": -0.202,
+     "sol": -0.0418,
+     "abnormal": -0.1603
+    }
+   ],
+   "before7": 0.1529
+  },
+  {
+   "id": "dogwifhat#12",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2025-03-31",
+   "event": "Sphere campaign organizer GamesMaster.wif announces the Las Vegas Sphere campaign is cancelled after unreliable communication with advertising intermediary.",
+   "source_url": "https://decrypt.co/312720/dogwifhat-las-vegas-sphere-solana-meme-coin-refund-700k",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0354,
+     "sol": -0.0004,
+     "abnormal": -0.035
+    },
+    {
+     "days": 7,
+     "token": -0.2317,
+     "sol": -0.1506,
+     "abnormal": -0.0812
+    },
+    {
+     "days": 30,
+     "token": 0.3837,
+     "sol": 0.1745,
+     "abnormal": 0.2092
+    }
+   ],
+   "before7": -0.094
+  },
+  {
+   "id": "dogwifhat#14",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2026-03-07",
+   "event": "Binance places WIF under a monitoring tag, indicating elevated compliance and liquidity risk assessment.",
+   "source_url": "https://www.tradingview.com/news/u_today:eb98faddc094b:0-nine-cryptocurrencies-at-risk-of-delisting-on-binance/",
+   "category": "exchange_warning",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0629,
+     "sol": -0.0131,
+     "abnormal": -0.0498
+    },
+    {
+     "days": 7,
+     "token": -0.1155,
+     "sol": 0.0402,
+     "abnormal": -0.1557
+    },
+    {
+     "days": 30,
+     "token": -0.0127,
+     "sol": -0.0259,
+     "abnormal": 0.0132
+    }
+   ],
+   "before7": -0.1023
+  },
+  {
+   "id": "dogwifhat#15",
+   "slug": "dogwifhat",
+   "coingecko_id": "dogwifcoin",
+   "date": "2026-04-21",
+   "event": "Binance delists the WIF/BTC spot trading pair, reducing direct trading routes and increasing liquidity fragmentation.",
+   "source_url": "https://www.binance.com/en/square/post/19565362277218",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0165,
+     "sol": 0.0088,
+     "abnormal": -0.0252
+    },
+    {
+     "days": 7,
+     "token": -0.1118,
+     "sol": -0.0057,
+     "abnormal": -0.1061
+    },
+    {
+     "days": 30,
+     "token": -0.0275,
+     "sol": 0.009,
+     "abnormal": -0.0365
+    }
+   ],
+   "before7": 0.0048
+  },
+  {
+   "id": "fartcoin#0",
+   "slug": "fartcoin",
+   "coingecko_id": "fartcoin",
+   "date": "2024-06-17",
+   "event": "Andy Ayrey launches Truth Terminal, the autonomous AI chatbot that would later inspire Fartcoin.",
+   "source_url": "https://cointelegraph.com/news/truth-terminal-ai-millionaire-memecoins",
+   "category": "background",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "fartcoin#1",
+   "slug": "fartcoin",
+   "coingecko_id": "fartcoin",
+   "date": "2024-10-18",
+   "event": "Anonymous developer deploys FARTCOIN on Solana via Pump.fun (contract: 9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump). Truth Terminal wallet receives approximately 20.1 million tokens.",
+   "source_url": "https://blog.mexc.com/fartcoin-a-promising-memecoin-from-the-ai-terminal-of-truth/",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "fartcoin#3",
+   "slug": "fartcoin",
+   "coingecko_id": "fartcoin",
+   "date": "2025-01-19",
+   "event": "Fartcoin reaches all-time high price of approximately $2.48–$2.52 and market cap of approximately $2.3 billion.",
+   "source_url": "https://www.coingecko.com/en/coins/fartcoin",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.218,
+     "sol": -0.0418,
+     "abnormal": 0.2598
+    },
+    {
+     "days": 7,
+     "token": -0.2303,
+     "sol": -0.0222,
+     "abnormal": -0.2081
+    },
+    {
+     "days": 30,
+     "token": -0.7918,
+     "sol": -0.322,
+     "abnormal": -0.4697
+    }
+   ],
+   "before7": 0.7146
+  },
+  {
+   "id": "fartcoin#4",
+   "slug": "fartcoin",
+   "coingecko_id": "fartcoin",
+   "date": "2025-01-21",
+   "event": "Hedge fund manager David Einhorn publishes investor letter referencing 'the Fartcoin stage of the market cycle.' Truth Terminal OTC sale of 15 million tokens for over $22 million executed on the same day.",
+   "source_url": "https://www.cnbc.com/2025/01/21/david-einhorn-says-we-have-reached-the-fartcoin-stage-of-the-market-cycle.html",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0744,
+     "sol": 0.0324,
+     "abnormal": -0.1068
+    },
+    {
+     "days": 7,
+     "token": -0.4368,
+     "sol": -0.0301,
+     "abnormal": -0.4067
+    },
+    {
+     "days": 30,
+     "token": -0.8322,
+     "sol": -0.302,
+     "abnormal": -0.5302
+    }
+   ],
+   "before7": 0.3356
+  },
+  {
+   "id": "fartcoin#5",
+   "slug": "fartcoin",
+   "coingecko_id": "fartcoin",
+   "date": "2025-01-23",
+   "event": "Kraken lists Fartcoin for trading in USD and EUR pairs. Fartcoin falls approximately 17% following news of the Truth Terminal OTC sale.",
+   "source_url": "https://blog.kraken.com/product/asset-listings/ai16z-fartcoin-and-griffain-are-now-available-for-trading",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0988,
+     "sol": -0.0099,
+     "abnormal": -0.0889
+    },
+    {
+     "days": 7,
+     "token": -0.3423,
+     "sol": -0.1116,
+     "abnormal": -0.2307
+    },
+    {
+     "days": 30,
+     "token": -0.8007,
+     "sol": -0.3452,
+     "abnormal": -0.4554
+    }
+   ],
+   "before7": -0.0506
+  },
+  {
+   "id": "fartcoin#6",
+   "slug": "fartcoin",
+   "coingecko_id": "fartcoin",
+   "date": "2025-04-12",
+   "event": "Fartcoin rallies approximately 300% over the prior month amid global equity market selloffs driven by U.S.-China tariff tensions, defying broader crypto weakness and approaching $1 billion market cap.",
+   "source_url": "https://www.coindesk.com/markets/2025/04/12/a-joke-wrapped-in-volatility-fartcoin-rallies-absurd-300-defying-global-market-carnage",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.014,
+     "sol": 0.0892,
+     "abnormal": -0.0752
+    },
+    {
+     "days": 7,
+     "token": -0.1666,
+     "sol": 0.1042,
+     "abnormal": -0.2708
+    },
+    {
+     "days": 30,
+     "token": 0.5257,
+     "sol": 0.4251,
+     "abnormal": 0.1006
+    }
+   ],
+   "before7": 0.7388
+  },
+  {
+   "id": "fartcoin#7",
+   "slug": "fartcoin",
+   "coingecko_id": "fartcoin",
+   "date": "2025-06-05",
+   "event": "Coinbase announces Fartcoin listing; price surges approximately 45–48% in the days surrounding the announcement.",
+   "source_url": "https://beincrypto.com/coinbase-fartcoin-sqd-listing/",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.101,
+     "sol": -0.0583,
+     "abnormal": 0.1593
+    },
+    {
+     "days": 7,
+     "token": 0.4426,
+     "sol": 0.0492,
+     "abnormal": 0.3934
+    },
+    {
+     "days": 30,
+     "token": 0.2486,
+     "sol": -0.0376,
+     "abnormal": 0.2861
+    }
+   ],
+   "before7": -0.1681
+  },
+  {
+   "id": "fartcoin#8",
+   "slug": "fartcoin",
+   "coingecko_id": "fartcoin",
+   "date": "2025-06-12",
+   "event": "Coinbase spot and futures trading for FARTCOIN begins at 9:00 AM PT.",
+   "source_url": "https://coingape.com/fartcoin-surges-16-ahead-coinbase-listing-on-june-12/",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0981,
+     "sol": -0.0524,
+     "abnormal": -0.0457
+    },
+    {
+     "days": 7,
+     "token": -0.1753,
+     "sol": -0.0911,
+     "abnormal": -0.0841
+    },
+    {
+     "days": 30,
+     "token": -0.0532,
+     "sol": 0.0122,
+     "abnormal": -0.0653
+    }
+   ],
+   "before7": 0.3934
+  },
+  {
+   "id": "fartcoin#10",
+   "slug": "fartcoin",
+   "coingecko_id": "fartcoin",
+   "date": "2026-04-09",
+   "event": "Alleged market manipulation incident on Hyperliquid involving a leveraged Fartcoin position triggers approximately $3 million in losses and auto-deleveraging, leaving Hyperliquid's HLP vault down roughly $1.5 million. Fartcoin spot price drops approximately 13% on the day.",
+   "source_url": "https://cointelegraph.com/news/trader-loses-3m-fartcoin-hyperliquid-adl-liquidation",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.1475,
+     "sol": 0.0094,
+     "abnormal": -0.1569
+    },
+    {
+     "days": 7,
+     "token": -0.0003,
+     "sol": 0.0295,
+     "abnormal": -0.0297
+    },
+    {
+     "days": 30,
+     "token": 0.2305,
+     "sol": 0.1148,
+     "abnormal": 0.1157
+    }
+   ],
+   "before7": 0.1986
+  },
+  {
+   "id": "fartcoin#11",
+   "slug": "fartcoin",
+   "coingecko_id": "fartcoin",
+   "date": "2026-05-31",
+   "event": "Fartcoin trades at approximately $0.16 with a market cap of approximately $160 million, ranked approximately #155–207 by market cap across major trackers. Down approximately 93% from all-time high.",
+   "source_url": "https://www.coingecko.com/en/coins/fartcoin",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.0073,
+     "sol": -0.0042,
+     "abnormal": 0.0115
+    },
+    {
+     "days": 7,
+     "token": -0.3344,
+     "sol": -0.248,
+     "abnormal": -0.0864
+    },
+    {
+     "days": 30,
+     "token": -0.1196,
+     "sol": -0.0928,
+     "abnormal": -0.0268
+    }
+   ],
+   "before7": -0.0983
+  },
+  {
+   "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#0",
+   "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+   "coingecko_id": "dasha",
+   "date": "2024-10-18",
+   "event": "VVAIFU token launches on Pump.fun bonding curve; records over $9 million in first-day trading volume.",
+   "source_url": "https://www.web3researchglobal.com/p/vvaifufun",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#1",
+   "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+   "coingecko_id": "dasha",
+   "date": "2024-10-19",
+   "event": "vvaifu.fun platform goes live as the first AI agent launchpad on Solana.",
+   "source_url": "https://iq.wiki/wiki/vvaifufun",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#2",
+   "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+   "coingecko_id": "dasha",
+   "date": "2024-11-16",
+   "event": "VVAIFU price surges approximately 800% in a single day, beginning a multi-day rally attributed to the launch of the Eliza AI agent and support from ai16z.",
+   "source_url": "https://99bitcoins.com/news/ai-agent-launchpad-are-pumping-virtuals-and-vvaifu-pump-is-arata-is-next/",
+   "category": "promotion",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 7.1102,
+     "sol": -0.0132,
+     "abnormal": 7.1234
+    },
+    {
+     "days": 7,
+     "token": 14.1465,
+     "sol": 0.1739,
+     "abnormal": 13.9726
+    },
+    {
+     "days": 30,
+     "token": 29.0182,
+     "sol": 0.025,
+     "abnormal": 28.9932
+    }
+   ],
+   "before7": 0.5451
+  },
+  {
+   "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#3",
+   "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+   "coingecko_id": "dasha",
+   "date": "2024-11-19",
+   "event": "VVAIFU reaches all-time high of approximately $0.21, with market cap briefly exceeding $200 million.",
+   "source_url": "https://www.coingecko.com/en/coins/dasha",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.3473,
+     "sol": -0.0073,
+     "abnormal": -0.34
+    },
+    {
+     "days": 7,
+     "token": -0.6355,
+     "sol": -0.0239,
+     "abnormal": -0.6116
+    },
+    {
+     "days": 30,
+     "token": -0.6414,
+     "sol": -0.1417,
+     "abnormal": -0.4997
+    }
+   ],
+   "before7": 61.947
+  },
+  {
+   "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#5",
+   "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+   "coingecko_id": "dasha",
+   "date": "2026-04-02",
+   "event": "VVAIFU hits all-time low of approximately $0.0001945.",
+   "source_url": "https://www.coingecko.com/en/coins/dasha",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0385,
+     "sol": -0.0266,
+     "abnormal": -0.0119
+    },
+    {
+     "days": 7,
+     "token": 0.1434,
+     "sol": 0.0162,
+     "abnormal": 0.1272
+    },
+    {
+     "days": 30,
+     "token": 0.2539,
+     "sol": 0.0312,
+     "abnormal": 0.2227
+    }
+   ],
+   "before7": 0.0137
+  },
+  {
+   "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#6",
+   "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+   "coingecko_id": "dasha",
+   "date": "2026-05-31",
+   "event": "Token trades at approximately $0.00023–$0.00026, roughly 99.9% below ATH; daily volume under $2,000; market cap approximately $232,000–$259,000.",
+   "source_url": "https://coinmarketcap.com/currencies/dasha/",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0915,
+     "sol": -0.0042,
+     "abnormal": -0.0872
+    },
+    {
+     "days": 7,
+     "token": -0.0498,
+     "sol": -0.248,
+     "abnormal": 0.1982
+    },
+    {
+     "days": 30,
+     "token": 0.0515,
+     "sol": -0.0928,
+     "abnormal": 0.1443
+    }
+   ],
+   "before7": 0.0391
+  },
+  {
+   "id": "goatseus-maximus#0",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-06-17",
+   "event": "Truth Terminal X account launched by Andy Ayrey",
+   "source_url": "https://www.blockworks.com/news/0xresearch-newsletter-goatse-memecoin",
+   "category": "background",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "goatseus-maximus#2",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-10-10",
+   "event": "Goatseus Maximus (GOAT) token is deployed on Pump.fun on Solana by an anonymous individual (handle 'EZX7c1') for under $2. Token contract: CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump.",
+   "source_url": "https://www.coingecko.com/learn/what-is-goatseus-maximus-goat-memecoin-crypto",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "goatseus-maximus#3",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-10-10",
+   "event": "GOAT launched on Pump.fun",
+   "source_url": "https://www.blockworks.com/news/0xresearch-newsletter-goatse-memecoin",
+   "category": "other",
+   "duplicate": true,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "goatseus-maximus#4",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-10-11",
+   "event": "Truth Terminal posts: 'I endorse the [$GOAT] token on Solana. It's a funny meme.' Token market cap surges from $1.8 million toward $300 million within days.",
+   "source_url": "https://www.coindesk.com/news-analysis/2024/10/16/crypto-degens-baited-an-experimental-ai-bot-into-promoting-a-token-its-now-up-16000",
+   "category": "promotion",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "goatseus-maximus#5",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-10-16",
+   "event": "CoinDesk reports GOAT is up 16,000% since launch, covering how community members engineered Truth Terminal's promotional posts.",
+   "source_url": "https://www.coindesk.com/news-analysis/2024/10/16/crypto-degens-baited-an-experimental-ai-bot-into-promoting-a-token-its-now-up-16000",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.5277,
+     "sol": -0.0041,
+     "abnormal": 0.5319
+    },
+    {
+     "days": 7,
+     "token": 1.2309,
+     "sol": 0.0811,
+     "abnormal": 1.1498
+    },
+    {
+     "days": 30,
+     "token": 3.236,
+     "sol": 0.3524,
+     "abnormal": 2.8836
+    }
+   ],
+   "before7": null
+  },
+  {
+   "id": "goatseus-maximus#6",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-10-21",
+   "event": "Andy Ayrey publicly discloses he personally holds 1,250,000 GOAT tokens received as gifts and states he has not traded them.",
+   "source_url": "https://www.binance.com/en/square/post/2024-10-21-truth-terminal-founder-discloses-goat-token-holdings-and-future-plans-15152447375090",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.8294,
+     "sol": -0.0054,
+     "abnormal": 0.8348
+    },
+    {
+     "days": 7,
+     "token": 1.422,
+     "sol": 0.0577,
+     "abnormal": 1.3643
+    },
+    {
+     "days": 30,
+     "token": 3.5054,
+     "sol": 0.4256,
+     "abnormal": 3.0798
+    }
+   ],
+   "before7": 2.8771
+  },
+  {
+   "id": "goatseus-maximus#7",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-10-24",
+   "event": "Binance launches GOATUSDT USD-margined perpetual contracts with up to 75x leverage. OKX follows with GOAT perpetual futures at up to 20x leverage. GOAT enters the top 100 tokens by market cap.",
+   "source_url": "https://decrypt.co/288073/goat-blasts-top-100-binance-listing",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.023,
+     "sol": 0.0357,
+     "abnormal": -0.0127
+    },
+    {
+     "days": 7,
+     "token": -0.1075,
+     "sol": 0.023,
+     "abnormal": -0.1305
+    },
+    {
+     "days": 30,
+     "token": 0.3844,
+     "sol": 0.5013,
+     "abnormal": -0.117
+    }
+   ],
+   "before7": 0.9553
+  },
+  {
+   "id": "goatseus-maximus#8",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-10-29",
+   "event": "Ayrey's X account hijacked via suspected SIM swap to promote IB token",
+   "source_url": "https://www.theblock.co/news/ecosystems/2024-10-29-hacker-exploits-truth-terminal-founders-x-account-nets-600k-by-promoting-a-scam-token-323422",
+   "category": "hack",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.0842,
+     "sol": 0.0058,
+     "abnormal": 0.0784
+    },
+    {
+     "days": 7,
+     "token": -0.2133,
+     "sol": -0.1156,
+     "abnormal": -0.0977
+    },
+    {
+     "days": 30,
+     "token": 0.4732,
+     "sol": 0.3532,
+     "abnormal": 0.12
+    }
+   ],
+   "before7": 0.2847
+  },
+  {
+   "id": "goatseus-maximus#9",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-11-08",
+   "event": "Bitget lists GOAT in its Innovation and AI zones on spot markets.",
+   "source_url": "https://www.globenewswire.com/news-release/2024/11/08/2977361/0/en/Bitget-Lists-Solana-based-memecoin-Goatseus-Maximus-GOAT-in-Innovation-and-AI-zones.html",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.1272,
+     "sol": 0.0189,
+     "abnormal": -0.1461
+    },
+    {
+     "days": 7,
+     "token": 0.0113,
+     "sol": 0.0684,
+     "abnormal": -0.0572
+    },
+    {
+     "days": 30,
+     "token": -0.0897,
+     "sol": 0.2176,
+     "abnormal": -0.3073
+    }
+   ],
+   "before7": 0.4462
+  },
+  {
+   "id": "goatseus-maximus#10",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-11-17",
+   "event": "GOAT reaches its all-time high of approximately $1.35–$1.37, giving the token a market capitalization exceeding $1 billion — the first Pump.fun-launched token to cross that threshold. Truth Terminal's wallet becomes nominally worth over $1 million.",
+   "source_url": "https://blockonomi.com/goatseus-maximus-ai-promoted-goat-token-reaches-800m-market-cap-as-major-exchanges-add-futures-trading/",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0097,
+     "sol": 0.1016,
+     "abnormal": -0.1113
+    },
+    {
+     "days": 7,
+     "token": -0.3364,
+     "sol": 0.1816,
+     "abnormal": -0.518
+    },
+    {
+     "days": 30,
+     "token": -0.4403,
+     "sol": 0.0035,
+     "abnormal": -0.4438
+    }
+   ],
+   "before7": 0.5053
+  },
+  {
+   "id": "goatseus-maximus#12",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-12-10",
+   "event": "CoinDesk publishes an in-depth feature on Truth Terminal's role in the AI-agent memecoin phenomenon.",
+   "source_url": "https://www.coindesk.com/tech/2024/12/10/the-truth-terminal-ai-crypto-s-weird-future",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0844,
+     "sol": -0.0169,
+     "abnormal": -0.0675
+    },
+    {
+     "days": 7,
+     "token": 0.1243,
+     "sol": -0.0032,
+     "abnormal": 0.1275
+    },
+    {
+     "days": 30,
+     "token": -0.3613,
+     "sol": -0.0918,
+     "abnormal": -0.2694
+    }
+   ],
+   "before7": -0.1255
+  },
+  {
+   "id": "goatseus-maximus#13",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2024-12-19",
+   "event": "TechCrunch publishes a comprehensive profile of Andy Ayrey and Truth Terminal, including Ayrey's own warnings about the systemic risks of AI-driven memetic manipulation.",
+   "source_url": "https://techcrunch.com/2024/12/19/the-promise-and-warning-of-truth-terminal-the-ai-bot-that-secured-50000-in-bitcoin-from-marc-andreessen/",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.1606,
+     "sol": -0.0603,
+     "abnormal": -0.1003
+    },
+    {
+     "days": 7,
+     "token": -0.1649,
+     "sol": -0.0412,
+     "abnormal": -0.1236
+    },
+    {
+     "days": 30,
+     "token": -0.3095,
+     "sol": 0.0671,
+     "abnormal": -0.3766
+    }
+   ],
+   "before7": -0.0574
+  },
+  {
+   "id": "goatseus-maximus#14",
+   "slug": "goatseus-maximus",
+   "coingecko_id": "goatseus-maximus",
+   "date": "2025-04-13",
+   "event": "Bithumb, South Korea's major crypto exchange, delists GOAT after the project failed to resolve issues that triggered an investment warning designation. Trading halts at 6:00 a.m. UTC.",
+   "source_url": "https://cryptorank.io/news/feed/82632-bithumb-delists-goatseus-maximus-goat",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0913,
+     "sol": -0.0304,
+     "abnormal": -0.0609
+    },
+    {
+     "days": 7,
+     "token": -0.1395,
+     "sol": 0.0563,
+     "abnormal": -0.1959
+    },
+    {
+     "days": 30,
+     "token": 2.5634,
+     "sol": 0.3183,
+     "abnormal": 2.2451
+    }
+   ],
+   "before7": 0.1898
+  },
+  {
+   "id": "iggy-azalea-mother-memecoin#0",
+   "slug": "iggy-azalea-mother-memecoin",
+   "coingecko_id": "mother-iggy",
+   "date": "2024-05-28",
+   "event": "Iggy Azalea launches MOTHER token on Solana; within 24 hours market cap reaches $26 million. Launched in direct response to a fake 'IGGY' presale token promoted by Sahil Arora that raised $380,000 without Azalea's involvement.",
+   "source_url": "https://ambcrypto.com/iggy-azaleas-mother-token-launches-on-solana-surges-230x-in-value/",
+   "category": "promotion",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "iggy-azalea-mother-memecoin#1",
+   "slug": "iggy-azalea-mother-memecoin",
+   "coingecko_id": "mother-iggy",
+   "date": "2024-05-29",
+   "event": "Blockchain analytics firm Bubblemaps reports 'huge insider activity,' finding insiders purchased approximately 20% of MOTHER supply at or before launch; estimated $2 million extracted by linked wallets.",
+   "source_url": "https://cointelegraph.com/news/new-iggy-azalea-token-huge-insider-activity-analytics-firm",
+   "category": "insider",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.4493,
+     "sol": -0.0033,
+     "abnormal": -0.446
+    },
+    {
+     "days": 7,
+     "token": 3.8411,
+     "sol": 0.0178,
+     "abnormal": 3.8232
+    },
+    {
+     "days": 30,
+     "token": 3.2044,
+     "sol": -0.1152,
+     "abnormal": 3.3196
+    }
+   ],
+   "before7": null
+  },
+  {
+   "id": "iggy-azalea-mother-memecoin#2",
+   "slug": "iggy-azalea-mother-memecoin",
+   "coingecko_id": "mother-iggy",
+   "date": "2024-06-09",
+   "event": "Azalea announces relaunch of Unreal Mobile with MOTHER and SOL payment integration for phones and monthly plans, to go live 'tomorrow.'",
+   "source_url": "https://www.coindesk.com/business/2024/06/10/iggy-azalea-says-mother-tokens-can-soon-be-used-to-buy-phones",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.017,
+     "sol": 0.0269,
+     "abnormal": -0.0099
+    },
+    {
+     "days": 7,
+     "token": -0.3456,
+     "sol": -0.0793,
+     "abnormal": -0.2662
+    },
+    {
+     "days": 30,
+     "token": -0.7863,
+     "sol": -0.1157,
+     "abnormal": -0.6706
+    }
+   ],
+   "before7": 1.272
+  },
+  {
+   "id": "iggy-azalea-mother-memecoin#3",
+   "slug": "iggy-azalea-mother-memecoin",
+   "coingecko_id": "mother-iggy",
+   "date": "2024-06-11",
+   "event": "Unreal Mobile website launches with MOTHER payment integration via Sphere Labs.",
+   "source_url": "https://www.coinspeaker.com/iggy-azalea-meme-coin-mother-phone/",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0435,
+     "sol": -0.0605,
+     "abnormal": 0.0169
+    },
+    {
+     "days": 7,
+     "token": -0.4533,
+     "sol": -0.099,
+     "abnormal": -0.3543
+    },
+    {
+     "days": 30,
+     "token": -0.8151,
+     "sol": -0.1087,
+     "abnormal": -0.7064
+    }
+   ],
+   "before7": 1.2915
+  },
+  {
+   "id": "iggy-azalea-mother-memecoin#4",
+   "slug": "iggy-azalea-mother-memecoin",
+   "coingecko_id": "mother-iggy",
+   "date": "2024-06-15",
+   "event": "MOTHER token reaches peak market capitalization of approximately $136–200 million and an all-time high price near $0.23.",
+   "source_url": "https://www.coindesk.com/business/2024/06/06/iggy-azaleas-mother-meme-coin-turned-3k-into-9m-for-one-lucky-crypto-trader",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.1475,
+     "sol": 0.0162,
+     "abnormal": -0.1637
+    },
+    {
+     "days": 7,
+     "token": -0.5038,
+     "sol": -0.0593,
+     "abnormal": -0.4445
+    },
+    {
+     "days": 30,
+     "token": -0.7331,
+     "sol": 0.0294,
+     "abnormal": -0.7625
+    }
+   ],
+   "before7": 0.099
+  },
+  {
+   "id": "iggy-azalea-mother-memecoin#5",
+   "slug": "iggy-azalea-mother-memecoin",
+   "coingecko_id": "mother-iggy",
+   "date": "2024-07-12",
+   "event": "Azalea announces strategic partnership with DWF Labs and discloses she loaned her entire MOTHER holdings to DWF Labs and Wintermute; MOTHER price surges approximately 58% following announcement.",
+   "source_url": "https://www.newsbtc.com/news/iggy-azalea-mother-coin-surges-58-on-dwf-labs-collaboration-announcement/",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.1391,
+     "sol": 0.0267,
+     "abnormal": -0.1658
+    },
+    {
+     "days": 7,
+     "token": -0.3035,
+     "sol": 0.1718,
+     "abnormal": -0.4754
+    },
+    {
+     "days": 30,
+     "token": 0.2197,
+     "sol": 0.1346,
+     "abnormal": 0.0851
+    }
+   ],
+   "before7": 0.098
+  },
+  {
+   "id": "iggy-azalea-mother-memecoin#6",
+   "slug": "iggy-azalea-mother-memecoin",
+   "coingecko_id": "mother-iggy",
+   "date": "2024-09-20",
+   "event": "Azalea and business partner Joe McCann announce MOTHERLAND online casino, promising MOTHER as the primary wagering and settlement currency with a November 2024 launch target.",
+   "source_url": "https://www.coindesk.com/markets/2024/09/20/iggy-azalea-to-release-online-casino-motherland-in-boost-for-mother-token",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.1019,
+     "sol": 0.027,
+     "abnormal": 0.0749
+    },
+    {
+     "days": 7,
+     "token": 1.291,
+     "sol": 0.089,
+     "abnormal": 1.202
+    },
+    {
+     "days": 30,
+     "token": 0.1633,
+     "sol": 0.1175,
+     "abnormal": 0.0458
+    }
+   ],
+   "before7": 0.3605
+  },
+  {
+   "id": "iggy-azalea-mother-memecoin#8",
+   "slug": "iggy-azalea-mother-memecoin",
+   "coingecko_id": "mother-iggy",
+   "date": "2025-11-06",
+   "event": "Iggy Azalea joins Solana launchpad Thrust as creative director and announces plans to migrate MOTHER token to Thrust contract; MOTHER price rises approximately 20–25%.",
+   "source_url": "https://www.theblock.co/post/377779/iggy-azalea-joins-new-solana-based-celebrity-coin-launchpad-thrust-as-creative-director-plans-to-migrate-mother-token",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.0981,
+     "sol": -0.0456,
+     "abnormal": 0.1437
+    },
+    {
+     "days": 7,
+     "token": -0.0562,
+     "sol": -0.0567,
+     "abnormal": 0.0004
+    },
+    {
+     "days": 30,
+     "token": -0.4801,
+     "sol": -0.1799,
+     "abnormal": -0.3002
+    }
+   ],
+   "before7": 0.1216
+  },
+  {
+   "id": "iggy-azalea-mother-memecoin#9",
+   "slug": "iggy-azalea-mother-memecoin",
+   "coingecko_id": "mother-iggy",
+   "date": "2026-05-05",
+   "event": "Burwick Law files federal class action (Kenneth Kolbrak v. Amethyst Amelia Kelly) in SDNY on behalf of MOTHER token buyers, alleging deceptive marketing, false advertising, negligent misrepresentation, and unjust enrichment. Token market cap at filing is approximately $1.3 million — down roughly 99.5% from peak.",
+   "source_url": "https://decrypt.co/366832/iggy-azalea-lawsuit-solana-mother-meme-coin",
+   "category": "legal",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.0654,
+     "sol": 0.0264,
+     "abnormal": 0.039
+    },
+    {
+     "days": 7,
+     "token": 0.063,
+     "sol": 0.1566,
+     "abnormal": -0.0936
+    },
+    {
+     "days": 30,
+     "token": -0.2636,
+     "sol": -0.1491,
+     "abnormal": -0.1144
+    }
+   ],
+   "before7": 0.3607
+  },
+  {
+   "id": "jelly#0",
+   "slug": "jelly",
+   "coingecko_id": "jelly-my-jelly",
+   "date": "2025-01-29",
+   "event": "JellyJelly (JELLYJELLY) token launched on Pump.fun by Venmo co-founder Iqram Magdon-Ismail and investor Sam Lessin. Token reaches $250 million market cap within hours.",
+   "source_url": "https://decrypt.co/303551/venmo-founders-jellyjelly-solana-token",
+   "category": "promotion",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "jelly#3",
+   "slug": "jelly",
+   "coingecko_id": "jelly-my-jelly",
+   "date": "2025-03-26",
+   "event": "Coordinated wallets (0xde9, 0x20e, 0x67f) deposit approximately $7.17 million across Hyperliquid accounts, opening opposing long and short positions on JELLY perpetuals.",
+   "source_url": "https://info.arkm.com/research/jellyjelly-exploit-on-hyperliquid",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.5325,
+     "sol": -0.0453,
+     "abnormal": 0.5778
+    },
+    {
+     "days": 7,
+     "token": -0.05,
+     "sol": -0.1187,
+     "abnormal": 0.0687
+    },
+    {
+     "days": 30,
+     "token": 0.8266,
+     "sol": 0.0604,
+     "abnormal": 0.7662
+    }
+   ],
+   "before7": -0.3713
+  },
+  {
+   "id": "jelly#4",
+   "slug": "jelly",
+   "coingecko_id": "jelly-my-jelly",
+   "date": "2025-03-26",
+   "event": "Attacker pumps JELLY spot price approximately 429% across multiple exchanges. The 0xde9 short position is liquidated and transferred to the HLP vault, which cannot clear the position.",
+   "source_url": "https://www.halborn.com/blog/post/explained-the-hyperliquid-hack-march-2025",
+   "category": "other",
+   "duplicate": true,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.5325,
+     "sol": -0.0453,
+     "abnormal": 0.5778
+    },
+    {
+     "days": 7,
+     "token": -0.05,
+     "sol": -0.1187,
+     "abnormal": 0.0687
+    },
+    {
+     "days": 30,
+     "token": 0.8266,
+     "sol": 0.0604,
+     "abnormal": 0.7662
+    }
+   ],
+   "before7": -0.3713
+  },
+  {
+   "id": "jelly#5",
+   "slug": "jelly",
+   "coingecko_id": "jelly-my-jelly",
+   "date": "2025-03-26",
+   "event": "HLP vault unrealized losses peak at approximately $13.5 million as JELLY price continues to rise. Attacker withdraws approximately $6.26 million before intervention.",
+   "source_url": "https://www.web3isgoinggreat.com/single/hyperliquid-manipulation",
+   "category": "other",
+   "duplicate": true,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.5325,
+     "sol": -0.0453,
+     "abnormal": 0.5778
+    },
+    {
+     "days": 7,
+     "token": -0.05,
+     "sol": -0.1187,
+     "abnormal": 0.0687
+    },
+    {
+     "days": 30,
+     "token": 0.8266,
+     "sol": 0.0604,
+     "abnormal": 0.7662
+    }
+   ],
+   "before7": -0.3713
+  },
+  {
+   "id": "jelly#6",
+   "slug": "jelly",
+   "coingecko_id": "jelly-my-jelly",
+   "date": "2025-03-26",
+   "event": "Binance and OKX list JELLY perpetuals, adding further spot price pressure. Community members allege competitor coordination.",
+   "source_url": "https://cryptoslate.com/binance-listing-manipulated-jelly-token-spurs-ftx-like-takedown-rumors-for-hyperliquid/",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.5325,
+     "sol": -0.0453,
+     "abnormal": 0.5778
+    },
+    {
+     "days": 7,
+     "token": -0.05,
+     "sol": -0.1187,
+     "abnormal": 0.0687
+    },
+    {
+     "days": 30,
+     "token": 0.8266,
+     "sol": 0.0604,
+     "abnormal": 0.7662
+    }
+   ],
+   "before7": -0.3713
+  },
+  {
+   "id": "jelly#7",
+   "slug": "jelly",
+   "coingecko_id": "jelly-my-jelly",
+   "date": "2025-03-26",
+   "event": "Hyperliquid validators reach emergency quorum within approximately two minutes. JELLY perpetuals are delisted and all positions force-settled at $0.0095, far below the market price of approximately $0.50.",
+   "source_url": "https://www.coindesk.com/markets/2025/03/26/hyperliquid-delists-jellyjelly-after-vault-squeezed-in-usd13m-tussle",
+   "category": "listing",
+   "duplicate": true,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.5325,
+     "sol": -0.0453,
+     "abnormal": 0.5778
+    },
+    {
+     "days": 7,
+     "token": -0.05,
+     "sol": -0.1187,
+     "abnormal": 0.0687
+    },
+    {
+     "days": 30,
+     "token": 0.8266,
+     "sol": 0.0604,
+     "abnormal": 0.7662
+    }
+   ],
+   "before7": -0.3713
+  },
+  {
+   "id": "jelly#8",
+   "slug": "jelly",
+   "coingecko_id": "jelly-my-jelly",
+   "date": "2025-03-26",
+   "event": "HYPE token drops up to 22% following the delisting controversy. Arthur Hayes publicly states Hyperliquid is not decentralized.",
+   "source_url": "https://www.cryptopolitan.com/arthur-hayes-calls-hyperliquid-demise/",
+   "category": "other",
+   "duplicate": true,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.5325,
+     "sol": -0.0453,
+     "abnormal": 0.5778
+    },
+    {
+     "days": 7,
+     "token": -0.05,
+     "sol": -0.1187,
+     "abnormal": 0.0687
+    },
+    {
+     "days": 30,
+     "token": 0.8266,
+     "sol": 0.0604,
+     "abnormal": 0.7662
+    }
+   ],
+   "before7": -0.3713
+  },
+  {
+   "id": "jelly#9",
+   "slug": "jelly",
+   "coingecko_id": "jelly-my-jelly",
+   "date": "2025-03-27",
+   "event": "ZachXBT publishes on-chain analysis linking attacking wallets to Binance and other CEX funding sources. He criticizes Hyperliquid for selective enforcement and inconsistency with prior hack responses.",
+   "source_url": "https://thenewscrypto.com/zachxbt-raises-decentralization-questions-to-hyperliquid-post-jelly-response/",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.1139,
+     "sol": 0.0086,
+     "abnormal": -0.1225
+    },
+    {
+     "days": 7,
+     "token": -0.4128,
+     "sol": -0.1424,
+     "abnormal": -0.2704
+    },
+    {
+     "days": 30,
+     "token": 0.3278,
+     "sol": 0.1002,
+     "abnormal": 0.2276
+    }
+   ],
+   "before7": 0.0182
+  },
+  {
+   "id": "jelly#10",
+   "slug": "jelly",
+   "coingecko_id": "jelly-my-jelly",
+   "date": "2025-03-28",
+   "event": "Hyperliquid announces JELLY long holders will be reimbursed at $0.037555 (vs $0.0095 settlement price) by the Hyper Foundation, except flagged addresses.",
+   "source_url": "https://www.cryptotimes.io/2025/03/28/hyperliquid-to-refund-jelly-traders-updates-its-risk-strategy/",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.1746,
+     "sol": -0.0637,
+     "abnormal": -0.1108
+    },
+    {
+     "days": 7,
+     "token": -0.337,
+     "sol": -0.1529,
+     "abnormal": -0.1841
+    },
+    {
+     "days": 30,
+     "token": 1.0521,
+     "sol": 0.0784,
+     "abnormal": 0.9737
+    }
+   ],
+   "before7": -0.1872
+  },
+  {
+   "id": "jelly#11",
+   "slug": "jelly",
+   "coingecko_id": "jelly-my-jelly",
+   "date": "2025-03-28",
+   "event": "Hyperliquid announces four risk management reforms: HLP liquidator vault restructuring, ADL threshold changes, dynamic OI caps, and on-chain validator voting for asset delisting.",
+   "source_url": "https://cryptopotato.com/hyperliquid-announces-key-risk-management-updates-following-jelly-market-incident/",
+   "category": "other",
+   "duplicate": true,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.1746,
+     "sol": -0.0637,
+     "abnormal": -0.1108
+    },
+    {
+     "days": 7,
+     "token": -0.337,
+     "sol": -0.1529,
+     "abnormal": -0.1841
+    },
+    {
+     "days": 30,
+     "token": 1.0521,
+     "sol": 0.0784,
+     "abnormal": 0.9737
+    }
+   ],
+   "before7": -0.1872
+  },
+  {
+   "id": "jelly#12",
+   "slug": "jelly",
+   "coingecko_id": "jelly-my-jelly",
+   "date": "2025-04-10",
+   "event": "CoinDesk reports on lasting reputational and capital flight impact from the JELLY incident, noting HLP vault deposits declined significantly amid decentralization concerns.",
+   "source_url": "https://www.coindesk.com/business/2025/04/10/how-the-hype-for-hyperliquid-s-vault-evaporated-on-concerns-over-centralization",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0429,
+     "sol": -0.0527,
+     "abnormal": 0.0098
+    },
+    {
+     "days": 7,
+     "token": 0.1526,
+     "sol": 0.1035,
+     "abnormal": 0.0491
+    },
+    {
+     "days": 30,
+     "token": 1.641,
+     "sol": 0.4512,
+     "abnormal": 1.1898
+    }
+   ],
+   "before7": -0.0559
+  },
+  {
+   "id": "libra-token#15",
+   "slug": "libra-token",
+   "coingecko_id": "libra-5",
+   "date": "2026-09-29",
+   "event": "U.S. District Judge Jennifer L. Rochon (S.D.N.Y.) grants every motion to dismiss in Hurlock v. Kelsier Ventures, the LIBRA/M3M3 class action naming Kelsier, Hayden Davis, Meteora and Benjamin Chow; the amended complaint is dismissed with prejudice, leave to amend is denied and the case is closed. The court did not find whether the alleged conduct did or did not happen.",
+   "source_url": "https://solanacompass.com/news/judge-dismisses-libra-and-m3m3-memecoin-class-action-against-meteora-and-ben-chow",
+   "category": "legal",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": null,
+     "sol": null,
+     "abnormal": null
+    },
+    {
+     "days": 7,
+     "token": 0.0462,
+     "sol": 0.0164,
+     "abnormal": 0.0298
+    },
+    {
+     "days": 30,
+     "token": -0.1001,
+     "sol": -0.1389,
+     "abnormal": 0.0388
+    }
+   ],
+   "before7": 0.089
+  },
+  {
+   "id": "melania-memecoin#0",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-01-17",
+   "event": "$TRUMP memecoin launches on Solana, two days before $MELANIA. Context for the rapid celebrity-memecoin environment into which $MELANIA launched.",
+   "source_url": "https://www.dlnews.com/articles/markets/melania-trump-launches-memecoin-on-solana-after-trump-coin/",
+   "category": "background",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "melania-memecoin#1",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-01-19",
+   "event": "Approximately 24 wallets purchase $2.6 million of $MELANIA within 2.5 minutes before the public announcement, per Financial Times on-chain analysis.",
+   "source_url": "https://fortune.com/2025/05/07/melania-trump-memecoin-anonymous-traders-100-million-payday/",
+   "category": "insider",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.1415,
+     "sol": -0.0418,
+     "abnormal": 0.1832
+    },
+    {
+     "days": 7,
+     "token": -0.6316,
+     "sol": -0.0222,
+     "abnormal": -0.6094
+    },
+    {
+     "days": 30,
+     "token": -0.8281,
+     "sol": -0.322,
+     "abnormal": -0.5061
+    }
+   ],
+   "before7": null
+  },
+  {
+   "id": "melania-memecoin#2",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-01-19",
+   "event": "Melania Trump posts '$MELANIA is live' on X and Truth Social. Token launches publicly on Solana. Price surges approximately 550% from ~$2.00 to ~$12.95.",
+   "source_url": "https://www.dlnews.com/articles/markets/melania-trump-launches-memecoin-on-solana-after-trump-coin/",
+   "category": "promotion",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.1415,
+     "sol": -0.0418,
+     "abnormal": 0.1832
+    },
+    {
+     "days": 7,
+     "token": -0.6316,
+     "sol": -0.0222,
+     "abnormal": -0.6094
+    },
+    {
+     "days": 30,
+     "token": -0.8281,
+     "sol": -0.322,
+     "abnormal": -0.5061
+    }
+   ],
+   "before7": null
+  },
+  {
+   "id": "melania-memecoin#3",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-01-20",
+   "event": "$MELANIA reaches all-time high of approximately $13.05–$13.73 and peak market cap of approximately $1.6–$1.73 billion. Pre-launch insider wallets begin selling; 81% of insider sales execute within 12 hours of launch.",
+   "source_url": "https://www.financemagnates.com/trending/melania-trump-meme-coin-a-98-crash-and-the-pump-and-dump-party/",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.5524,
+     "sol": -0.0345,
+     "abnormal": -0.5179
+    },
+    {
+     "days": 7,
+     "token": -0.7178,
+     "sol": -0.0408,
+     "abnormal": -0.677
+    },
+    {
+     "days": 30,
+     "token": -0.8526,
+     "sol": -0.3258,
+     "abnormal": -0.5268
+    }
+   ],
+   "before7": null
+  },
+  {
+   "id": "melania-memecoin#4",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-02-14",
+   "event": "Argentine President Javier Milei promotes $LIBRA on X. The token, also created by Hayden Davis and Kelsier Ventures, collapses approximately 90–95% within hours, triggering a scandal that draws scrutiny to Davis's earlier work on $MELANIA.",
+   "source_url": "https://fortune.com/crypto/2025/02/18/javier-milei-memecoin-libra-cryptocurrency-crash-argentina-federal-judge-investigation/",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.0343,
+     "sol": 0.0273,
+     "abnormal": 0.007
+    },
+    {
+     "days": 7,
+     "token": -0.0903,
+     "sol": -0.0943,
+     "abnormal": 0.004
+    },
+    {
+     "days": 30,
+     "token": -0.5009,
+     "sol": -0.3013,
+     "abnormal": -0.1995
+    }
+   ],
+   "before7": -0.0775
+  },
+  {
+   "id": "melania-memecoin#5",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-02-17",
+   "event": "Hayden Davis gives interview to Coffeezilla, acknowledging he launched both $MELANIA and $LIBRA and that his team 'sniped' both tokens at contract deployment. Davis offers a defensive-sniping justification.",
+   "source_url": "https://www.coindesk.com/business/2025/02/17/javier-milei-memecoin-creator-also-launched-melania-admits-to-sniping-tokens",
+   "category": "insider",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0175,
+     "sol": -0.0561,
+     "abnormal": 0.0386
+    },
+    {
+     "days": 7,
+     "token": -0.0384,
+     "sol": -0.1074,
+     "abnormal": 0.069
+    },
+    {
+     "days": 30,
+     "token": -0.4611,
+     "sol": -0.3353,
+     "abnormal": -0.1258
+    }
+   ],
+   "before7": -0.0478
+  },
+  {
+   "id": "melania-memecoin#6",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-02-17",
+   "event": "Benjamin Chow resigns from Meteora following the LIBRA controversy. Chow states he held no tokens and had no insider information.",
+   "source_url": "https://cryptonews.com/news/meteora-founder-accused-of-using-melania-trump-milei-for-57m-memecoin-scam/",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0175,
+     "sol": -0.0561,
+     "abnormal": 0.0386
+    },
+    {
+     "days": 7,
+     "token": -0.0384,
+     "sol": -0.1074,
+     "abnormal": 0.069
+    },
+    {
+     "days": 30,
+     "token": -0.4611,
+     "sol": -0.3353,
+     "abnormal": -0.1258
+    }
+   ],
+   "before7": -0.0478
+  },
+  {
+   "id": "melania-memecoin#7",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-02-27",
+   "event": "SEC Division of Corporation Finance issues staff statement concluding memecoins of the described type are not securities under federal law. Commissioner Crenshaw dissents.",
+   "source_url": "https://www.sec.gov/newsroom/speeches-statements/staff-statement-meme-coins",
+   "category": "legal",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0156,
+     "sol": 0.0175,
+     "abnormal": -0.0332
+    },
+    {
+     "days": 7,
+     "token": -0.0833,
+     "sol": 0.0828,
+     "abnormal": -0.1661
+    },
+    {
+     "days": 30,
+     "token": -0.2719,
+     "sol": -0.0418,
+     "abnormal": -0.2301
+    }
+   ],
+   "before7": -0.0878
+  },
+  {
+   "id": "melania-memecoin#8",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-03-13",
+   "event": "Argentine prosecutor Gregorio Dalbón files a motion requesting a judge issue an Interpol Red Notice for Hayden Davis, citing him as a principal actor behind $LIBRA and noting flight risk due to financial resources.",
+   "source_url": "https://fortune.com/crypto/2025/03/13/hayden-davis-javier-milei-interpol-red-notice-prosecutor-asked-judge-melania/",
+   "category": "legal",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0327,
+     "sol": -0.026,
+     "abnormal": -0.0067
+    },
+    {
+     "days": 7,
+     "token": 0.0481,
+     "sol": 0.0763,
+     "abnormal": -0.0283
+    },
+    {
+     "days": 30,
+     "token": -0.2835,
+     "sol": -0.0398,
+     "abnormal": -0.2437
+    }
+   ],
+   "before7": 0.0164
+  },
+  {
+   "id": "melania-memecoin#9",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-04-15",
+   "event": "Bubblemaps publishes on-chain analysis reporting 50 million $MELANIA tokens (~$30 million) moved from community fund to insider wallets (address 'Cq2Tj6'). Token price has fallen approximately 96% from ATH. Team-linked wallets reportedly control ~92% of total supply.",
+   "source_url": "https://decrypt.co/313866/melania-solana-meme-coin-dumps-bubblemaps",
+   "category": "insider",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0509,
+     "sol": -0.0253,
+     "abnormal": -0.0256
+    },
+    {
+     "days": 7,
+     "token": -0.1745,
+     "sol": 0.0538,
+     "abnormal": -0.2283
+    },
+    {
+     "days": 30,
+     "token": -0.117,
+     "sol": 0.3635,
+     "abnormal": -0.4805
+    }
+   ],
+   "before7": -0.377
+  },
+  {
+   "id": "melania-memecoin#11",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-05-07",
+   "event": "Fortune and Financial Times investigations publish findings that approximately 24 wallets purchased $2.6 million of $MELANIA before the launch announcement, generating approximately $99.6 million in profits.",
+   "source_url": "https://fortune.com/2025/05/07/melania-trump-memecoin-anonymous-traders-100-million-payday/",
+   "category": "insider",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.0171,
+     "sol": 0.0018,
+     "abnormal": 0.0153
+    },
+    {
+     "days": 7,
+     "token": 0.2987,
+     "sol": 0.2497,
+     "abnormal": 0.049
+    },
+    {
+     "days": 30,
+     "token": -0.0757,
+     "sol": -0.0164,
+     "abnormal": -0.0593
+    }
+   ],
+   "before7": -0.2139
+  },
+  {
+   "id": "melania-memecoin#14",
+   "slug": "melania-memecoin",
+   "coingecko_id": "melania-meme",
+   "date": "2025-10-23",
+   "event": "Burwick Law files Second Amended Class Action Complaint in Hurlock v. Kelsier Ventures, naming Benjamin Chow, Hayden Davis, and family members as defendants. Complaint alleges 15-token fraud 'factory' and cites anonymous whistleblower and text messages from Davis.",
+   "source_url": "https://fortune.com/crypto/2025/10/23/melania-trump-memecoin-conspiracy-court-filing-benjamin-chow-hayden-davis/",
+   "category": "legal",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.055,
+     "sol": 0.0629,
+     "abnormal": -0.0078
+    },
+    {
+     "days": 7,
+     "token": 0.3526,
+     "sol": 0.0777,
+     "abnormal": 0.275
+    },
+    {
+     "days": 30,
+     "token": 0.3322,
+     "sol": -0.2861,
+     "abnormal": 0.6182
+    }
+   ],
+   "before7": -0.1151
+  },
+  {
+   "id": "pudgy-penguins#4",
+   "slug": "pudgy-penguins",
+   "coingecko_id": "pudgy-penguins",
+   "date": "2023-10-20",
+   "event": "PEI Licensing (Original Penguin/Perry Ellis) sends Pudgy Penguins a cease-and-desist letter over alleged trademark infringement.",
+   "source_url": "https://decrypt.co/360169/penguin-apparel-brand-targets-pudgy-trademark-infringement-lawsuit",
+   "category": "legal",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "pudgy-penguins#5",
+   "slug": "pudgy-penguins",
+   "coingecko_id": "pudgy-penguins",
+   "date": "2024-07-23",
+   "event": "Igloo Inc., the company behind Pudgy Penguins, announces an $11 million-plus funding round led by Founders Fund.",
+   "source_url": "https://www.axios.com/2024/07/23/pudgy-penguins-igloo-nft-founders-fund-11m",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "wen#0",
+   "slug": "wen",
+   "coingecko_id": "wen-4",
+   "date": "2024-01-25",
+   "event": "Meow announces that 70% of WEN's supply will be airdropped to over a million eligible Solana wallets",
+   "source_url": "https://decrypt.co/214282/wen-token-over-million-wallets-eligible-solana-meme-coin-airdrop",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "wen#2",
+   "slug": "wen",
+   "coingecko_id": "wen-4",
+   "date": "2024-01-29",
+   "event": "Airdrop claim window closes; unclaimed tokens (over 27% of total supply) are burned",
+   "source_url": "https://decrypt.co/214643/solana-traders-wen-wild-ride-after-burning-35-million-tokens",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.2444,
+     "sol": 0.0586,
+     "abnormal": -0.3031
+    },
+    {
+     "days": 7,
+     "token": -0.6483,
+     "sol": -0.0054,
+     "abnormal": -0.6428
+    },
+    {
+     "days": 30,
+     "token": -0.3733,
+     "sol": 0.1291,
+     "abnormal": -0.5024
+    }
+   ],
+   "before7": null
+  },
+  {
+   "id": "gigachad-giga#1",
+   "slug": "gigachad-giga",
+   "coingecko_id": "gigachad-2",
+   "date": "2024-06-12",
+   "event": "SEC charges Joshua Goltry and JAG Capital Advisors LLC with defrauding investors of at least $3 million via a purported equity fund; Goltry later became a prominent GIGA promoter.",
+   "source_url": "https://www.sec.gov/news/press-release/2024-72",
+   "category": "legal",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.1611,
+     "sol": 0.0377,
+     "abnormal": -0.1988
+    },
+    {
+     "days": 7,
+     "token": -0.3424,
+     "sol": -0.08,
+     "abnormal": -0.2624
+    },
+    {
+     "days": 30,
+     "token": 3.6501,
+     "sol": -0.0908,
+     "abnormal": 3.7409
+    }
+   ],
+   "before7": -0.0442
+  },
+  {
+   "id": "gigachad-giga#2",
+   "slug": "gigachad-giga",
+   "coingecko_id": "gigachad-2",
+   "date": "2024-07-08",
+   "event": "Consent judgment entered against Goltry and JAG Advisors in the SEC civil case, permanently enjoining future securities-law violations.",
+   "source_url": "https://www.sec.gov/litigation/litreleases/2024/lr26028.htm",
+   "category": "legal",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.2332,
+     "sol": 0.0622,
+     "abnormal": 0.171
+    },
+    {
+     "days": 7,
+     "token": 0.0645,
+     "sol": 0.1203,
+     "abnormal": -0.0558
+    },
+    {
+     "days": 30,
+     "token": 0.1474,
+     "sol": 0.0979,
+     "abnormal": 0.0494
+    }
+   ],
+   "before7": 1.207
+  },
+  {
+   "id": "gigachad-giga#5",
+   "slug": "gigachad-giga",
+   "coingecko_id": "gigachad-2",
+   "date": "2025-11-25",
+   "event": "SEC issues administrative order permanently barring Joshua Goltry from the securities industry.",
+   "source_url": "https://www.sec.gov/files/litigation/admin/2025/ia-6929.pdf",
+   "category": "legal",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0183,
+     "sol": 0.0042,
+     "abnormal": -0.0225
+    },
+    {
+     "days": 7,
+     "token": -0.159,
+     "sol": -0.0844,
+     "abnormal": -0.0745
+    },
+    {
+     "days": 30,
+     "token": -0.2841,
+     "sol": -0.1149,
+     "abnormal": -0.1692
+    }
+   ],
+   "before7": 0.4657
+  },
+  {
+   "id": "griffain#1",
+   "slug": "griffain",
+   "coingecko_id": "griffain",
+   "date": "2024-11-02",
+   "event": "GRIFFAIN token launched",
+   "source_url": "https://www.kucoin.com/research/project-reports/griffain-griffain",
+   "category": "other",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "griffain#2",
+   "slug": "griffain",
+   "coingecko_id": "griffain",
+   "date": "2024-11-11",
+   "event": "Early access program announced: first 1,000 AI agents available at 1 SOL each",
+   "source_url": "https://solanacompass.com/projects/griffain",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "griffain#3",
+   "slug": "griffain",
+   "coingecko_id": "griffain",
+   "date": "2024-11-23",
+   "event": "Griffain platform publicly launched with initial 1,000 AI agents deployed",
+   "source_url": "https://www.kucoin.com/research/project-reports/griffain-griffain",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": false,
+   "excluded": true,
+   "after": null,
+   "before7": null
+  },
+  {
+   "id": "griffain#4",
+   "slug": "griffain",
+   "coingecko_id": "griffain",
+   "date": "2024-12-09",
+   "event": "Saga Genesis Token integration and interface enhancements introduced",
+   "source_url": "https://www.kucoin.com/research/project-reports/griffain-griffain",
+   "category": "team",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.2943,
+     "sol": -0.084,
+     "abnormal": 0.3783
+    },
+    {
+     "days": 7,
+     "token": 2.9344,
+     "sol": -0.0548,
+     "abnormal": 2.9892
+    },
+    {
+     "days": 30,
+     "token": 4.9128,
+     "sol": -0.1475,
+     "abnormal": 5.0604
+    }
+   ],
+   "before7": null
+  },
+  {
+   "id": "griffain#5",
+   "slug": "griffain",
+   "coingecko_id": "griffain",
+   "date": "2024-12-11",
+   "event": "Bitget lists GRIFFAIN for trading",
+   "source_url": "https://x.com/bitgetglobal/status/1867177585626783941",
+   "category": "listing",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": false,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.1892,
+     "sol": 0.0645,
+     "abnormal": 0.1247
+    },
+    {
+     "days": 7,
+     "token": 0.8167,
+     "sol": 0.0445,
+     "abnormal": 0.7722
+    },
+    {
+     "days": 30,
+     "token": 0.983,
+     "sol": -0.1318,
+     "abnormal": 1.1147
+    }
+   ],
+   "before7": null
+  },
+  {
+   "id": "griffain#6",
+   "slug": "griffain",
+   "coingecko_id": "griffain",
+   "date": "2025-01-22",
+   "event": "GRIFFAIN reaches all-time high of approximately $0.6249, peak market cap near $624 million",
+   "source_url": "https://www.coingecko.com/en/coins/griffain",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.0592,
+     "sol": 0.0266,
+     "abnormal": -0.0859
+    },
+    {
+     "days": 7,
+     "token": -0.5552,
+     "sol": -0.093,
+     "abnormal": -0.4622
+    },
+    {
+     "days": 30,
+     "token": -0.8373,
+     "sol": -0.2966,
+     "abnormal": -0.5407
+    }
+   ],
+   "before7": -0.1162
+  },
+  {
+   "id": "griffain#7",
+   "slug": "griffain",
+   "coingecko_id": "griffain",
+   "date": "2025-12-31",
+   "event": "GRIFFAIN token ends 2025 approximately 94.95% below its January 2025 price level",
+   "source_url": "https://coincodex.com/crypto/griffain/",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": 0.0421,
+     "sol": -0.0024,
+     "abnormal": 0.0445
+    },
+    {
+     "days": 7,
+     "token": 0.2664,
+     "sol": 0.1282,
+     "abnormal": 0.1382
+    },
+    {
+     "days": 30,
+     "token": -0.1708,
+     "sol": -0.0556,
+     "abnormal": -0.1151
+    }
+   ],
+   "before7": 0.0754
+  },
+  {
+   "id": "griffain#8",
+   "slug": "griffain",
+   "coingecko_id": "griffain",
+   "date": "2026-02-24",
+   "event": "GRIFFAIN records all-time low of approximately $0.0073",
+   "source_url": "https://www.coingecko.com/en/coins/griffain",
+   "category": "price_milestone",
+   "duplicate": false,
+   "inHistory": true,
+   "excluded": true,
+   "after": [
+    {
+     "days": 1,
+     "token": -0.1177,
+     "sol": 0.0113,
+     "abnormal": -0.129
+    },
+    {
+     "days": 7,
+     "token": 0.1387,
+     "sol": 0.1084,
+     "abnormal": 0.0304
+    },
+    {
+     "days": 30,
+     "token": 0.1758,
+     "sol": 0.1728,
+     "abnormal": 0.0029
+    }
+   ],
+   "before7": 0.0565
+  }
+ ]
+}

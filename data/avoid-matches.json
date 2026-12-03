@@ -1,0 +1,241 @@
+{
+ "note": "AVOID.NET pages matched to CoinGecko-listed Solana meme tokens. Matched by the token address or CoinGecko id on the AVOID page, or by name and then checked against the page. Rejected matches are listed with the reason.",
+ "confirmed": [
+  {
+   "slug": "act",
+   "entity": "ACT",
+   "coingecko_id": "act-i-the-ai-prophecy",
+   "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "bonk",
+   "entity": "Bonk",
+   "coingecko_id": "bonk",
+   "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "matched_by": "coingecko_id"
+  },
+  {
+   "slug": "cat-in-a-dogs-world",
+   "entity": "cat in a dogs world",
+   "coingecko_id": "cat-in-a-dogs-world",
+   "mint": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "chill-house",
+   "entity": "Chill House",
+   "coingecko_id": "chill-house",
+   "mint": "GkyPYa7NnCFbduLknCfBfP7p8564X1VZhwZYJ6CZpump",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "dogwifhat",
+   "entity": "Dogwifhat (WIF)",
+   "coingecko_id": "dogwifcoin",
+   "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "fartcoin",
+   "entity": "Fartcoin",
+   "coingecko_id": "fartcoin",
+   "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+   "entity": "FQ1tyso61AH1tzodyJfSwmzsD3GToybbRNoZxUBz21p8",
+   "coingecko_id": "dasha",
+   "mint": "FQ1tyso61AH1tzodyJfSwmzsD3GToybbRNoZxUBz21p8",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "goatseus-maximus",
+   "entity": "Goatseus Maximus (GOAT)",
+   "coingecko_id": "goatseus-maximus",
+   "mint": "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "iggy-azalea-mother-memecoin",
+   "entity": "Iggy Azalea / MOTHER Memecoin",
+   "coingecko_id": "mother-iggy",
+   "mint": "3S8qX1MsMqRbiwKg2cQyx7nis1oHMgaCuc9c4VfvVdPN",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "jelly",
+   "entity": "JELLY",
+   "coingecko_id": "jelly-my-jelly",
+   "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "libra-token",
+   "entity": "LIBRA Token",
+   "coingecko_id": "libra-5",
+   "mint": "Bo9jh3wsmcC2AjakLWzNmKJ3SgtZmXEcSaW7L2FAvUsU",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "melania-memecoin",
+   "entity": "MELANIA Memecoin",
+   "coingecko_id": "melania-meme",
+   "mint": "FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "pudgy-penguins",
+   "entity": "Pudgy Penguins",
+   "coingecko_id": "pudgy-penguins",
+   "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+   "matched_by": "coingecko_id"
+  },
+  {
+   "slug": "trump-memecoin-presidential-conflict-of-interest-and-retail-losses",
+   "entity": "$TRUMP Memecoin — Presidential Conflict of Interest and Retail Losses",
+   "coingecko_id": "official-trump",
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "wagmi",
+   "entity": "WAGMI",
+   "coingecko_id": "wagmi-6",
+   "mint": "GnM6XZ7DN9KSPW2ZVMNqCggsxjnxHMGb2t4kiWrUpump",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "wen",
+   "entity": "WEN",
+   "coingecko_id": "wen-4",
+   "mint": "WENWENvqqNya429ubCdR81ZmD69brwQaaBYY6p3LCpk",
+   "matched_by": "mint"
+  },
+  {
+   "slug": "gigachad-giga",
+   "entity": "Gigachad (GIGA)",
+   "coingecko_id": "gigachad-2",
+   "mint": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
+   "matched_by": "name, checked against the page"
+  },
+  {
+   "slug": "griffain",
+   "entity": "Griffain",
+   "coingecko_id": "griffain",
+   "mint": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
+   "matched_by": "name, checked against the page"
+  }
+ ],
+ "rejected": [
+  {
+   "slug": "dash",
+   "entity": "Dash",
+   "coingecko_id": "dasha",
+   "mint": "FQ1tyso61AH1tzodyJfSwmzsD3GToybbRNoZxUBz21p8",
+   "matched_by": "mint",
+   "reason": "AVOID page is about Dash (2014 coin); address on page belongs to another token"
+  },
+  {
+   "slug": "rain",
+   "entity": "Rain",
+   "coingecko_id": "rainmaker",
+   "mint": "3iC63FgnB7EhcPaiSaC51UkVweeBDkqu17SaRyy2pump",
+   "matched_by": "mint",
+   "reason": "AVOID page is about the Rain exchange, not the rainmaker token"
+  }
+ ],
+ "name_rejected": [
+  {
+   "slug": "alpaca",
+   "coingecko_id": "alpaca-2",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "believe",
+   "coingecko_id": "ben-pasternak",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "bullish",
+   "coingecko_id": "bullish",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "claude",
+   "coingecko_id": "claude",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "cupsey",
+   "coingecko_id": "cupsey-2",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "degen-degen",
+   "coingecko_id": "degen-3",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "devin",
+   "coingecko_id": "devin-on-solana",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "envar-ai",
+   "coingecko_id": "envarai",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "fomo-fomo-family",
+   "coingecko_id": "fomo-6",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "magic-internet-money",
+   "coingecko_id": "magic-internet-money-meme",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "mona",
+   "coingecko_id": "mona-2",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "normie-memecoin",
+   "coingecko_id": "normie-5",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "onecoin-ruja-ignatova",
+   "coingecko_id": "onecoin",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "pepe",
+   "coingecko_id": "pepe-solana",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "safemoon",
+   "coingecko_id": "safemoon-5",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "solana-spaces",
+   "coingecko_id": "solana-spaces",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "stables",
+   "coingecko_id": "stable-3",
+   "reason": "AVOID page is about a different entity with the same name"
+  },
+  {
+   "slug": "stonk",
+   "coingecko_id": "stonk-4",
+   "reason": "AVOID page is about a different entity with the same name"
+  }
+ ]
+}

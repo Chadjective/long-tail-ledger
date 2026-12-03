@@ -1,0 +1,68 @@
+{
+ "asOf": "2026-12-03",
+ "method": "For each token that collapsed, the measure over the 14 days ending 7 days before the collapse day, compared with 3 random 14-day windows from each token that never collapsed. The threshold is the one that best separates the two (hit rate minus false-alarm rate); both rates are published.",
+ "leadDays": 7,
+ "windowDays": 14,
+ "signals": [
+  {
+   "key": "price_vs_sol_14d",
+   "label": "Price move against SOL over 14 days",
+   "population": "all tokens with price history",
+   "collapseWindows": 2045,
+   "controlWindows": 593,
+   "collapseMedian": -0.2609,
+   "controlMedian": -0.0198,
+   "threshold": -0.1664,
+   "direction": "below",
+   "hitRate": 0.6284,
+   "falseAlarmRate": 0.2799,
+   "separation": 0.3484,
+   "enough": true
+  },
+  {
+   "key": "from_peak_so_far",
+   "label": "Price compared with its highest price so far",
+   "population": "all tokens with price history",
+   "collapseWindows": 2892,
+   "controlWindows": 604,
+   "collapseMedian": -0.8227,
+   "controlMedian": -0.5511,
+   "threshold": -0.7778,
+   "direction": "below",
+   "hitRate": 0.6317,
+   "falseAlarmRate": 0.1589,
+   "separation": 0.4728,
+   "enough": true
+  },
+  {
+   "key": "volume_trend_7d",
+   "label": "Trading volume, last 7 days against the 7 before",
+   "population": "all tokens with price history",
+   "collapseWindows": 2268,
+   "controlWindows": 594,
+   "collapseMedian": -0.3133,
+   "controlMedian": -0.1135,
+   "threshold": -0.0704,
+   "direction": "below",
+   "hitRate": 0.6812,
+   "falseAlarmRate": 0.5303,
+   "separation": 0.1509,
+   "enough": true
+  },
+  {
+   "key": "holders_14d",
+   "label": "Holder count change over 14 days",
+   "population": "collapsed sample vs living tokens (on-chain holder history)",
+   "collapseWindows": 191,
+   "controlWindows": 106,
+   "collapseMedian": -0.0058,
+   "controlMedian": 0.0247,
+   "threshold": -0.0087,
+   "direction": "below",
+   "hitRate": 0.4503,
+   "falseAlarmRate": 0.1698,
+   "separation": 0.2805,
+   "enough": true
+  }
+ ]
+}

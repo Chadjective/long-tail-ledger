@@ -1,0 +1,802 @@
+[
+ {
+  "id": "act#4",
+  "slug": "act",
+  "coingecko_id": "act-i-the-ai-prophecy",
+  "date": "2024-11-11",
+  "event": "Binance lists ACT; token surges over 2,600% from approximately $0.019 to $0.47 within hours. Market cap briefly exceeds $500 million.",
+  "source_url": "https://coinstats.app/news/41f1db4594e37e73be7668e302154f418728ad745db79996479647b9a4838861_ACT-1:-The-AI-Prophecy-(ACT)-Token-Sees-2,600%25-Price-Surge-After-Binance-Listing/"
+ },
+ {
+  "id": "act#5",
+  "slug": "act",
+  "coingecko_id": "act-i-the-ai-prophecy",
+  "date": "2024-11-14",
+  "event": "ACT reaches all-time high of approximately $0.92, placing market capitalization above $500 million.",
+  "source_url": "https://www.coingecko.com/en/coins/act-i-the-ai-prophecy"
+ },
+ {
+  "id": "act#6",
+  "slug": "act",
+  "coingecko_id": "act-i-the-ai-prophecy",
+  "date": "2025-01-06",
+  "event": "ZachXBT posts on X calling 99% of AI agent tokens scams, stating they 'larp as much as possible to appear legit to unsuspecting buyers.' ACT's profile aligns with this categorical flag.",
+  "source_url": "https://x.com/zachxbt/status/1876091513475907690"
+ },
+ {
+  "id": "act#9",
+  "slug": "act",
+  "coingecko_id": "act-i-the-ai-prophecy",
+  "date": "2025-04-02",
+  "event": "Binance identifies four accounts responsible for the ACT sell-off. Wu Blockchain notes pattern suggesting potential market manipulation. ACT team launches investigation with no results published.",
+  "source_url": "https://crypto.news/act-team-launches-investigation-into-near-50-price-drop-on-binance/"
+ },
+ {
+  "id": "act#10",
+  "slug": "act",
+  "coingecko_id": "act-i-the-ai-prophecy",
+  "date": "2025-10-10",
+  "event": "ACT reaches all-time low of $0.0071, representing a 99.2% decline from its November 2024 all-time high.",
+  "source_url": "https://www.coingecko.com/en/coins/act-i-the-ai-prophecy"
+ },
+ {
+  "id": "bonk#0",
+  "slug": "bonk",
+  "coingecko_id": "bonk",
+  "date": "2022-12-25",
+  "event": "Bonk launches on Solana with 50% supply airdropped to community members",
+  "source_url": "https://coinmarketcap.com/academy/article/a-deep-dive-into-bonk"
+ },
+ {
+  "id": "bonk#1",
+  "slug": "bonk",
+  "coingecko_id": "bonk",
+  "date": "2023-01-06",
+  "event": "Developers burn all team tokens (5T BONK, 5% of supply)",
+  "source_url": "https://www.coindesk.com/markets/2023/01/06/bonk-inu-developers-burn-all-their-team-tokens-as-solana-ecosystem-frenzy-continues"
+ },
+ {
+  "id": "bonk#3",
+  "slug": "bonk",
+  "coingecko_id": "bonk",
+  "date": "2026-07-06",
+  "event": "Malicious governance proposal BIP #76 moves about $20M of BONK out of the BonkDAO treasury; Upbit and Kraken pause BONK deposits and withdrawals.",
+  "source_url": "https://decrypt.co/372862/solana-meme-coin-bonk-treasury-drained-20-million"
+ },
+ {
+  "id": "bonk#4",
+  "slug": "bonk",
+  "coingecko_id": "bonk",
+  "date": "2026-07-07",
+  "event": "Upbit designates BONK a cautionary trading asset.",
+  "source_url": "https://en.cryptonomist.ch/2026/08/07/upbit-bonk-delisting/"
+ },
+ {
+  "id": "chill-house#1",
+  "slug": "chill-house",
+  "coingecko_id": "chill-house",
+  "date": "2025-06-27",
+  "event": "Decrypt reported CHILLHOUSE's market cap rose 168% to about $26 million before falling to roughly $17.3 million, at one point surpassing rival meme token Housecoin.",
+  "source_url": "https://decrypt.co/327392/chillhouse-flips-housecoin"
+ },
+ {
+  "id": "chill-house#3",
+  "slug": "chill-house",
+  "coingecko_id": "chill-house",
+  "date": "2025-10-28",
+  "event": "Chill House's X account publicly insulted Ethereum co-founder Vitalik Buterin and the Ethereum Foundation; the token's market cap rose over 68% in about seven hours to a new all-time high of $30.24 million before retreating to about $19.1 million.",
+  "source_url": "https://decrypt.co/346430/solana-meme-coin-jumps-new-high-starting-beef-ethereum-vitalik-buterin"
+ },
+ {
+  "id": "dogwifhat#1",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2023-11-20",
+  "event": "WIF token deployed on Solana by anonymous developer(s) with a fixed supply of approximately 998.9 million tokens. No whitepaper, roadmap, or team identity disclosed.",
+  "source_url": "https://coinpaper.com/13437/dogwifhat-wif-guide-to-the-viral-dog-with-hat-meme-coin"
+ },
+ {
+  "id": "dogwifhat#3",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2024-03-05",
+  "event": "Binance lists WIF for spot trading as WIF market capitalization crosses $500 million.",
+  "source_url": "https://www.tradingview.com/news/u_today:a4ceaf6c8094b:0-binance-lists-dogwifhat-wif-as-solana-meme-coin-market-cap-hits-500-million/"
+ },
+ {
+  "id": "dogwifhat#4",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2024-03-10",
+  "event": "'Sphere Wif Hat' crowdfunding campaign surpasses its $650,000 target, collecting approximately $702,000 USDC in a transparent multisig Solana wallet.",
+  "source_url": "https://cointelegraph.com/news/dogwifhat-price-hits-record-high-las-vegas-sphere-crowdfund"
+ },
+ {
+  "id": "dogwifhat#5",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2024-03-13",
+  "event": "Dogwifhat named 4th-largest memecoin by market cap as community fundraiser completion drives momentum.",
+  "source_url": "https://www.coindesk.com/markets/2024/03/13/dogwifhat-becomes-4th-largest-meme-coin-as-community-completes-fundraising-for-las-vegas-sphere-showing"
+ },
+ {
+  "id": "dogwifhat#6",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2024-03-31",
+  "event": "WIF reaches all-time high of approximately $4.83–$4.85, implying a market capitalization of approximately $4.8 billion.",
+  "source_url": "https://coinmarketcap.com/currencies/dogwifhat/"
+ },
+ {
+  "id": "dogwifhat#7",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2024-10-05",
+  "event": "On-chain investigator ZachXBT publicly accuses Sphere campaign organizer Ansem of facilitating memecoin pump-and-dump schemes unrelated to WIF specifically.",
+  "source_url": "https://finance.yahoo.com/news/crypto-influencer-ansem-accused-promoting-133112274.html"
+ },
+ {
+  "id": "dogwifhat#8",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2024-11-13",
+  "event": "Coinbase lists WIF for spot trading.",
+  "source_url": "https://www.theblock.co/post/326388/dogwifhat-soars-after-coinbase-announces-plans-to-list-the-memecoin"
+ },
+ {
+  "id": "dogwifhat#9",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2024-11-14",
+  "event": "Official WIF X account is hijacked; attackers promote fraudulent meme tokens POPWNUT, MUU, and WIFD. Web3 security firm Harpie issues public warning. Team regains control and deletes posts.",
+  "source_url": "https://www.coinspeaker.com/dogwifhat-x-account-hacked-execute-malicious-crypto-activities/"
+ },
+ {
+  "id": "dogwifhat#11",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2025-02-27",
+  "event": "SEC Division of Corporation Finance releases staff statement concluding that typical meme coins do not constitute securities under federal law.",
+  "source_url": "https://www.sec.gov/newsroom/speeches-statements/staff-statement-meme-coins"
+ },
+ {
+  "id": "dogwifhat#12",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2025-03-31",
+  "event": "Sphere campaign organizer GamesMaster.wif announces the Las Vegas Sphere campaign is cancelled after unreliable communication with advertising intermediary.",
+  "source_url": "https://decrypt.co/312720/dogwifhat-las-vegas-sphere-solana-meme-coin-refund-700k"
+ },
+ {
+  "id": "dogwifhat#14",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2026-03-07",
+  "event": "Binance places WIF under a monitoring tag, indicating elevated compliance and liquidity risk assessment.",
+  "source_url": "https://www.tradingview.com/news/u_today:eb98faddc094b:0-nine-cryptocurrencies-at-risk-of-delisting-on-binance/"
+ },
+ {
+  "id": "dogwifhat#15",
+  "slug": "dogwifhat",
+  "coingecko_id": "dogwifcoin",
+  "date": "2026-04-21",
+  "event": "Binance delists the WIF/BTC spot trading pair, reducing direct trading routes and increasing liquidity fragmentation.",
+  "source_url": "https://www.binance.com/en/square/post/19565362277218"
+ },
+ {
+  "id": "fartcoin#0",
+  "slug": "fartcoin",
+  "coingecko_id": "fartcoin",
+  "date": "2024-06-17",
+  "event": "Andy Ayrey launches Truth Terminal, the autonomous AI chatbot that would later inspire Fartcoin.",
+  "source_url": "https://cointelegraph.com/news/truth-terminal-ai-millionaire-memecoins"
+ },
+ {
+  "id": "fartcoin#1",
+  "slug": "fartcoin",
+  "coingecko_id": "fartcoin",
+  "date": "2024-10-18",
+  "event": "Anonymous developer deploys FARTCOIN on Solana via Pump.fun (contract: 9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump). Truth Terminal wallet receives approximately 20.1 million tokens.",
+  "source_url": "https://blog.mexc.com/fartcoin-a-promising-memecoin-from-the-ai-terminal-of-truth/"
+ },
+ {
+  "id": "fartcoin#3",
+  "slug": "fartcoin",
+  "coingecko_id": "fartcoin",
+  "date": "2025-01-19",
+  "event": "Fartcoin reaches all-time high price of approximately $2.48–$2.52 and market cap of approximately $2.3 billion.",
+  "source_url": "https://www.coingecko.com/en/coins/fartcoin"
+ },
+ {
+  "id": "fartcoin#4",
+  "slug": "fartcoin",
+  "coingecko_id": "fartcoin",
+  "date": "2025-01-21",
+  "event": "Hedge fund manager David Einhorn publishes investor letter referencing 'the Fartcoin stage of the market cycle.' Truth Terminal OTC sale of 15 million tokens for over $22 million executed on the same day.",
+  "source_url": "https://www.cnbc.com/2025/01/21/david-einhorn-says-we-have-reached-the-fartcoin-stage-of-the-market-cycle.html"
+ },
+ {
+  "id": "fartcoin#5",
+  "slug": "fartcoin",
+  "coingecko_id": "fartcoin",
+  "date": "2025-01-23",
+  "event": "Kraken lists Fartcoin for trading in USD and EUR pairs. Fartcoin falls approximately 17% following news of the Truth Terminal OTC sale.",
+  "source_url": "https://blog.kraken.com/product/asset-listings/ai16z-fartcoin-and-griffain-are-now-available-for-trading"
+ },
+ {
+  "id": "fartcoin#6",
+  "slug": "fartcoin",
+  "coingecko_id": "fartcoin",
+  "date": "2025-04-12",
+  "event": "Fartcoin rallies approximately 300% over the prior month amid global equity market selloffs driven by U.S.-China tariff tensions, defying broader crypto weakness and approaching $1 billion market cap.",
+  "source_url": "https://www.coindesk.com/markets/2025/04/12/a-joke-wrapped-in-volatility-fartcoin-rallies-absurd-300-defying-global-market-carnage"
+ },
+ {
+  "id": "fartcoin#7",
+  "slug": "fartcoin",
+  "coingecko_id": "fartcoin",
+  "date": "2025-06-05",
+  "event": "Coinbase announces Fartcoin listing; price surges approximately 45–48% in the days surrounding the announcement.",
+  "source_url": "https://beincrypto.com/coinbase-fartcoin-sqd-listing/"
+ },
+ {
+  "id": "fartcoin#8",
+  "slug": "fartcoin",
+  "coingecko_id": "fartcoin",
+  "date": "2025-06-12",
+  "event": "Coinbase spot and futures trading for FARTCOIN begins at 9:00 AM PT.",
+  "source_url": "https://coingape.com/fartcoin-surges-16-ahead-coinbase-listing-on-june-12/"
+ },
+ {
+  "id": "fartcoin#10",
+  "slug": "fartcoin",
+  "coingecko_id": "fartcoin",
+  "date": "2026-04-09",
+  "event": "Alleged market manipulation incident on Hyperliquid involving a leveraged Fartcoin position triggers approximately $3 million in losses and auto-deleveraging, leaving Hyperliquid's HLP vault down roughly $1.5 million. Fartcoin spot price drops approximately 13% on the day.",
+  "source_url": "https://cointelegraph.com/news/trader-loses-3m-fartcoin-hyperliquid-adl-liquidation"
+ },
+ {
+  "id": "fartcoin#11",
+  "slug": "fartcoin",
+  "coingecko_id": "fartcoin",
+  "date": "2026-05-31",
+  "event": "Fartcoin trades at approximately $0.16 with a market cap of approximately $160 million, ranked approximately #155–207 by market cap across major trackers. Down approximately 93% from all-time high.",
+  "source_url": "https://www.coingecko.com/en/coins/fartcoin"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#0",
+  "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+  "coingecko_id": "dasha",
+  "date": "2024-10-18",
+  "event": "VVAIFU token launches on Pump.fun bonding curve; records over $9 million in first-day trading volume.",
+  "source_url": "https://www.web3researchglobal.com/p/vvaifufun"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#1",
+  "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+  "coingecko_id": "dasha",
+  "date": "2024-10-19",
+  "event": "vvaifu.fun platform goes live as the first AI agent launchpad on Solana.",
+  "source_url": "https://iq.wiki/wiki/vvaifufun"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#2",
+  "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+  "coingecko_id": "dasha",
+  "date": "2024-11-16",
+  "event": "VVAIFU price surges approximately 800% in a single day, beginning a multi-day rally attributed to the launch of the Eliza AI agent and support from ai16z.",
+  "source_url": "https://99bitcoins.com/news/ai-agent-launchpad-are-pumping-virtuals-and-vvaifu-pump-is-arata-is-next/"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#3",
+  "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+  "coingecko_id": "dasha",
+  "date": "2024-11-19",
+  "event": "VVAIFU reaches all-time high of approximately $0.21, with market cap briefly exceeding $200 million.",
+  "source_url": "https://www.coingecko.com/en/coins/dasha"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#5",
+  "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+  "coingecko_id": "dasha",
+  "date": "2026-04-02",
+  "event": "VVAIFU hits all-time low of approximately $0.0001945.",
+  "source_url": "https://www.coingecko.com/en/coins/dasha"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#6",
+  "slug": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8",
+  "coingecko_id": "dasha",
+  "date": "2026-05-31",
+  "event": "Token trades at approximately $0.00023–$0.00026, roughly 99.9% below ATH; daily volume under $2,000; market cap approximately $232,000–$259,000.",
+  "source_url": "https://coinmarketcap.com/currencies/dasha/"
+ },
+ {
+  "id": "goatseus-maximus#0",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-06-17",
+  "event": "Truth Terminal X account launched by Andy Ayrey",
+  "source_url": "https://www.blockworks.com/news/0xresearch-newsletter-goatse-memecoin"
+ },
+ {
+  "id": "goatseus-maximus#2",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-10-10",
+  "event": "Goatseus Maximus (GOAT) token is deployed on Pump.fun on Solana by an anonymous individual (handle 'EZX7c1') for under $2. Token contract: CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump.",
+  "source_url": "https://www.coingecko.com/learn/what-is-goatseus-maximus-goat-memecoin-crypto"
+ },
+ {
+  "id": "goatseus-maximus#3",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-10-10",
+  "event": "GOAT launched on Pump.fun",
+  "source_url": "https://www.blockworks.com/news/0xresearch-newsletter-goatse-memecoin"
+ },
+ {
+  "id": "goatseus-maximus#4",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-10-11",
+  "event": "Truth Terminal posts: 'I endorse the [$GOAT] token on Solana. It's a funny meme.' Token market cap surges from $1.8 million toward $300 million within days.",
+  "source_url": "https://www.coindesk.com/news-analysis/2024/10/16/crypto-degens-baited-an-experimental-ai-bot-into-promoting-a-token-its-now-up-16000"
+ },
+ {
+  "id": "goatseus-maximus#5",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-10-16",
+  "event": "CoinDesk reports GOAT is up 16,000% since launch, covering how community members engineered Truth Terminal's promotional posts.",
+  "source_url": "https://www.coindesk.com/news-analysis/2024/10/16/crypto-degens-baited-an-experimental-ai-bot-into-promoting-a-token-its-now-up-16000"
+ },
+ {
+  "id": "goatseus-maximus#6",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-10-21",
+  "event": "Andy Ayrey publicly discloses he personally holds 1,250,000 GOAT tokens received as gifts and states he has not traded them.",
+  "source_url": "https://www.binance.com/en/square/post/2024-10-21-truth-terminal-founder-discloses-goat-token-holdings-and-future-plans-15152447375090"
+ },
+ {
+  "id": "goatseus-maximus#7",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-10-24",
+  "event": "Binance launches GOATUSDT USD-margined perpetual contracts with up to 75x leverage. OKX follows with GOAT perpetual futures at up to 20x leverage. GOAT enters the top 100 tokens by market cap.",
+  "source_url": "https://decrypt.co/288073/goat-blasts-top-100-binance-listing"
+ },
+ {
+  "id": "goatseus-maximus#8",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-10-29",
+  "event": "Ayrey's X account hijacked via suspected SIM swap to promote IB token",
+  "source_url": "https://www.theblock.co/news/ecosystems/2024-10-29-hacker-exploits-truth-terminal-founders-x-account-nets-600k-by-promoting-a-scam-token-323422"
+ },
+ {
+  "id": "goatseus-maximus#9",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-11-08",
+  "event": "Bitget lists GOAT in its Innovation and AI zones on spot markets.",
+  "source_url": "https://www.globenewswire.com/news-release/2024/11/08/2977361/0/en/Bitget-Lists-Solana-based-memecoin-Goatseus-Maximus-GOAT-in-Innovation-and-AI-zones.html"
+ },
+ {
+  "id": "goatseus-maximus#10",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-11-17",
+  "event": "GOAT reaches its all-time high of approximately $1.35–$1.37, giving the token a market capitalization exceeding $1 billion — the first Pump.fun-launched token to cross that threshold. Truth Terminal's wallet becomes nominally worth over $1 million.",
+  "source_url": "https://blockonomi.com/goatseus-maximus-ai-promoted-goat-token-reaches-800m-market-cap-as-major-exchanges-add-futures-trading/"
+ },
+ {
+  "id": "goatseus-maximus#12",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-12-10",
+  "event": "CoinDesk publishes an in-depth feature on Truth Terminal's role in the AI-agent memecoin phenomenon.",
+  "source_url": "https://www.coindesk.com/tech/2024/12/10/the-truth-terminal-ai-crypto-s-weird-future"
+ },
+ {
+  "id": "goatseus-maximus#13",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2024-12-19",
+  "event": "TechCrunch publishes a comprehensive profile of Andy Ayrey and Truth Terminal, including Ayrey's own warnings about the systemic risks of AI-driven memetic manipulation.",
+  "source_url": "https://techcrunch.com/2024/12/19/the-promise-and-warning-of-truth-terminal-the-ai-bot-that-secured-50000-in-bitcoin-from-marc-andreessen/"
+ },
+ {
+  "id": "goatseus-maximus#14",
+  "slug": "goatseus-maximus",
+  "coingecko_id": "goatseus-maximus",
+  "date": "2025-04-13",
+  "event": "Bithumb, South Korea's major crypto exchange, delists GOAT after the project failed to resolve issues that triggered an investment warning designation. Trading halts at 6:00 a.m. UTC.",
+  "source_url": "https://cryptorank.io/news/feed/82632-bithumb-delists-goatseus-maximus-goat"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#0",
+  "slug": "iggy-azalea-mother-memecoin",
+  "coingecko_id": "mother-iggy",
+  "date": "2024-05-28",
+  "event": "Iggy Azalea launches MOTHER token on Solana; within 24 hours market cap reaches $26 million. Launched in direct response to a fake 'IGGY' presale token promoted by Sahil Arora that raised $380,000 without Azalea's involvement.",
+  "source_url": "https://ambcrypto.com/iggy-azaleas-mother-token-launches-on-solana-surges-230x-in-value/"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#1",
+  "slug": "iggy-azalea-mother-memecoin",
+  "coingecko_id": "mother-iggy",
+  "date": "2024-05-29",
+  "event": "Blockchain analytics firm Bubblemaps reports 'huge insider activity,' finding insiders purchased approximately 20% of MOTHER supply at or before launch; estimated $2 million extracted by linked wallets.",
+  "source_url": "https://cointelegraph.com/news/new-iggy-azalea-token-huge-insider-activity-analytics-firm"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#2",
+  "slug": "iggy-azalea-mother-memecoin",
+  "coingecko_id": "mother-iggy",
+  "date": "2024-06-09",
+  "event": "Azalea announces relaunch of Unreal Mobile with MOTHER and SOL payment integration for phones and monthly plans, to go live 'tomorrow.'",
+  "source_url": "https://www.coindesk.com/business/2024/06/10/iggy-azalea-says-mother-tokens-can-soon-be-used-to-buy-phones"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#3",
+  "slug": "iggy-azalea-mother-memecoin",
+  "coingecko_id": "mother-iggy",
+  "date": "2024-06-11",
+  "event": "Unreal Mobile website launches with MOTHER payment integration via Sphere Labs.",
+  "source_url": "https://www.coinspeaker.com/iggy-azalea-meme-coin-mother-phone/"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#4",
+  "slug": "iggy-azalea-mother-memecoin",
+  "coingecko_id": "mother-iggy",
+  "date": "2024-06-15",
+  "event": "MOTHER token reaches peak market capitalization of approximately $136–200 million and an all-time high price near $0.23.",
+  "source_url": "https://www.coindesk.com/business/2024/06/06/iggy-azaleas-mother-meme-coin-turned-3k-into-9m-for-one-lucky-crypto-trader"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#5",
+  "slug": "iggy-azalea-mother-memecoin",
+  "coingecko_id": "mother-iggy",
+  "date": "2024-07-12",
+  "event": "Azalea announces strategic partnership with DWF Labs and discloses she loaned her entire MOTHER holdings to DWF Labs and Wintermute; MOTHER price surges approximately 58% following announcement.",
+  "source_url": "https://www.newsbtc.com/news/iggy-azalea-mother-coin-surges-58-on-dwf-labs-collaboration-announcement/"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#6",
+  "slug": "iggy-azalea-mother-memecoin",
+  "coingecko_id": "mother-iggy",
+  "date": "2024-09-20",
+  "event": "Azalea and business partner Joe McCann announce MOTHERLAND online casino, promising MOTHER as the primary wagering and settlement currency with a November 2024 launch target.",
+  "source_url": "https://www.coindesk.com/markets/2024/09/20/iggy-azalea-to-release-online-casino-motherland-in-boost-for-mother-token"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#8",
+  "slug": "iggy-azalea-mother-memecoin",
+  "coingecko_id": "mother-iggy",
+  "date": "2025-11-06",
+  "event": "Iggy Azalea joins Solana launchpad Thrust as creative director and announces plans to migrate MOTHER token to Thrust contract; MOTHER price rises approximately 20–25%.",
+  "source_url": "https://www.theblock.co/post/377779/iggy-azalea-joins-new-solana-based-celebrity-coin-launchpad-thrust-as-creative-director-plans-to-migrate-mother-token"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#9",
+  "slug": "iggy-azalea-mother-memecoin",
+  "coingecko_id": "mother-iggy",
+  "date": "2026-05-05",
+  "event": "Burwick Law files federal class action (Kenneth Kolbrak v. Amethyst Amelia Kelly) in SDNY on behalf of MOTHER token buyers, alleging deceptive marketing, false advertising, negligent misrepresentation, and unjust enrichment. Token market cap at filing is approximately $1.3 million — down roughly 99.5% from peak.",
+  "source_url": "https://decrypt.co/366832/iggy-azalea-lawsuit-solana-mother-meme-coin"
+ },
+ {
+  "id": "jelly#0",
+  "slug": "jelly",
+  "coingecko_id": "jelly-my-jelly",
+  "date": "2025-01-29",
+  "event": "JellyJelly (JELLYJELLY) token launched on Pump.fun by Venmo co-founder Iqram Magdon-Ismail and investor Sam Lessin. Token reaches $250 million market cap within hours.",
+  "source_url": "https://decrypt.co/303551/venmo-founders-jellyjelly-solana-token"
+ },
+ {
+  "id": "jelly#3",
+  "slug": "jelly",
+  "coingecko_id": "jelly-my-jelly",
+  "date": "2025-03-26",
+  "event": "Coordinated wallets (0xde9, 0x20e, 0x67f) deposit approximately $7.17 million across Hyperliquid accounts, opening opposing long and short positions on JELLY perpetuals.",
+  "source_url": "https://info.arkm.com/research/jellyjelly-exploit-on-hyperliquid"
+ },
+ {
+  "id": "jelly#4",
+  "slug": "jelly",
+  "coingecko_id": "jelly-my-jelly",
+  "date": "2025-03-26",
+  "event": "Attacker pumps JELLY spot price approximately 429% across multiple exchanges. The 0xde9 short position is liquidated and transferred to the HLP vault, which cannot clear the position.",
+  "source_url": "https://www.halborn.com/blog/post/explained-the-hyperliquid-hack-march-2025"
+ },
+ {
+  "id": "jelly#5",
+  "slug": "jelly",
+  "coingecko_id": "jelly-my-jelly",
+  "date": "2025-03-26",
+  "event": "HLP vault unrealized losses peak at approximately $13.5 million as JELLY price continues to rise. Attacker withdraws approximately $6.26 million before intervention.",
+  "source_url": "https://www.web3isgoinggreat.com/single/hyperliquid-manipulation"
+ },
+ {
+  "id": "jelly#6",
+  "slug": "jelly",
+  "coingecko_id": "jelly-my-jelly",
+  "date": "2025-03-26",
+  "event": "Binance and OKX list JELLY perpetuals, adding further spot price pressure. Community members allege competitor coordination.",
+  "source_url": "https://cryptoslate.com/binance-listing-manipulated-jelly-token-spurs-ftx-like-takedown-rumors-for-hyperliquid/"
+ },
+ {
+  "id": "jelly#7",
+  "slug": "jelly",
+  "coingecko_id": "jelly-my-jelly",
+  "date": "2025-03-26",
+  "event": "Hyperliquid validators reach emergency quorum within approximately two minutes. JELLY perpetuals are delisted and all positions force-settled at $0.0095, far below the market price of approximately $0.50.",
+  "source_url": "https://www.coindesk.com/markets/2025/03/26/hyperliquid-delists-jellyjelly-after-vault-squeezed-in-usd13m-tussle"
+ },
+ {
+  "id": "jelly#8",
+  "slug": "jelly",
+  "coingecko_id": "jelly-my-jelly",
+  "date": "2025-03-26",
+  "event": "HYPE token drops up to 22% following the delisting controversy. Arthur Hayes publicly states Hyperliquid is not decentralized.",
+  "source_url": "https://www.cryptopolitan.com/arthur-hayes-calls-hyperliquid-demise/"
+ },
+ {
+  "id": "jelly#9",
+  "slug": "jelly",
+  "coingecko_id": "jelly-my-jelly",
+  "date": "2025-03-27",
+  "event": "ZachXBT publishes on-chain analysis linking attacking wallets to Binance and other CEX funding sources. He criticizes Hyperliquid for selective enforcement and inconsistency with prior hack responses.",
+  "source_url": "https://thenewscrypto.com/zachxbt-raises-decentralization-questions-to-hyperliquid-post-jelly-response/"
+ },
+ {
+  "id": "jelly#10",
+  "slug": "jelly",
+  "coingecko_id": "jelly-my-jelly",
+  "date": "2025-03-28",
+  "event": "Hyperliquid announces JELLY long holders will be reimbursed at $0.037555 (vs $0.0095 settlement price) by the Hyper Foundation, except flagged addresses.",
+  "source_url": "https://www.cryptotimes.io/2025/03/28/hyperliquid-to-refund-jelly-traders-updates-its-risk-strategy/"
+ },
+ {
+  "id": "jelly#11",
+  "slug": "jelly",
+  "coingecko_id": "jelly-my-jelly",
+  "date": "2025-03-28",
+  "event": "Hyperliquid announces four risk management reforms: HLP liquidator vault restructuring, ADL threshold changes, dynamic OI caps, and on-chain validator voting for asset delisting.",
+  "source_url": "https://cryptopotato.com/hyperliquid-announces-key-risk-management-updates-following-jelly-market-incident/"
+ },
+ {
+  "id": "jelly#12",
+  "slug": "jelly",
+  "coingecko_id": "jelly-my-jelly",
+  "date": "2025-04-10",
+  "event": "CoinDesk reports on lasting reputational and capital flight impact from the JELLY incident, noting HLP vault deposits declined significantly amid decentralization concerns.",
+  "source_url": "https://www.coindesk.com/business/2025/04/10/how-the-hype-for-hyperliquid-s-vault-evaporated-on-concerns-over-centralization"
+ },
+ {
+  "id": "libra-token#15",
+  "slug": "libra-token",
+  "coingecko_id": "libra-5",
+  "date": "2026-09-29",
+  "event": "U.S. District Judge Jennifer L. Rochon (S.D.N.Y.) grants every motion to dismiss in Hurlock v. Kelsier Ventures, the LIBRA/M3M3 class action naming Kelsier, Hayden Davis, Meteora and Benjamin Chow; the amended complaint is dismissed with prejudice, leave to amend is denied and the case is closed. The court did not find whether the alleged conduct did or did not happen.",
+  "source_url": "https://solanacompass.com/news/judge-dismisses-libra-and-m3m3-memecoin-class-action-against-meteora-and-ben-chow"
+ },
+ {
+  "id": "melania-memecoin#0",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-01-17",
+  "event": "$TRUMP memecoin launches on Solana, two days before $MELANIA. Context for the rapid celebrity-memecoin environment into which $MELANIA launched.",
+  "source_url": "https://www.dlnews.com/articles/markets/melania-trump-launches-memecoin-on-solana-after-trump-coin/"
+ },
+ {
+  "id": "melania-memecoin#1",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-01-19",
+  "event": "Approximately 24 wallets purchase $2.6 million of $MELANIA within 2.5 minutes before the public announcement, per Financial Times on-chain analysis.",
+  "source_url": "https://fortune.com/2025/05/07/melania-trump-memecoin-anonymous-traders-100-million-payday/"
+ },
+ {
+  "id": "melania-memecoin#2",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-01-19",
+  "event": "Melania Trump posts '$MELANIA is live' on X and Truth Social. Token launches publicly on Solana. Price surges approximately 550% from ~$2.00 to ~$12.95.",
+  "source_url": "https://www.dlnews.com/articles/markets/melania-trump-launches-memecoin-on-solana-after-trump-coin/"
+ },
+ {
+  "id": "melania-memecoin#3",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-01-20",
+  "event": "$MELANIA reaches all-time high of approximately $13.05–$13.73 and peak market cap of approximately $1.6–$1.73 billion. Pre-launch insider wallets begin selling; 81% of insider sales execute within 12 hours of launch.",
+  "source_url": "https://www.financemagnates.com/trending/melania-trump-meme-coin-a-98-crash-and-the-pump-and-dump-party/"
+ },
+ {
+  "id": "melania-memecoin#4",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-02-14",
+  "event": "Argentine President Javier Milei promotes $LIBRA on X. The token, also created by Hayden Davis and Kelsier Ventures, collapses approximately 90–95% within hours, triggering a scandal that draws scrutiny to Davis's earlier work on $MELANIA.",
+  "source_url": "https://fortune.com/crypto/2025/02/18/javier-milei-memecoin-libra-cryptocurrency-crash-argentina-federal-judge-investigation/"
+ },
+ {
+  "id": "melania-memecoin#5",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-02-17",
+  "event": "Hayden Davis gives interview to Coffeezilla, acknowledging he launched both $MELANIA and $LIBRA and that his team 'sniped' both tokens at contract deployment. Davis offers a defensive-sniping justification.",
+  "source_url": "https://www.coindesk.com/business/2025/02/17/javier-milei-memecoin-creator-also-launched-melania-admits-to-sniping-tokens"
+ },
+ {
+  "id": "melania-memecoin#6",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-02-17",
+  "event": "Benjamin Chow resigns from Meteora following the LIBRA controversy. Chow states he held no tokens and had no insider information.",
+  "source_url": "https://cryptonews.com/news/meteora-founder-accused-of-using-melania-trump-milei-for-57m-memecoin-scam/"
+ },
+ {
+  "id": "melania-memecoin#7",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-02-27",
+  "event": "SEC Division of Corporation Finance issues staff statement concluding memecoins of the described type are not securities under federal law. Commissioner Crenshaw dissents.",
+  "source_url": "https://www.sec.gov/newsroom/speeches-statements/staff-statement-meme-coins"
+ },
+ {
+  "id": "melania-memecoin#8",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-03-13",
+  "event": "Argentine prosecutor Gregorio Dalbón files a motion requesting a judge issue an Interpol Red Notice for Hayden Davis, citing him as a principal actor behind $LIBRA and noting flight risk due to financial resources.",
+  "source_url": "https://fortune.com/crypto/2025/03/13/hayden-davis-javier-milei-interpol-red-notice-prosecutor-asked-judge-melania/"
+ },
+ {
+  "id": "melania-memecoin#9",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-04-15",
+  "event": "Bubblemaps publishes on-chain analysis reporting 50 million $MELANIA tokens (~$30 million) moved from community fund to insider wallets (address 'Cq2Tj6'). Token price has fallen approximately 96% from ATH. Team-linked wallets reportedly control ~92% of total supply.",
+  "source_url": "https://decrypt.co/313866/melania-solana-meme-coin-dumps-bubblemaps"
+ },
+ {
+  "id": "melania-memecoin#11",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-05-07",
+  "event": "Fortune and Financial Times investigations publish findings that approximately 24 wallets purchased $2.6 million of $MELANIA before the launch announcement, generating approximately $99.6 million in profits.",
+  "source_url": "https://fortune.com/2025/05/07/melania-trump-memecoin-anonymous-traders-100-million-payday/"
+ },
+ {
+  "id": "melania-memecoin#14",
+  "slug": "melania-memecoin",
+  "coingecko_id": "melania-meme",
+  "date": "2025-10-23",
+  "event": "Burwick Law files Second Amended Class Action Complaint in Hurlock v. Kelsier Ventures, naming Benjamin Chow, Hayden Davis, and family members as defendants. Complaint alleges 15-token fraud 'factory' and cites anonymous whistleblower and text messages from Davis.",
+  "source_url": "https://fortune.com/crypto/2025/10/23/melania-trump-memecoin-conspiracy-court-filing-benjamin-chow-hayden-davis/"
+ },
+ {
+  "id": "pudgy-penguins#4",
+  "slug": "pudgy-penguins",
+  "coingecko_id": "pudgy-penguins",
+  "date": "2023-10-20",
+  "event": "PEI Licensing (Original Penguin/Perry Ellis) sends Pudgy Penguins a cease-and-desist letter over alleged trademark infringement.",
+  "source_url": "https://decrypt.co/360169/penguin-apparel-brand-targets-pudgy-trademark-infringement-lawsuit"
+ },
+ {
+  "id": "pudgy-penguins#5",
+  "slug": "pudgy-penguins",
+  "coingecko_id": "pudgy-penguins",
+  "date": "2024-07-23",
+  "event": "Igloo Inc., the company behind Pudgy Penguins, announces an $11 million-plus funding round led by Founders Fund.",
+  "source_url": "https://www.axios.com/2024/07/23/pudgy-penguins-igloo-nft-founders-fund-11m"
+ },
+ {
+  "id": "wen#0",
+  "slug": "wen",
+  "coingecko_id": "wen-4",
+  "date": "2024-01-25",
+  "event": "Meow announces that 70% of WEN's supply will be airdropped to over a million eligible Solana wallets",
+  "source_url": "https://decrypt.co/214282/wen-token-over-million-wallets-eligible-solana-meme-coin-airdrop"
+ },
+ {
+  "id": "wen#2",
+  "slug": "wen",
+  "coingecko_id": "wen-4",
+  "date": "2024-01-29",
+  "event": "Airdrop claim window closes; unclaimed tokens (over 27% of total supply) are burned",
+  "source_url": "https://decrypt.co/214643/solana-traders-wen-wild-ride-after-burning-35-million-tokens"
+ },
+ {
+  "id": "gigachad-giga#1",
+  "slug": "gigachad-giga",
+  "coingecko_id": "gigachad-2",
+  "date": "2024-06-12",
+  "event": "SEC charges Joshua Goltry and JAG Capital Advisors LLC with defrauding investors of at least $3 million via a purported equity fund; Goltry later became a prominent GIGA promoter.",
+  "source_url": "https://www.sec.gov/news/press-release/2024-72"
+ },
+ {
+  "id": "gigachad-giga#2",
+  "slug": "gigachad-giga",
+  "coingecko_id": "gigachad-2",
+  "date": "2024-07-08",
+  "event": "Consent judgment entered against Goltry and JAG Advisors in the SEC civil case, permanently enjoining future securities-law violations.",
+  "source_url": "https://www.sec.gov/litigation/litreleases/2024/lr26028.htm"
+ },
+ {
+  "id": "gigachad-giga#5",
+  "slug": "gigachad-giga",
+  "coingecko_id": "gigachad-2",
+  "date": "2025-11-25",
+  "event": "SEC issues administrative order permanently barring Joshua Goltry from the securities industry.",
+  "source_url": "https://www.sec.gov/files/litigation/admin/2025/ia-6929.pdf"
+ },
+ {
+  "id": "griffain#1",
+  "slug": "griffain",
+  "coingecko_id": "griffain",
+  "date": "2024-11-02",
+  "event": "GRIFFAIN token launched",
+  "source_url": "https://www.kucoin.com/research/project-reports/griffain-griffain"
+ },
+ {
+  "id": "griffain#2",
+  "slug": "griffain",
+  "coingecko_id": "griffain",
+  "date": "2024-11-11",
+  "event": "Early access program announced: first 1,000 AI agents available at 1 SOL each",
+  "source_url": "https://solanacompass.com/projects/griffain"
+ },
+ {
+  "id": "griffain#3",
+  "slug": "griffain",
+  "coingecko_id": "griffain",
+  "date": "2024-11-23",
+  "event": "Griffain platform publicly launched with initial 1,000 AI agents deployed",
+  "source_url": "https://www.kucoin.com/research/project-reports/griffain-griffain"
+ },
+ {
+  "id": "griffain#4",
+  "slug": "griffain",
+  "coingecko_id": "griffain",
+  "date": "2024-12-09",
+  "event": "Saga Genesis Token integration and interface enhancements introduced",
+  "source_url": "https://www.kucoin.com/research/project-reports/griffain-griffain"
+ },
+ {
+  "id": "griffain#5",
+  "slug": "griffain",
+  "coingecko_id": "griffain",
+  "date": "2024-12-11",
+  "event": "Bitget lists GRIFFAIN for trading",
+  "source_url": "https://x.com/bitgetglobal/status/1867177585626783941"
+ },
+ {
+  "id": "griffain#6",
+  "slug": "griffain",
+  "coingecko_id": "griffain",
+  "date": "2025-01-22",
+  "event": "GRIFFAIN reaches all-time high of approximately $0.6249, peak market cap near $624 million",
+  "source_url": "https://www.coingecko.com/en/coins/griffain"
+ },
+ {
+  "id": "griffain#7",
+  "slug": "griffain",
+  "coingecko_id": "griffain",
+  "date": "2025-12-31",
+  "event": "GRIFFAIN token ends 2025 approximately 94.95% below its January 2025 price level",
+  "source_url": "https://coincodex.com/crypto/griffain/"
+ },
+ {
+  "id": "griffain#8",
+  "slug": "griffain",
+  "coingecko_id": "griffain",
+  "date": "2026-02-24",
+  "event": "GRIFFAIN records all-time low of approximately $0.0073",
+  "source_url": "https://www.coingecko.com/en/coins/griffain"
+ }
+]

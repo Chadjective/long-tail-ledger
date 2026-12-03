@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+# CoinGecko's API terms (5 Sept 2025) do not allow redistributing their data and
+# ask that stored data be refreshed at least every 24 hours. Raw responses and
+# anything copied from them stay local and are never committed. Only derived
+# results (data/results/, thresholds.json) are published.
+.cache/
+data/raw/
+*.log

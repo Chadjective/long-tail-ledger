@@ -1,0 +1,702 @@
+[
+ {
+  "id": "act#4",
+  "category": "listing",
+  "confidence": "high",
+  "reason": "Binance listing named as cause of surge",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "act#5",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "All-time high only, no cause named",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "act#6",
+  "category": "other",
+  "confidence": "high",
+  "reason": "Commentary by ZachXBT on AI agent tokens",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "act#9",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Exchange identifies sellers, alleged manipulation; team investigation; mixed",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "act#10",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "All-time low only",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "bonk#0",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Token launch; person's rule: a deploy is not an endorsement",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "bonk#1",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Developers burn team tokens",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "bonk#3",
+  "category": "hack",
+  "confidence": "low",
+  "reason": "Malicious governance proposal drains treasury; exchanges pause transfers",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "bonk#4",
+  "category": "exchange_warning",
+  "confidence": "low",
+  "reason": "Exchange caution or monitoring label; person's rule: own category",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "chill-house#1",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "Media report of market-cap move only",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "chill-house#3",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Account behaviour, not an endorsement",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "dogwifhat#1",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Token launch; person's rule: a deploy is not an endorsement",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "dogwifhat#3",
+  "category": "listing",
+  "confidence": "high",
+  "reason": "Binance spot listing",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "dogwifhat#4",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Community crowdfunding campaign reaches target",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "dogwifhat#5",
+  "category": "price_milestone",
+  "confidence": "low",
+  "reason": "Market-cap ranking milestone, fundraiser momentum mentioned",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "dogwifhat#6",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "All-time high only",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "dogwifhat#7",
+  "category": "other",
+  "confidence": "high",
+  "reason": "ZachXBT accusation/commentary about campaign organizer",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "dogwifhat#8",
+  "category": "listing",
+  "confidence": "high",
+  "reason": "Coinbase spot listing",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "dogwifhat#9",
+  "category": "hack",
+  "confidence": "high",
+  "reason": "Official X account hijacked",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "dogwifhat#11",
+  "category": "legal",
+  "confidence": "high",
+  "reason": "SEC staff statement on meme coins",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "dogwifhat#12",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Community campaign organizer cancels Sphere campaign",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "dogwifhat#14",
+  "category": "exchange_warning",
+  "confidence": "low",
+  "reason": "Exchange caution or monitoring label; person's rule: own category",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "dogwifhat#15",
+  "category": "listing",
+  "confidence": "high",
+  "reason": "Binance delists WIF/BTC pair",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "fartcoin#0",
+  "category": "background",
+  "confidence": "low",
+  "reason": "Context only; person's rule: left out of results",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "fartcoin#1",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Token launch; person's rule: a deploy is not an endorsement",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "fartcoin#3",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "All-time high only",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "fartcoin#4",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Commentary in an investor letter",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "fartcoin#5",
+  "category": "listing",
+  "confidence": "low",
+  "reason": "Kraken listing; price drop tied to OTC sale",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "fartcoin#6",
+  "category": "price_milestone",
+  "confidence": "low",
+  "reason": "Price rally; macro backdrop only, no listed cause",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "fartcoin#7",
+  "category": "listing",
+  "confidence": "high",
+  "reason": "Coinbase listing announcement drives surge",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "fartcoin#8",
+  "category": "listing",
+  "confidence": "high",
+  "reason": "Coinbase trading begins",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "fartcoin#10",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Market manipulation; person's rule: not a hack",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "fartcoin#11",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "Price and market cap snapshot only",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#0",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Token launch; person's rule: a deploy is not an endorsement",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#1",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Launchpad product goes live",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#2",
+  "category": "promotion",
+  "confidence": "low",
+  "reason": "Surge attributed to Eliza launch and ai16z support",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#3",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "All-time high only",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#5",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "All-time low only",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#6",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "Price, volume and market-cap snapshot only",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "goatseus-maximus#0",
+  "category": "background",
+  "confidence": "low",
+  "reason": "Context only; person's rule: left out of results",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "goatseus-maximus#2",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Token launch; person's rule: a deploy is not an endorsement",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "goatseus-maximus#3",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Token launch; person's rule: a deploy is not an endorsement",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "goatseus-maximus#4",
+  "category": "promotion",
+  "confidence": "high",
+  "reason": "Truth Terminal endorses token",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "goatseus-maximus#5",
+  "category": "other",
+  "confidence": "high",
+  "reason": "CoinDesk media coverage",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "goatseus-maximus#6",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Ayrey discloses gifted holdings, no trading",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "goatseus-maximus#7",
+  "category": "listing",
+  "confidence": "high",
+  "reason": "Binance and OKX launch perpetual futures",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "goatseus-maximus#8",
+  "category": "hack",
+  "confidence": "high",
+  "reason": "X account hijacked via SIM swap",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "goatseus-maximus#9",
+  "category": "listing",
+  "confidence": "high",
+  "reason": "Bitget spot listing",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "goatseus-maximus#10",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "All-time high and market-cap milestone",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "goatseus-maximus#12",
+  "category": "other",
+  "confidence": "high",
+  "reason": "CoinDesk feature coverage",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "goatseus-maximus#13",
+  "category": "other",
+  "confidence": "high",
+  "reason": "TechCrunch profile coverage",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "goatseus-maximus#14",
+  "category": "listing",
+  "confidence": "high",
+  "reason": "Bithumb delists GOAT",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#0",
+  "category": "promotion",
+  "confidence": "high",
+  "reason": "Celebrity launches token",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#1",
+  "category": "insider",
+  "confidence": "high",
+  "reason": "Bubblemaps reports insider buying at launch",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#2",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Product relaunch with token payments announced",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#3",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Product website launches with token payments",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#4",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "Peak market cap and ATH only",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#5",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Partnership announced and holdings loaned to market makers",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#6",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Casino product announced with token use",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#8",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Figurehead joins launchpad; token migration planned",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "iggy-azalea-mother-memecoin#9",
+  "category": "legal",
+  "confidence": "high",
+  "reason": "Federal class action filed",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "jelly#0",
+  "category": "promotion",
+  "confidence": "high",
+  "reason": "Public launch by named founders",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "jelly#3",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Market manipulation; person's rule: not a hack",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "jelly#4",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Market manipulation; person's rule: not a hack",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "jelly#5",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Market manipulation; person's rule: not a hack",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "jelly#6",
+  "category": "listing",
+  "confidence": "high",
+  "reason": "Binance and OKX list JELLY perpetuals",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "jelly#7",
+  "category": "listing",
+  "confidence": "low",
+  "reason": "Hyperliquid delists perpetuals and force-settles positions",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "jelly#8",
+  "category": "other",
+  "confidence": "low",
+  "reason": "HYPE price drop and Arthur Hayes commentary",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "jelly#9",
+  "category": "other",
+  "confidence": "high",
+  "reason": "ZachXBT on-chain analysis and criticism",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "jelly#10",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Venue reimbursement of long holders",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "jelly#11",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Venue risk-management reforms",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "jelly#12",
+  "category": "other",
+  "confidence": "high",
+  "reason": "CoinDesk coverage of aftermath",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "libra-token#15",
+  "category": "legal",
+  "confidence": "high",
+  "reason": "Court dismisses class action",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "melania-memecoin#0",
+  "category": "background",
+  "confidence": "low",
+  "reason": "Context only; person's rule: left out of results",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "melania-memecoin#1",
+  "category": "insider",
+  "confidence": "high",
+  "reason": "Wallets buy before public announcement",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "melania-memecoin#2",
+  "category": "promotion",
+  "confidence": "high",
+  "reason": "Figurehead announces launch",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "melania-memecoin#3",
+  "category": "price_milestone",
+  "confidence": "low",
+  "reason": "Reports the all-time high",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "melania-memecoin#4",
+  "category": "other",
+  "confidence": "low",
+  "reason": "About LIBRA, a different token",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "melania-memecoin#5",
+  "category": "insider",
+  "confidence": "high",
+  "reason": "Creator admits team sniped tokens at deployment",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "melania-memecoin#6",
+  "category": "other",
+  "confidence": "low",
+  "reason": "Meteora executive resigns; not token team",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "melania-memecoin#7",
+  "category": "legal",
+  "confidence": "high",
+  "reason": "SEC staff statement",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "melania-memecoin#8",
+  "category": "legal",
+  "confidence": "high",
+  "reason": "Prosecutor seeks Interpol Red Notice",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "melania-memecoin#9",
+  "category": "insider",
+  "confidence": "high",
+  "reason": "Bubblemaps: tokens moved to insider wallets",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "melania-memecoin#11",
+  "category": "insider",
+  "confidence": "high",
+  "reason": "Investigations report pre-launch wallet purchases and profits",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "melania-memecoin#14",
+  "category": "legal",
+  "confidence": "high",
+  "reason": "Amended class action complaint filed",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "pudgy-penguins#4",
+  "category": "legal",
+  "confidence": "high",
+  "reason": "Trademark cease-and-desist letter",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "pudgy-penguins#5",
+  "category": "team",
+  "confidence": "low",
+  "reason": "Funding round; person's rule: team action",
+  "decidedBy": "person (rule)"
+ },
+ {
+  "id": "wen#0",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Team announces airdrop of 70% supply",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "wen#2",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Unclaimed tokens burned",
+  "decidedBy": "agent"
+ },
+ {
+  "id": "gigachad-giga#1",
+  "category": "legal",
+  "confidence": "high",
+  "reason": "SEC charges a person linked to the token",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "gigachad-giga#2",
+  "category": "legal",
+  "confidence": "high",
+  "reason": "Court judgment in SEC case",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "gigachad-giga#5",
+  "category": "legal",
+  "confidence": "high",
+  "reason": "SEC bar order",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "griffain#1",
+  "category": "other",
+  "confidence": "high",
+  "reason": "Token launch; person's rule: a deploy is not an endorsement",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "griffain#2",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Team announces early access programme",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "griffain#3",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Platform launch by the team",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "griffain#4",
+  "category": "team",
+  "confidence": "high",
+  "reason": "Product integration by the team",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "griffain#5",
+  "category": "listing",
+  "confidence": "high",
+  "reason": "Bitget lists the token",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "griffain#6",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "Reports the all-time high",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "griffain#7",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "Reports a price level",
+  "decidedBy": "review (flagged to person)"
+ },
+ {
+  "id": "griffain#8",
+  "category": "price_milestone",
+  "confidence": "high",
+  "reason": "Reports the all-time low",
+  "decidedBy": "review (flagged to person)"
+ }
+]

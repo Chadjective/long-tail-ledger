@@ -1,0 +1,584 @@
+[
+  {
+    "id": "act#4",
+    "category": "listing",
+    "confidence": "high",
+    "reason": "Binance listing named as cause of surge"
+  },
+  {
+    "id": "act#5",
+    "category": "price_milestone",
+    "confidence": "high",
+    "reason": "All-time high only, no cause named"
+  },
+  {
+    "id": "act#6",
+    "category": "other",
+    "confidence": "high",
+    "reason": "Commentary by ZachXBT on AI agent tokens"
+  },
+  {
+    "id": "act#9",
+    "category": "other",
+    "confidence": "low",
+    "reason": "Exchange identifies sellers, alleged manipulation; team investigation; mixed"
+  },
+  {
+    "id": "act#10",
+    "category": "price_milestone",
+    "confidence": "high",
+    "reason": "All-time low only"
+  },
+  {
+    "id": "bonk#0",
+    "category": "promotion",
+    "confidence": "low",
+    "reason": "Public launch with community airdrop"
+  },
+  {
+    "id": "bonk#1",
+    "category": "team",
+    "confidence": "high",
+    "reason": "Developers burn team tokens"
+  },
+  {
+    "id": "bonk#3",
+    "category": "hack",
+    "confidence": "low",
+    "reason": "Malicious governance proposal drains treasury; exchanges pause transfers"
+  },
+  {
+    "id": "bonk#4",
+    "category": "listing",
+    "confidence": "low",
+    "reason": "Exchange designates token cautionary trading asset"
+  },
+  {
+    "id": "chill-house#1",
+    "category": "price_milestone",
+    "confidence": "high",
+    "reason": "Media report of market-cap move only"
+  },
+  {
+    "id": "chill-house#3",
+    "category": "promotion",
+    "confidence": "low",
+    "reason": "Token's own X account post; price rises to ATH"
+  },
+  {
+    "id": "dash#1",
+    "category": "insider",
+    "confidence": "low",
+    "reason": "Instamine of 10% supply in first 48 hours"
+  },
+  {
+    "id": "dogwifhat#1",
+    "category": "promotion",
+    "confidence": "low",
+    "reason": "Token deployed/launched by anonymous developer"
+  },
+  {
+    "id": "dogwifhat#3",
+    "category": "listing",
+    "confidence": "high",
+    "reason": "Binance spot listing"
+  },
+  {
+    "id": "dogwifhat#4",
+    "category": "other",
+    "confidence": "low",
+    "reason": "Community crowdfunding campaign reaches target"
+  },
+  {
+    "id": "dogwifhat#5",
+    "category": "price_milestone",
+    "confidence": "low",
+    "reason": "Market-cap ranking milestone, fundraiser momentum mentioned"
+  },
+  {
+    "id": "dogwifhat#6",
+    "category": "price_milestone",
+    "confidence": "high",
+    "reason": "All-time high only"
+  },
+  {
+    "id": "dogwifhat#7",
+    "category": "other",
+    "confidence": "high",
+    "reason": "ZachXBT accusation/commentary about campaign organizer"
+  },
+  {
+    "id": "dogwifhat#8",
+    "category": "listing",
+    "confidence": "high",
+    "reason": "Coinbase spot listing"
+  },
+  {
+    "id": "dogwifhat#9",
+    "category": "hack",
+    "confidence": "high",
+    "reason": "Official X account hijacked"
+  },
+  {
+    "id": "dogwifhat#11",
+    "category": "legal",
+    "confidence": "high",
+    "reason": "SEC staff statement on meme coins"
+  },
+  {
+    "id": "dogwifhat#12",
+    "category": "other",
+    "confidence": "low",
+    "reason": "Community campaign organizer cancels Sphere campaign"
+  },
+  {
+    "id": "dogwifhat#14",
+    "category": "listing",
+    "confidence": "low",
+    "reason": "Binance monitoring tag on WIF"
+  },
+  {
+    "id": "dogwifhat#15",
+    "category": "listing",
+    "confidence": "high",
+    "reason": "Binance delists WIF/BTC pair"
+  },
+  {
+    "id": "fartcoin#0",
+    "category": "other",
+    "confidence": "low",
+    "reason": "Launch of AI chatbot that inspired token; context"
+  },
+  {
+    "id": "fartcoin#1",
+    "category": "promotion",
+    "confidence": "low",
+    "reason": "Token deployment on Pump.fun; Truth Terminal receives tokens"
+  },
+  {
+    "id": "fartcoin#3",
+    "category": "price_milestone",
+    "confidence": "high",
+    "reason": "All-time high only"
+  },
+  {
+    "id": "fartcoin#4",
+    "category": "insider",
+    "confidence": "low",
+    "reason": "Large holder OTC sale; also hedge fund letter commentary"
+  },
+  {
+    "id": "fartcoin#5",
+    "category": "listing",
+    "confidence": "low",
+    "reason": "Kraken listing; price drop tied to OTC sale"
+  },
+  {
+    "id": "fartcoin#6",
+    "category": "price_milestone",
+    "confidence": "low",
+    "reason": "Price rally; macro backdrop only, no listed cause"
+  },
+  {
+    "id": "fartcoin#7",
+    "category": "listing",
+    "confidence": "high",
+    "reason": "Coinbase listing announcement drives surge"
+  },
+  {
+    "id": "fartcoin#8",
+    "category": "listing",
+    "confidence": "high",
+    "reason": "Coinbase trading begins"
+  },
+  {
+    "id": "fartcoin#10",
+    "category": "other",
+    "confidence": "low",
+    "reason": "Alleged market manipulation on Hyperliquid; not a compromise"
+  },
+  {
+    "id": "fartcoin#11",
+    "category": "price_milestone",
+    "confidence": "high",
+    "reason": "Price and market cap snapshot only"
+  },
+  {
+    "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#0",
+    "category": "promotion",
+    "confidence": "low",
+    "reason": "Token launch on Pump.fun with volume stat"
+  },
+  {
+    "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#1",
+    "category": "team",
+    "confidence": "high",
+    "reason": "Launchpad product goes live"
+  },
+  {
+    "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#2",
+    "category": "promotion",
+    "confidence": "low",
+    "reason": "Surge attributed to Eliza launch and ai16z support"
+  },
+  {
+    "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#3",
+    "category": "price_milestone",
+    "confidence": "high",
+    "reason": "All-time high only"
+  },
+  {
+    "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#5",
+    "category": "price_milestone",
+    "confidence": "high",
+    "reason": "All-time low only"
+  },
+  {
+    "id": "fq1tyso61ah1tzodyjfswmzsd3gtoybbrnozxubz21p8#6",
+    "category": "price_milestone",
+    "confidence": "high",
+    "reason": "Price, volume and market-cap snapshot only"
+  },
+  {
+    "id": "goatseus-maximus#0",
+    "category": "other",
+    "confidence": "low",
+    "reason": "Truth Terminal X account launched; context"
+  },
+  {
+    "id": "goatseus-maximus#2",
+    "category": "promotion",
+    "confidence": "low",
+    "reason": "Token deployed on Pump.fun"
+  },
+  {
+    "id": "goatseus-maximus#3",
+    "category": "promotion",
+    "confidence": "low",
+    "reason": "Token launched on Pump.fun"
+  },
+  {
+    "id": "goatseus-maximus#4",
+    "category": "promotion",
+    "confidence": "high",
+    "reason": "Truth Terminal endorses token"
+  },
+  {
+    "id": "goatseus-maximus#5",
+    "category": "other",
+    "confidence": "high",
+    "reason": "CoinDesk media coverage"
+  },
+  {
+    "id": "goatseus-maximus#6",
+    "category": "other",
+    "confidence": "low",
+    "reason": "Ayrey discloses gifted holdings, no trading"
+  },
+  {
+    "id": "goatseus-maximus#7",
+    "category": "listing",
+    "confidence": "high",
+    "reason": "Binance and OKX launch perpetual futures"
+  },
+  {
+    "id": "goatseus-maximus#8",
+    "category": "hack",
+    "confidence": "high",
+    "reason": "X account hijacked via SIM swap"
+  },
+  {
+    "id": "goatseus-maximus#9",
+    "category": "listing",
+    "confidence": "high",
+    "reason": "Bitget spot listing"
+  },
+  {
+    "id": "goatseus-maximus#10",
+    "category": "price_milestone",
+    "confidence": "high",
+    "reason": "All-time high and market-cap milestone"
+  },
+  {
+    "id": "goatseus-maximus#12",
+    "category": "other",
+    "confidence": "high",
+    "reason": "CoinDesk feature coverage"
+  },
+  {
+    "id": "goatseus-maximus#13",
+    "category": "other",
+    "confidence": "high",
+    "reason": "TechCrunch profile coverage"
+  },
+  {
+    "id": "goatseus-maximus#14",
+    "category": "listing",
+    "confidence": "high",
+    "reason": "Bithumb delists GOAT"
+  },
+  {
+    "id": "iggy-azalea-mother-memecoin#0",
+    "category": "promotion",
+    "confidence": "high",
+    "reason": "Celebrity launches token"
+  },
+  {
+    "id": "iggy-azalea-mother-memecoin#1",
+    "category": "insider",
+    "confidence": "high",
+    "reason": "Bubblemaps reports insider buying at launch"
+  },
+  {
+    "id": "iggy-azalea-mother-memecoin#2",
+    "category": "team",
+    "confidence": "high",
+    "reason": "Product relaunch with token payments announced"
+  },
+  {
+    "id": "iggy-azalea-mother-memecoin#3",
+    "category": "team",
+    "confidence": "high",
+    "reason": "Product website launches with token payments"
+  },
+  {
+    "id": "iggy-azalea-mother-memecoin#4",
+    "category": "price_milestone",
+    "confidence": "high",
+    "reason": "Peak market cap and ATH only"
+  },
+  {
+    "id": "iggy-azalea-mother-memecoin#5",
+    "category": "team",
+    "confidence": "high",
+    "reason": "Partnership announced and holdings loaned to market makers"
+  },
+  {
+    "id": "iggy-azalea-mother-memecoin#6",
+    "category": "team",
+    "confidence": "high",
+    "reason": "Casino product announced with token use"
+  },
+  {
+    "id": "iggy-azalea-mother-memecoin#8",
+    "category": "team",
+    "confidence": "high",
+    "reason": "Figurehead joins launchpad; token migration planned"
+  },
+  {
+    "id": "iggy-azalea-mother-memecoin#9",
+    "category": "legal",
+    "confidence": "high",
+    "reason": "Federal class action filed"
+  },
+  {
+    "id": "jelly#0",
+    "category": "promotion",
+    "confidence": "high",
+    "reason": "Public launch by named founders"
+  },
+  {
+    "id": "jelly#3",
+    "category": "hack",
+    "confidence": "low",
+    "reason": "Coordinated wallets set up perp positions for exploit"
+  },
+  {
+    "id": "jelly#4",
+    "category": "hack",
+    "confidence": "low",
+    "reason": "Attacker pumps spot price; short liquidated into vault"
+  },
+  {
+    "id": "jelly#5",
+    "category": "hack",
+    "confidence": "low",
+    "reason": "Vault losses from attack; attacker withdraws funds"
+  },
+  {
+    "id": "jelly#6",
+    "category": "listing",
+    "confidence": "high",
+    "reason": "Binance and OKX list JELLY perpetuals"
+  },
+  {
+    "id": "jelly#7",
+    "category": "listing",
+    "confidence": "low",
+    "reason": "Hyperliquid delists perpetuals and force-settles positions"
+  },
+  {
+    "id": "jelly#8",
+    "category": "other",
+    "confidence": "low",
+    "reason": "HYPE price drop and Arthur Hayes commentary"
+  },
+  {
+    "id": "jelly#9",
+    "category": "other",
+    "confidence": "high",
+    "reason": "ZachXBT on-chain analysis and criticism"
+  },
+  {
+    "id": "jelly#10",
+    "category": "other",
+    "confidence": "low",
+    "reason": "Venue reimbursement of long holders"
+  },
+  {
+    "id": "jelly#11",
+    "category": "other",
+    "confidence": "low",
+    "reason": "Venue risk-management reforms"
+  },
+  {
+    "id": "jelly#12",
+    "category": "other",
+    "confidence": "high",
+    "reason": "CoinDesk coverage of aftermath"
+  },
+  {
+    "id": "libra-token#15",
+    "category": "legal",
+    "confidence": "high",
+    "reason": "Court dismisses class action"
+  },
+  {
+    "id": "melania-memecoin#0",
+    "category": "other",
+    "confidence": "low",
+    "reason": "Context: TRUMP token launch"
+  },
+  {
+    "id": "melania-memecoin#1",
+    "category": "insider",
+    "confidence": "high",
+    "reason": "Wallets buy before public announcement"
+  },
+  {
+    "id": "melania-memecoin#2",
+    "category": "promotion",
+    "confidence": "high",
+    "reason": "Figurehead announces launch"
+  },
+  {
+    "id": "melania-memecoin#3",
+    "category": "insider",
+    "confidence": "low",
+    "reason": "ATH alongside pre-launch insider wallets selling"
+  },
+  {
+    "id": "melania-memecoin#4",
+    "category": "promotion",
+    "confidence": "low",
+    "reason": "President promotes LIBRA; token collapses"
+  },
+  {
+    "id": "melania-memecoin#5",
+    "category": "insider",
+    "confidence": "high",
+    "reason": "Creator admits team sniped tokens at deployment"
+  },
+  {
+    "id": "melania-memecoin#6",
+    "category": "other",
+    "confidence": "low",
+    "reason": "Meteora executive resigns; not token team"
+  },
+  {
+    "id": "melania-memecoin#7",
+    "category": "legal",
+    "confidence": "high",
+    "reason": "SEC staff statement"
+  },
+  {
+    "id": "melania-memecoin#8",
+    "category": "legal",
+    "confidence": "high",
+    "reason": "Prosecutor seeks Interpol Red Notice"
+  },
+  {
+    "id": "melania-memecoin#9",
+    "category": "insider",
+    "confidence": "high",
+    "reason": "Bubblemaps: tokens moved to insider wallets"
+  },
+  {
+    "id": "melania-memecoin#11",
+    "category": "insider",
+    "confidence": "high",
+    "reason": "Investigations report pre-launch wallet purchases and profits"
+  },
+  {
+    "id": "melania-memecoin#14",
+    "category": "legal",
+    "confidence": "high",
+    "reason": "Amended class action complaint filed"
+  },
+  {
+    "id": "pudgy-penguins#4",
+    "category": "legal",
+    "confidence": "high",
+    "reason": "Trademark cease-and-desist letter"
+  },
+  {
+    "id": "pudgy-penguins#5",
+    "category": "team",
+    "confidence": "low",
+    "reason": "Company announces funding round"
+  },
+  {
+    "id": "rain#4",
+    "category": "team",
+    "confidence": "low",
+    "reason": "Company raises Series B funding"
+  },
+  {
+    "id": "rain#5",
+    "category": "legal",
+    "confidence": "high",
+    "reason": "Regulator grants in-principle approval"
+  },
+  {
+    "id": "rain#7",
+    "category": "legal",
+    "confidence": "high",
+    "reason": "Regulator grants full permission"
+  },
+  {
+    "id": "rain#8",
+    "category": "hack",
+    "confidence": "high",
+    "reason": "Unauthorized wallet outflows"
+  },
+  {
+    "id": "rain#9",
+    "category": "hack",
+    "confidence": "high",
+    "reason": "Alleged wallet exploit begins"
+  },
+  {
+    "id": "rain#11",
+    "category": "hack",
+    "confidence": "high",
+    "reason": "ZachXBT identifies exploit and outflows"
+  },
+  {
+    "id": "rain#12",
+    "category": "hack",
+    "confidence": "high",
+    "reason": "Rain acknowledges security incident"
+  },
+  {
+    "id": "wen#0",
+    "category": "team",
+    "confidence": "high",
+    "reason": "Team announces airdrop of 70% supply"
+  },
+  {
+    "id": "wen#2",
+    "category": "team",
+    "confidence": "high",
+    "reason": "Unclaimed tokens burned"
+  }
+]
