@@ -1,0 +1,2250 @@
+{
+ "asOf": "2026-12-03",
+ "method": "Tokens in CoinGecko's pump-fun category with a daily price history. Day 0 is the first day CoinGecko has a price. A token still trades on day N if, in the 7 days starting day N, CoinGecko reports a price and the median daily volume is at least $1,000; it is actively traded at $100,000 or more. Only tokens whose history could reach day N + 6 by the snapshot day count at day N.",
+ "definitions": {
+  "leftLaunchStage": "A pump.fun token leaves its launch stage when it graduates from the pump.fun bonding curve to a regular DEX pool. The snapshot has no graduation date for every token, so the study uses CoinGecko's own listing as the marker: a token in the pump-fun category with a CoinGecko price history is counted as having left the launch stage, from its first CoinGecko price. In the deep on-chain sample this held for 375 of 375 pump.fun-category tokens, which had a pool on a DEX other than the bonding curve (\"pump-fun\").",
+  "stillTrades": "Median daily volume of at least $1,000 over the 7 days starting day N, with a CoinGecko price on at least one of those days.",
+  "activelyTraded": "The same, with a median daily volume of at least $100,000 (the study's bar for a living token).",
+  "notSupported": "The exact graduation day is not in the data for most tokens (pool lists show current pools, not the first one), so day 0 is CoinGecko's first price, which can be later than graduation. CoinGecko reports a volume on every day it has a price, so 'any trading at all' cannot be told apart from a token that has stopped trading; a volume bar is used instead."
+ },
+ "thresholds": {
+  "window": 7,
+  "tradesMinVolume": 1000,
+  "activeMinVolume": 100000
+ },
+ "population": {
+  "pumpFunCategory": 3106,
+  "withHistory": 3106,
+  "noHistory": 0
+ },
+ "evidence": {
+  "bondingCurveDex": "pump-fun",
+  "deepSampleTokens": 375,
+  "withPoolOutsideBondingCurve": 375,
+  "onlyBondingCurve": 0
+ },
+ "horizons": [
+  {
+   "days": 30,
+   "followed": 3039,
+   "trading": 2000,
+   "share": 0.6581,
+   "active": {
+    "days": 30,
+    "followed": 3039,
+    "trading": 686,
+    "share": 0.2257
+   }
+  },
+  {
+   "days": 90,
+   "followed": 2784,
+   "trading": 1253,
+   "share": 0.4501,
+   "active": {
+    "days": 90,
+    "followed": 2784,
+    "trading": 359,
+    "share": 0.129
+   }
+  }
+ ],
+ "curve": [
+  {
+   "day": 0,
+   "followed": 3097,
+   "trades": 0.9793,
+   "active": 0.5777
+  },
+  {
+   "day": 1,
+   "followed": 3094,
+   "trades": 0.9674,
+   "active": 0.5323
+  },
+  {
+   "day": 2,
+   "followed": 3092,
+   "trades": 0.9518,
+   "active": 0.4884
+  },
+  {
+   "day": 3,
+   "followed": 3092,
+   "trades": 0.9431,
+   "active": 0.4554
+  },
+  {
+   "day": 4,
+   "followed": 3090,
+   "trades": 0.9243,
+   "active": 0.4243
+  },
+  {
+   "day": 5,
+   "followed": 3086,
+   "trades": 0.9076,
+   "active": 0.4034
+  },
+  {
+   "day": 6,
+   "followed": 3082,
+   "trades": 0.891,
+   "active": 0.3871
+  },
+  {
+   "day": 7,
+   "followed": 3078,
+   "trades": 0.8785,
+   "active": 0.371
+  },
+  {
+   "day": 8,
+   "followed": 3077,
+   "trades": 0.8645,
+   "active": 0.3572
+  },
+  {
+   "day": 9,
+   "followed": 3075,
+   "trades": 0.8485,
+   "active": 0.3434
+  },
+  {
+   "day": 10,
+   "followed": 3075,
+   "trades": 0.8332,
+   "active": 0.3304
+  },
+  {
+   "day": 11,
+   "followed": 3075,
+   "trades": 0.8221,
+   "active": 0.3246
+  },
+  {
+   "day": 12,
+   "followed": 3075,
+   "trades": 0.8127,
+   "active": 0.3145
+  },
+  {
+   "day": 13,
+   "followed": 3073,
+   "trades": 0.8028,
+   "active": 0.3078
+  },
+  {
+   "day": 14,
+   "followed": 3069,
+   "trades": 0.7924,
+   "active": 0.3004
+  },
+  {
+   "day": 15,
+   "followed": 3066,
+   "trades": 0.7815,
+   "active": 0.2965
+  },
+  {
+   "day": 16,
+   "followed": 3065,
+   "trades": 0.7739,
+   "active": 0.2914
+  },
+  {
+   "day": 17,
+   "followed": 3063,
+   "trades": 0.7578,
+   "active": 0.286
+  },
+  {
+   "day": 18,
+   "followed": 3063,
+   "trades": 0.7519,
+   "active": 0.2817
+  },
+  {
+   "day": 19,
+   "followed": 3062,
+   "trades": 0.7387,
+   "active": 0.2747
+  },
+  {
+   "day": 20,
+   "followed": 3060,
+   "trades": 0.7337,
+   "active": 0.2716
+  },
+  {
+   "day": 21,
+   "followed": 3058,
+   "trades": 0.7269,
+   "active": 0.2646
+  },
+  {
+   "day": 22,
+   "followed": 3056,
+   "trades": 0.7205,
+   "active": 0.2595
+  },
+  {
+   "day": 23,
+   "followed": 3053,
+   "trades": 0.7082,
+   "active": 0.2555
+  },
+  {
+   "day": 24,
+   "followed": 3050,
+   "trades": 0.7059,
+   "active": 0.2482
+  },
+  {
+   "day": 25,
+   "followed": 3049,
+   "trades": 0.691,
+   "active": 0.2427
+  },
+  {
+   "day": 26,
+   "followed": 3048,
+   "trades": 0.687,
+   "active": 0.2392
+  },
+  {
+   "day": 27,
+   "followed": 3046,
+   "trades": 0.6799,
+   "active": 0.2357
+  },
+  {
+   "day": 28,
+   "followed": 3044,
+   "trades": 0.6728,
+   "active": 0.2316
+  },
+  {
+   "day": 29,
+   "followed": 3042,
+   "trades": 0.6627,
+   "active": 0.2301
+  },
+  {
+   "day": 30,
+   "followed": 3039,
+   "trades": 0.6581,
+   "active": 0.2257
+  },
+  {
+   "day": 31,
+   "followed": 3034,
+   "trades": 0.6496,
+   "active": 0.2241
+  },
+  {
+   "day": 32,
+   "followed": 3032,
+   "trades": 0.6478,
+   "active": 0.22
+  },
+  {
+   "day": 33,
+   "followed": 3029,
+   "trades": 0.6411,
+   "active": 0.2139
+  },
+  {
+   "day": 34,
+   "followed": 3027,
+   "trades": 0.6373,
+   "active": 0.2104
+  },
+  {
+   "day": 35,
+   "followed": 3024,
+   "trades": 0.6283,
+   "active": 0.2083
+  },
+  {
+   "day": 36,
+   "followed": 3022,
+   "trades": 0.6257,
+   "active": 0.2035
+  },
+  {
+   "day": 37,
+   "followed": 3019,
+   "trades": 0.6148,
+   "active": 0.2064
+  },
+  {
+   "day": 38,
+   "followed": 3016,
+   "trades": 0.6107,
+   "active": 0.2026
+  },
+  {
+   "day": 39,
+   "followed": 3013,
+   "trades": 0.6084,
+   "active": 0.2018
+  },
+  {
+   "day": 40,
+   "followed": 3003,
+   "trades": 0.6044,
+   "active": 0.1998
+  },
+  {
+   "day": 41,
+   "followed": 2996,
+   "trades": 0.5955,
+   "active": 0.1989
+  },
+  {
+   "day": 42,
+   "followed": 2995,
+   "trades": 0.5907,
+   "active": 0.1957
+  },
+  {
+   "day": 43,
+   "followed": 2984,
+   "trades": 0.5841,
+   "active": 0.1914
+  },
+  {
+   "day": 44,
+   "followed": 2973,
+   "trades": 0.5826,
+   "active": 0.1884
+  },
+  {
+   "day": 45,
+   "followed": 2968,
+   "trades": 0.5785,
+   "active": 0.184
+  },
+  {
+   "day": 46,
+   "followed": 2965,
+   "trades": 0.5754,
+   "active": 0.1818
+  },
+  {
+   "day": 47,
+   "followed": 2958,
+   "trades": 0.5713,
+   "active": 0.1819
+  },
+  {
+   "day": 48,
+   "followed": 2952,
+   "trades": 0.5688,
+   "active": 0.1822
+  },
+  {
+   "day": 49,
+   "followed": 2950,
+   "trades": 0.5654,
+   "active": 0.181
+  },
+  {
+   "day": 50,
+   "followed": 2943,
+   "trades": 0.5613,
+   "active": 0.1814
+  },
+  {
+   "day": 51,
+   "followed": 2936,
+   "trades": 0.5531,
+   "active": 0.1785
+  },
+  {
+   "day": 52,
+   "followed": 2932,
+   "trades": 0.5529,
+   "active": 0.1743
+  },
+  {
+   "day": 53,
+   "followed": 2923,
+   "trades": 0.544,
+   "active": 0.1714
+  },
+  {
+   "day": 54,
+   "followed": 2912,
+   "trades": 0.5391,
+   "active": 0.169
+  },
+  {
+   "day": 55,
+   "followed": 2902,
+   "trades": 0.5358,
+   "active": 0.1695
+  },
+  {
+   "day": 56,
+   "followed": 2893,
+   "trades": 0.5299,
+   "active": 0.1676
+  },
+  {
+   "day": 57,
+   "followed": 2892,
+   "trades": 0.5284,
+   "active": 0.1649
+  },
+  {
+   "day": 58,
+   "followed": 2890,
+   "trades": 0.526,
+   "active": 0.1633
+  },
+  {
+   "day": 59,
+   "followed": 2886,
+   "trades": 0.5239,
+   "active": 0.1608
+  },
+  {
+   "day": 60,
+   "followed": 2882,
+   "trades": 0.5201,
+   "active": 0.1582
+  },
+  {
+   "day": 61,
+   "followed": 2876,
+   "trades": 0.5184,
+   "active": 0.1592
+  },
+  {
+   "day": 62,
+   "followed": 2874,
+   "trades": 0.5143,
+   "active": 0.1552
+  },
+  {
+   "day": 63,
+   "followed": 2865,
+   "trades": 0.5131,
+   "active": 0.1543
+  },
+  {
+   "day": 64,
+   "followed": 2855,
+   "trades": 0.5131,
+   "active": 0.1531
+  },
+  {
+   "day": 65,
+   "followed": 2849,
+   "trades": 0.5093,
+   "active": 0.1523
+  },
+  {
+   "day": 66,
+   "followed": 2847,
+   "trades": 0.5016,
+   "active": 0.1524
+  },
+  {
+   "day": 67,
+   "followed": 2845,
+   "trades": 0.4998,
+   "active": 0.1494
+  },
+  {
+   "day": 68,
+   "followed": 2844,
+   "trades": 0.4937,
+   "active": 0.1491
+  },
+  {
+   "day": 69,
+   "followed": 2839,
+   "trades": 0.4956,
+   "active": 0.149
+  },
+  {
+   "day": 70,
+   "followed": 2837,
+   "trades": 0.4924,
+   "active": 0.1495
+  },
+  {
+   "day": 71,
+   "followed": 2835,
+   "trades": 0.491,
+   "active": 0.1513
+  },
+  {
+   "day": 72,
+   "followed": 2834,
+   "trades": 0.4912,
+   "active": 0.1503
+  },
+  {
+   "day": 73,
+   "followed": 2831,
+   "trades": 0.4846,
+   "active": 0.148
+  },
+  {
+   "day": 74,
+   "followed": 2831,
+   "trades": 0.4793,
+   "active": 0.1469
+  },
+  {
+   "day": 75,
+   "followed": 2830,
+   "trades": 0.4753,
+   "active": 0.147
+  },
+  {
+   "day": 76,
+   "followed": 2827,
+   "trades": 0.4726,
+   "active": 0.1436
+  },
+  {
+   "day": 77,
+   "followed": 2822,
+   "trades": 0.4699,
+   "active": 0.1439
+  },
+  {
+   "day": 78,
+   "followed": 2819,
+   "trades": 0.4714,
+   "active": 0.1419
+  },
+  {
+   "day": 79,
+   "followed": 2816,
+   "trades": 0.4688,
+   "active": 0.142
+  },
+  {
+   "day": 80,
+   "followed": 2813,
+   "trades": 0.4689,
+   "active": 0.1408
+  },
+  {
+   "day": 81,
+   "followed": 2809,
+   "trades": 0.4706,
+   "active": 0.1385
+  },
+  {
+   "day": 82,
+   "followed": 2809,
+   "trades": 0.4692,
+   "active": 0.1363
+  },
+  {
+   "day": 83,
+   "followed": 2807,
+   "trades": 0.4667,
+   "active": 0.135
+  },
+  {
+   "day": 84,
+   "followed": 2804,
+   "trades": 0.464,
+   "active": 0.1362
+  },
+  {
+   "day": 85,
+   "followed": 2801,
+   "trades": 0.463,
+   "active": 0.1346
+  },
+  {
+   "day": 86,
+   "followed": 2796,
+   "trades": 0.4639,
+   "active": 0.133
+  },
+  {
+   "day": 87,
+   "followed": 2791,
+   "trades": 0.4583,
+   "active": 0.1297
+  },
+  {
+   "day": 88,
+   "followed": 2790,
+   "trades": 0.4541,
+   "active": 0.1283
+  },
+  {
+   "day": 89,
+   "followed": 2785,
+   "trades": 0.451,
+   "active": 0.1289
+  },
+  {
+   "day": 90,
+   "followed": 2784,
+   "trades": 0.4501,
+   "active": 0.129
+  },
+  {
+   "day": 91,
+   "followed": 2769,
+   "trades": 0.4453,
+   "active": 0.1257
+  },
+  {
+   "day": 92,
+   "followed": 2765,
+   "trades": 0.442,
+   "active": 0.1262
+  },
+  {
+   "day": 93,
+   "followed": 2760,
+   "trades": 0.4359,
+   "active": 0.1264
+  },
+  {
+   "day": 94,
+   "followed": 2753,
+   "trades": 0.4301,
+   "active": 0.1253
+  },
+  {
+   "day": 95,
+   "followed": 2749,
+   "trades": 0.4187,
+   "active": 0.1251
+  },
+  {
+   "day": 96,
+   "followed": 2741,
+   "trades": 0.4181,
+   "active": 0.1255
+  },
+  {
+   "day": 97,
+   "followed": 2738,
+   "trades": 0.4164,
+   "active": 0.1256
+  },
+  {
+   "day": 98,
+   "followed": 2735,
+   "trades": 0.4157,
+   "active": 0.1254
+  },
+  {
+   "day": 99,
+   "followed": 2732,
+   "trades": 0.4143,
+   "active": 0.1252
+  },
+  {
+   "day": 100,
+   "followed": 2728,
+   "trades": 0.4124,
+   "active": 0.1232
+  },
+  {
+   "day": 101,
+   "followed": 2720,
+   "trades": 0.407,
+   "active": 0.1239
+  },
+  {
+   "day": 102,
+   "followed": 2709,
+   "trades": 0.4057,
+   "active": 0.1244
+  },
+  {
+   "day": 103,
+   "followed": 2700,
+   "trades": 0.4044,
+   "active": 0.1237
+  },
+  {
+   "day": 104,
+   "followed": 2691,
+   "trades": 0.4069,
+   "active": 0.1245
+  },
+  {
+   "day": 105,
+   "followed": 2688,
+   "trades": 0.4089,
+   "active": 0.1217
+  },
+  {
+   "day": 106,
+   "followed": 2683,
+   "trades": 0.404,
+   "active": 0.1223
+  },
+  {
+   "day": 107,
+   "followed": 2678,
+   "trades": 0.4003,
+   "active": 0.1229
+  },
+  {
+   "day": 108,
+   "followed": 2671,
+   "trades": 0.4058,
+   "active": 0.1243
+  },
+  {
+   "day": 109,
+   "followed": 2666,
+   "trades": 0.4014,
+   "active": 0.1234
+  },
+  {
+   "day": 110,
+   "followed": 2657,
+   "trades": 0.3986,
+   "active": 0.1223
+  },
+  {
+   "day": 111,
+   "followed": 2653,
+   "trades": 0.3958,
+   "active": 0.1229
+  },
+  {
+   "day": 112,
+   "followed": 2641,
+   "trades": 0.3961,
+   "active": 0.1227
+  },
+  {
+   "day": 113,
+   "followed": 2640,
+   "trades": 0.397,
+   "active": 0.1216
+  },
+  {
+   "day": 114,
+   "followed": 2637,
+   "trades": 0.3917,
+   "active": 0.1202
+  },
+  {
+   "day": 115,
+   "followed": 2630,
+   "trades": 0.3916,
+   "active": 0.1194
+  },
+  {
+   "day": 116,
+   "followed": 2629,
+   "trades": 0.3876,
+   "active": 0.1198
+  },
+  {
+   "day": 117,
+   "followed": 2629,
+   "trades": 0.3861,
+   "active": 0.1198
+  },
+  {
+   "day": 118,
+   "followed": 2621,
+   "trades": 0.3861,
+   "active": 0.1206
+  },
+  {
+   "day": 119,
+   "followed": 2618,
+   "trades": 0.3827,
+   "active": 0.1215
+  },
+  {
+   "day": 120,
+   "followed": 2615,
+   "trades": 0.3843,
+   "active": 0.1208
+  },
+  {
+   "day": 121,
+   "followed": 2607,
+   "trades": 0.3809,
+   "active": 0.1208
+  },
+  {
+   "day": 122,
+   "followed": 2599,
+   "trades": 0.3828,
+   "active": 0.1208
+  },
+  {
+   "day": 123,
+   "followed": 2596,
+   "trades": 0.3837,
+   "active": 0.1213
+  },
+  {
+   "day": 124,
+   "followed": 2592,
+   "trades": 0.3843,
+   "active": 0.1223
+  },
+  {
+   "day": 125,
+   "followed": 2588,
+   "trades": 0.3814,
+   "active": 0.1202
+  },
+  {
+   "day": 126,
+   "followed": 2583,
+   "trades": 0.3779,
+   "active": 0.1189
+  },
+  {
+   "day": 127,
+   "followed": 2572,
+   "trades": 0.3791,
+   "active": 0.1178
+  },
+  {
+   "day": 128,
+   "followed": 2570,
+   "trades": 0.3724,
+   "active": 0.1171
+  },
+  {
+   "day": 129,
+   "followed": 2565,
+   "trades": 0.3723,
+   "active": 0.1177
+  },
+  {
+   "day": 130,
+   "followed": 2559,
+   "trades": 0.3701,
+   "active": 0.1165
+  },
+  {
+   "day": 131,
+   "followed": 2555,
+   "trades": 0.373,
+   "active": 0.1178
+  },
+  {
+   "day": 132,
+   "followed": 2549,
+   "trades": 0.3656,
+   "active": 0.1204
+  },
+  {
+   "day": 133,
+   "followed": 2545,
+   "trades": 0.3658,
+   "active": 0.121
+  },
+  {
+   "day": 134,
+   "followed": 2541,
+   "trades": 0.3691,
+   "active": 0.1212
+  },
+  {
+   "day": 135,
+   "followed": 2534,
+   "trades": 0.3694,
+   "active": 0.12
+  },
+  {
+   "day": 136,
+   "followed": 2531,
+   "trades": 0.3663,
+   "active": 0.1193
+  },
+  {
+   "day": 137,
+   "followed": 2529,
+   "trades": 0.3638,
+   "active": 0.1206
+  },
+  {
+   "day": 138,
+   "followed": 2526,
+   "trades": 0.3618,
+   "active": 0.12
+  },
+  {
+   "day": 139,
+   "followed": 2524,
+   "trades": 0.3645,
+   "active": 0.1216
+  },
+  {
+   "day": 140,
+   "followed": 2512,
+   "trades": 0.3611,
+   "active": 0.1206
+  },
+  {
+   "day": 141,
+   "followed": 2501,
+   "trades": 0.3615,
+   "active": 0.1192
+  },
+  {
+   "day": 142,
+   "followed": 2495,
+   "trades": 0.3619,
+   "active": 0.1194
+  },
+  {
+   "day": 143,
+   "followed": 2492,
+   "trades": 0.3632,
+   "active": 0.1184
+  },
+  {
+   "day": 144,
+   "followed": 2491,
+   "trades": 0.3589,
+   "active": 0.118
+  },
+  {
+   "day": 145,
+   "followed": 2485,
+   "trades": 0.3638,
+   "active": 0.1191
+  },
+  {
+   "day": 146,
+   "followed": 2480,
+   "trades": 0.3649,
+   "active": 0.119
+  },
+  {
+   "day": 147,
+   "followed": 2477,
+   "trades": 0.3694,
+   "active": 0.1167
+  },
+  {
+   "day": 148,
+   "followed": 2470,
+   "trades": 0.3664,
+   "active": 0.1186
+  },
+  {
+   "day": 149,
+   "followed": 2459,
+   "trades": 0.3648,
+   "active": 0.1179
+  },
+  {
+   "day": 150,
+   "followed": 2450,
+   "trades": 0.3649,
+   "active": 0.1184
+  },
+  {
+   "day": 151,
+   "followed": 2443,
+   "trades": 0.3627,
+   "active": 0.1208
+  },
+  {
+   "day": 152,
+   "followed": 2440,
+   "trades": 0.3615,
+   "active": 0.1205
+  },
+  {
+   "day": 153,
+   "followed": 2438,
+   "trades": 0.3581,
+   "active": 0.1185
+  },
+  {
+   "day": 154,
+   "followed": 2432,
+   "trades": 0.3577,
+   "active": 0.1197
+  },
+  {
+   "day": 155,
+   "followed": 2426,
+   "trades": 0.359,
+   "active": 0.1187
+  },
+  {
+   "day": 156,
+   "followed": 2423,
+   "trades": 0.3591,
+   "active": 0.1193
+  },
+  {
+   "day": 157,
+   "followed": 2418,
+   "trades": 0.3548,
+   "active": 0.1208
+  },
+  {
+   "day": 158,
+   "followed": 2410,
+   "trades": 0.3568,
+   "active": 0.1207
+  },
+  {
+   "day": 159,
+   "followed": 2402,
+   "trades": 0.3609,
+   "active": 0.1211
+  },
+  {
+   "day": 160,
+   "followed": 2398,
+   "trades": 0.3582,
+   "active": 0.1205
+  },
+  {
+   "day": 161,
+   "followed": 2390,
+   "trades": 0.3577,
+   "active": 0.1201
+  },
+  {
+   "day": 162,
+   "followed": 2384,
+   "trades": 0.3582,
+   "active": 0.1204
+  },
+  {
+   "day": 163,
+   "followed": 2374,
+   "trades": 0.3593,
+   "active": 0.1213
+  },
+  {
+   "day": 164,
+   "followed": 2366,
+   "trades": 0.3622,
+   "active": 0.1196
+  },
+  {
+   "day": 165,
+   "followed": 2359,
+   "trades": 0.3574,
+   "active": 0.1195
+  },
+  {
+   "day": 166,
+   "followed": 2353,
+   "trades": 0.3553,
+   "active": 0.1194
+  },
+  {
+   "day": 167,
+   "followed": 2345,
+   "trades": 0.3574,
+   "active": 0.1194
+  },
+  {
+   "day": 168,
+   "followed": 2338,
+   "trades": 0.3584,
+   "active": 0.1198
+  },
+  {
+   "day": 169,
+   "followed": 2334,
+   "trades": 0.3595,
+   "active": 0.1187
+  },
+  {
+   "day": 170,
+   "followed": 2327,
+   "trades": 0.3541,
+   "active": 0.1195
+  },
+  {
+   "day": 171,
+   "followed": 2319,
+   "trades": 0.3596,
+   "active": 0.1186
+  },
+  {
+   "day": 172,
+   "followed": 2311,
+   "trades": 0.357,
+   "active": 0.119
+  },
+  {
+   "day": 173,
+   "followed": 2308,
+   "trades": 0.351,
+   "active": 0.1196
+  },
+  {
+   "day": 174,
+   "followed": 2302,
+   "trades": 0.3514,
+   "active": 0.1186
+  },
+  {
+   "day": 175,
+   "followed": 2298,
+   "trades": 0.3516,
+   "active": 0.1175
+  },
+  {
+   "day": 176,
+   "followed": 2294,
+   "trades": 0.35,
+   "active": 0.1186
+  },
+  {
+   "day": 177,
+   "followed": 2289,
+   "trades": 0.3491,
+   "active": 0.118
+  },
+  {
+   "day": 178,
+   "followed": 2283,
+   "trades": 0.3517,
+   "active": 0.1178
+  },
+  {
+   "day": 179,
+   "followed": 2280,
+   "trades": 0.3496,
+   "active": 0.1154
+  },
+  {
+   "day": 180,
+   "followed": 2274,
+   "trades": 0.3558,
+   "active": 0.1179
+  },
+  {
+   "day": 181,
+   "followed": 2269,
+   "trades": 0.3526,
+   "active": 0.119
+  },
+  {
+   "day": 182,
+   "followed": 2264,
+   "trades": 0.352,
+   "active": 0.1184
+  },
+  {
+   "day": 183,
+   "followed": 2258,
+   "trades": 0.3481,
+   "active": 0.1196
+  },
+  {
+   "day": 184,
+   "followed": 2254,
+   "trades": 0.3469,
+   "active": 0.1202
+  },
+  {
+   "day": 185,
+   "followed": 2249,
+   "trades": 0.3473,
+   "active": 0.1196
+  },
+  {
+   "day": 186,
+   "followed": 2247,
+   "trades": 0.3485,
+   "active": 0.1184
+  },
+  {
+   "day": 187,
+   "followed": 2237,
+   "trades": 0.3478,
+   "active": 0.1185
+  },
+  {
+   "day": 188,
+   "followed": 2231,
+   "trades": 0.3487,
+   "active": 0.1188
+  },
+  {
+   "day": 189,
+   "followed": 2226,
+   "trades": 0.3509,
+   "active": 0.1181
+  },
+  {
+   "day": 190,
+   "followed": 2219,
+   "trades": 0.3502,
+   "active": 0.1185
+  },
+  {
+   "day": 191,
+   "followed": 2214,
+   "trades": 0.3455,
+   "active": 0.1183
+  },
+  {
+   "day": 192,
+   "followed": 2207,
+   "trades": 0.343,
+   "active": 0.1192
+  },
+  {
+   "day": 193,
+   "followed": 2203,
+   "trades": 0.3436,
+   "active": 0.1185
+  },
+  {
+   "day": 194,
+   "followed": 2200,
+   "trades": 0.3418,
+   "active": 0.1186
+  },
+  {
+   "day": 195,
+   "followed": 2191,
+   "trades": 0.3464,
+   "active": 0.1187
+  },
+  {
+   "day": 196,
+   "followed": 2187,
+   "trades": 0.3466,
+   "active": 0.1171
+  },
+  {
+   "day": 197,
+   "followed": 2180,
+   "trades": 0.3454,
+   "active": 0.1161
+  },
+  {
+   "day": 198,
+   "followed": 2174,
+   "trades": 0.3468,
+   "active": 0.1164
+  },
+  {
+   "day": 199,
+   "followed": 2165,
+   "trades": 0.3469,
+   "active": 0.1173
+  },
+  {
+   "day": 200,
+   "followed": 2163,
+   "trades": 0.3412,
+   "active": 0.1174
+  },
+  {
+   "day": 201,
+   "followed": 2158,
+   "trades": 0.3387,
+   "active": 0.1145
+  },
+  {
+   "day": 202,
+   "followed": 2155,
+   "trades": 0.3415,
+   "active": 0.1146
+  },
+  {
+   "day": 203,
+   "followed": 2145,
+   "trades": 0.3389,
+   "active": 0.1133
+  },
+  {
+   "day": 204,
+   "followed": 2140,
+   "trades": 0.3388,
+   "active": 0.1126
+  },
+  {
+   "day": 205,
+   "followed": 2134,
+   "trades": 0.3365,
+   "active": 0.1134
+  },
+  {
+   "day": 206,
+   "followed": 2129,
+   "trades": 0.3349,
+   "active": 0.1127
+  },
+  {
+   "day": 207,
+   "followed": 2123,
+   "trades": 0.3344,
+   "active": 0.1121
+  },
+  {
+   "day": 208,
+   "followed": 2121,
+   "trades": 0.3319,
+   "active": 0.1103
+  },
+  {
+   "day": 209,
+   "followed": 2118,
+   "trades": 0.331,
+   "active": 0.11
+  },
+  {
+   "day": 210,
+   "followed": 2110,
+   "trades": 0.327,
+   "active": 0.1095
+  },
+  {
+   "day": 211,
+   "followed": 2104,
+   "trades": 0.3351,
+   "active": 0.1098
+  },
+  {
+   "day": 212,
+   "followed": 2099,
+   "trades": 0.3268,
+   "active": 0.1096
+  },
+  {
+   "day": 213,
+   "followed": 2096,
+   "trades": 0.3292,
+   "active": 0.1054
+  },
+  {
+   "day": 214,
+   "followed": 2094,
+   "trades": 0.3247,
+   "active": 0.106
+  },
+  {
+   "day": 215,
+   "followed": 2090,
+   "trades": 0.3273,
+   "active": 0.1057
+  },
+  {
+   "day": 216,
+   "followed": 2086,
+   "trades": 0.325,
+   "active": 0.1045
+  },
+  {
+   "day": 217,
+   "followed": 2084,
+   "trades": 0.3253,
+   "active": 0.1032
+  },
+  {
+   "day": 218,
+   "followed": 2076,
+   "trades": 0.3266,
+   "active": 0.1045
+  },
+  {
+   "day": 219,
+   "followed": 2070,
+   "trades": 0.3232,
+   "active": 0.1048
+  },
+  {
+   "day": 220,
+   "followed": 2063,
+   "trades": 0.3238,
+   "active": 0.1052
+  },
+  {
+   "day": 221,
+   "followed": 2060,
+   "trades": 0.3199,
+   "active": 0.1058
+  },
+  {
+   "day": 222,
+   "followed": 2058,
+   "trades": 0.3226,
+   "active": 0.1069
+  },
+  {
+   "day": 223,
+   "followed": 2055,
+   "trades": 0.3246,
+   "active": 0.1061
+  },
+  {
+   "day": 224,
+   "followed": 2048,
+   "trades": 0.3208,
+   "active": 0.106
+  },
+  {
+   "day": 225,
+   "followed": 2039,
+   "trades": 0.3168,
+   "active": 0.1064
+  },
+  {
+   "day": 226,
+   "followed": 2035,
+   "trades": 0.3165,
+   "active": 0.1052
+  },
+  {
+   "day": 227,
+   "followed": 2033,
+   "trades": 0.3197,
+   "active": 0.1048
+  },
+  {
+   "day": 228,
+   "followed": 2033,
+   "trades": 0.3222,
+   "active": 0.1053
+  },
+  {
+   "day": 229,
+   "followed": 2030,
+   "trades": 0.3222,
+   "active": 0.1034
+  },
+  {
+   "day": 230,
+   "followed": 2025,
+   "trades": 0.3235,
+   "active": 0.1037
+  },
+  {
+   "day": 231,
+   "followed": 2020,
+   "trades": 0.3183,
+   "active": 0.104
+  },
+  {
+   "day": 232,
+   "followed": 2020,
+   "trades": 0.3149,
+   "active": 0.102
+  },
+  {
+   "day": 233,
+   "followed": 2012,
+   "trades": 0.3171,
+   "active": 0.1014
+  },
+  {
+   "day": 234,
+   "followed": 2009,
+   "trades": 0.3186,
+   "active": 0.1015
+  },
+  {
+   "day": 235,
+   "followed": 2006,
+   "trades": 0.3166,
+   "active": 0.1007
+  },
+  {
+   "day": 236,
+   "followed": 2000,
+   "trades": 0.315,
+   "active": 0.0995
+  },
+  {
+   "day": 237,
+   "followed": 1995,
+   "trades": 0.3158,
+   "active": 0.0997
+  },
+  {
+   "day": 238,
+   "followed": 1995,
+   "trades": 0.3208,
+   "active": 0.0997
+  },
+  {
+   "day": 239,
+   "followed": 1993,
+   "trades": 0.3186,
+   "active": 0.0998
+  },
+  {
+   "day": 240,
+   "followed": 1988,
+   "trades": 0.3199,
+   "active": 0.0991
+  },
+  {
+   "day": 241,
+   "followed": 1980,
+   "trades": 0.3157,
+   "active": 0.0995
+  },
+  {
+   "day": 242,
+   "followed": 1977,
+   "trades": 0.3126,
+   "active": 0.0981
+  },
+  {
+   "day": 243,
+   "followed": 1970,
+   "trades": 0.3193,
+   "active": 0.0964
+  },
+  {
+   "day": 244,
+   "followed": 1965,
+   "trades": 0.3196,
+   "active": 0.0967
+  },
+  {
+   "day": 245,
+   "followed": 1964,
+   "trades": 0.3162,
+   "active": 0.0952
+  },
+  {
+   "day": 246,
+   "followed": 1961,
+   "trades": 0.3146,
+   "active": 0.0948
+  },
+  {
+   "day": 247,
+   "followed": 1956,
+   "trades": 0.3165,
+   "active": 0.0956
+  },
+  {
+   "day": 248,
+   "followed": 1951,
+   "trades": 0.3142,
+   "active": 0.0953
+  },
+  {
+   "day": 249,
+   "followed": 1948,
+   "trades": 0.3142,
+   "active": 0.095
+  },
+  {
+   "day": 250,
+   "followed": 1946,
+   "trades": 0.315,
+   "active": 0.0935
+  },
+  {
+   "day": 251,
+   "followed": 1944,
+   "trades": 0.3164,
+   "active": 0.0936
+  },
+  {
+   "day": 252,
+   "followed": 1942,
+   "trades": 0.3157,
+   "active": 0.0937
+  },
+  {
+   "day": 253,
+   "followed": 1934,
+   "trades": 0.317,
+   "active": 0.0941
+  },
+  {
+   "day": 254,
+   "followed": 1929,
+   "trades": 0.3167,
+   "active": 0.0949
+  },
+  {
+   "day": 255,
+   "followed": 1917,
+   "trades": 0.3192,
+   "active": 0.096
+  },
+  {
+   "day": 256,
+   "followed": 1915,
+   "trades": 0.3123,
+   "active": 0.0961
+  },
+  {
+   "day": 257,
+   "followed": 1912,
+   "trades": 0.3101,
+   "active": 0.0962
+  },
+  {
+   "day": 258,
+   "followed": 1904,
+   "trades": 0.3151,
+   "active": 0.0966
+  },
+  {
+   "day": 259,
+   "followed": 1899,
+   "trades": 0.3144,
+   "active": 0.0958
+  },
+  {
+   "day": 260,
+   "followed": 1896,
+   "trades": 0.3128,
+   "active": 0.097
+  },
+  {
+   "day": 261,
+   "followed": 1889,
+   "trades": 0.3107,
+   "active": 0.0963
+  },
+  {
+   "day": 262,
+   "followed": 1882,
+   "trades": 0.3124,
+   "active": 0.0967
+  },
+  {
+   "day": 263,
+   "followed": 1878,
+   "trades": 0.3131,
+   "active": 0.0942
+  },
+  {
+   "day": 264,
+   "followed": 1871,
+   "trades": 0.3116,
+   "active": 0.0946
+  },
+  {
+   "day": 265,
+   "followed": 1868,
+   "trades": 0.3116,
+   "active": 0.0931
+  },
+  {
+   "day": 266,
+   "followed": 1862,
+   "trades": 0.3093,
+   "active": 0.0918
+  },
+  {
+   "day": 267,
+   "followed": 1851,
+   "trades": 0.309,
+   "active": 0.0913
+  },
+  {
+   "day": 268,
+   "followed": 1845,
+   "trades": 0.3084,
+   "active": 0.09
+  },
+  {
+   "day": 269,
+   "followed": 1837,
+   "trades": 0.3125,
+   "active": 0.0909
+  },
+  {
+   "day": 270,
+   "followed": 1833,
+   "trades": 0.3082,
+   "active": 0.0889
+  },
+  {
+   "day": 271,
+   "followed": 1830,
+   "trades": 0.3098,
+   "active": 0.0885
+  },
+  {
+   "day": 272,
+   "followed": 1828,
+   "trades": 0.3074,
+   "active": 0.0881
+  },
+  {
+   "day": 273,
+   "followed": 1825,
+   "trades": 0.3129,
+   "active": 0.0877
+  },
+  {
+   "day": 274,
+   "followed": 1822,
+   "trades": 0.3112,
+   "active": 0.0889
+  },
+  {
+   "day": 275,
+   "followed": 1814,
+   "trades": 0.312,
+   "active": 0.0877
+  },
+  {
+   "day": 276,
+   "followed": 1808,
+   "trades": 0.3097,
+   "active": 0.0885
+  },
+  {
+   "day": 277,
+   "followed": 1804,
+   "trades": 0.316,
+   "active": 0.0865
+  },
+  {
+   "day": 278,
+   "followed": 1799,
+   "trades": 0.3118,
+   "active": 0.085
+  },
+  {
+   "day": 279,
+   "followed": 1792,
+   "trades": 0.3125,
+   "active": 0.0854
+  },
+  {
+   "day": 280,
+   "followed": 1783,
+   "trades": 0.3102,
+   "active": 0.0858
+  },
+  {
+   "day": 281,
+   "followed": 1781,
+   "trades": 0.3116,
+   "active": 0.0853
+  },
+  {
+   "day": 282,
+   "followed": 1776,
+   "trades": 0.3074,
+   "active": 0.0861
+  },
+  {
+   "day": 283,
+   "followed": 1768,
+   "trades": 0.3026,
+   "active": 0.0871
+  },
+  {
+   "day": 284,
+   "followed": 1764,
+   "trades": 0.2993,
+   "active": 0.0873
+  },
+  {
+   "day": 285,
+   "followed": 1758,
+   "trades": 0.2992,
+   "active": 0.0887
+  },
+  {
+   "day": 286,
+   "followed": 1751,
+   "trades": 0.2947,
+   "active": 0.0874
+  },
+  {
+   "day": 287,
+   "followed": 1748,
+   "trades": 0.2975,
+   "active": 0.0892
+  },
+  {
+   "day": 288,
+   "followed": 1745,
+   "trades": 0.2974,
+   "active": 0.0865
+  },
+  {
+   "day": 289,
+   "followed": 1738,
+   "trades": 0.2986,
+   "active": 0.0875
+  },
+  {
+   "day": 290,
+   "followed": 1733,
+   "trades": 0.2949,
+   "active": 0.0871
+  },
+  {
+   "day": 291,
+   "followed": 1730,
+   "trades": 0.2954,
+   "active": 0.0855
+  },
+  {
+   "day": 292,
+   "followed": 1727,
+   "trades": 0.2976,
+   "active": 0.0863
+  },
+  {
+   "day": 293,
+   "followed": 1720,
+   "trades": 0.2994,
+   "active": 0.0866
+  },
+  {
+   "day": 294,
+   "followed": 1717,
+   "trades": 0.2941,
+   "active": 0.0874
+  },
+  {
+   "day": 295,
+   "followed": 1712,
+   "trades": 0.2944,
+   "active": 0.0859
+  },
+  {
+   "day": 296,
+   "followed": 1707,
+   "trades": 0.2958,
+   "active": 0.0855
+  },
+  {
+   "day": 297,
+   "followed": 1701,
+   "trades": 0.2934,
+   "active": 0.0852
+  },
+  {
+   "day": 298,
+   "followed": 1699,
+   "trades": 0.2908,
+   "active": 0.083
+  },
+  {
+   "day": 299,
+   "followed": 1697,
+   "trades": 0.2899,
+   "active": 0.0819
+  },
+  {
+   "day": 300,
+   "followed": 1693,
+   "trades": 0.2894,
+   "active": 0.0821
+  },
+  {
+   "day": 301,
+   "followed": 1685,
+   "trades": 0.289,
+   "active": 0.0825
+  },
+  {
+   "day": 302,
+   "followed": 1684,
+   "trades": 0.2898,
+   "active": 0.0837
+  },
+  {
+   "day": 303,
+   "followed": 1678,
+   "trades": 0.2872,
+   "active": 0.0828
+  },
+  {
+   "day": 304,
+   "followed": 1667,
+   "trades": 0.2855,
+   "active": 0.0834
+  },
+  {
+   "day": 305,
+   "followed": 1663,
+   "trades": 0.2844,
+   "active": 0.0848
+  },
+  {
+   "day": 306,
+   "followed": 1656,
+   "trades": 0.2814,
+   "active": 0.0839
+  },
+  {
+   "day": 307,
+   "followed": 1650,
+   "trades": 0.2842,
+   "active": 0.0818
+  },
+  {
+   "day": 308,
+   "followed": 1641,
+   "trades": 0.284,
+   "active": 0.081
+  },
+  {
+   "day": 309,
+   "followed": 1639,
+   "trades": 0.2819,
+   "active": 0.0805
+  },
+  {
+   "day": 310,
+   "followed": 1632,
+   "trades": 0.2849,
+   "active": 0.079
+  },
+  {
+   "day": 311,
+   "followed": 1630,
+   "trades": 0.2859,
+   "active": 0.0791
+  },
+  {
+   "day": 312,
+   "followed": 1630,
+   "trades": 0.2847,
+   "active": 0.0798
+  },
+  {
+   "day": 313,
+   "followed": 1623,
+   "trades": 0.2791,
+   "active": 0.0813
+  },
+  {
+   "day": 314,
+   "followed": 1622,
+   "trades": 0.283,
+   "active": 0.0808
+  },
+  {
+   "day": 315,
+   "followed": 1612,
+   "trades": 0.2804,
+   "active": 0.0806
+  },
+  {
+   "day": 316,
+   "followed": 1608,
+   "trades": 0.2817,
+   "active": 0.0808
+  },
+  {
+   "day": 317,
+   "followed": 1605,
+   "trades": 0.2741,
+   "active": 0.0804
+  },
+  {
+   "day": 318,
+   "followed": 1602,
+   "trades": 0.2765,
+   "active": 0.0799
+  },
+  {
+   "day": 319,
+   "followed": 1593,
+   "trades": 0.2768,
+   "active": 0.0804
+  },
+  {
+   "day": 320,
+   "followed": 1585,
+   "trades": 0.2795,
+   "active": 0.0826
+  },
+  {
+   "day": 321,
+   "followed": 1581,
+   "trades": 0.2745,
+   "active": 0.0835
+  },
+  {
+   "day": 322,
+   "followed": 1573,
+   "trades": 0.2778,
+   "active": 0.0839
+  },
+  {
+   "day": 323,
+   "followed": 1569,
+   "trades": 0.2753,
+   "active": 0.0835
+  },
+  {
+   "day": 324,
+   "followed": 1566,
+   "trades": 0.2816,
+   "active": 0.083
+  },
+  {
+   "day": 325,
+   "followed": 1565,
+   "trades": 0.276,
+   "active": 0.0831
+  },
+  {
+   "day": 326,
+   "followed": 1562,
+   "trades": 0.2727,
+   "active": 0.0839
+  },
+  {
+   "day": 327,
+   "followed": 1558,
+   "trades": 0.2715,
+   "active": 0.0822
+  },
+  {
+   "day": 328,
+   "followed": 1558,
+   "trades": 0.2709,
+   "active": 0.0828
+  },
+  {
+   "day": 329,
+   "followed": 1554,
+   "trades": 0.2728,
+   "active": 0.0837
+  },
+  {
+   "day": 330,
+   "followed": 1550,
+   "trades": 0.2716,
+   "active": 0.0839
+  },
+  {
+   "day": 331,
+   "followed": 1545,
+   "trades": 0.2706,
+   "active": 0.0848
+  },
+  {
+   "day": 332,
+   "followed": 1542,
+   "trades": 0.2698,
+   "active": 0.0837
+  },
+  {
+   "day": 333,
+   "followed": 1539,
+   "trades": 0.2703,
+   "active": 0.0832
+  },
+  {
+   "day": 334,
+   "followed": 1534,
+   "trades": 0.2699,
+   "active": 0.086
+  },
+  {
+   "day": 335,
+   "followed": 1530,
+   "trades": 0.2719,
+   "active": 0.0863
+  },
+  {
+   "day": 336,
+   "followed": 1524,
+   "trades": 0.271,
+   "active": 0.086
+  },
+  {
+   "day": 337,
+   "followed": 1520,
+   "trades": 0.273,
+   "active": 0.0862
+  },
+  {
+   "day": 338,
+   "followed": 1517,
+   "trades": 0.2722,
+   "active": 0.0844
+  },
+  {
+   "day": 339,
+   "followed": 1513,
+   "trades": 0.275,
+   "active": 0.0866
+  },
+  {
+   "day": 340,
+   "followed": 1512,
+   "trades": 0.2798,
+   "active": 0.088
+  },
+  {
+   "day": 341,
+   "followed": 1507,
+   "trades": 0.2807,
+   "active": 0.0869
+  },
+  {
+   "day": 342,
+   "followed": 1504,
+   "trades": 0.2786,
+   "active": 0.0871
+  },
+  {
+   "day": 343,
+   "followed": 1501,
+   "trades": 0.2798,
+   "active": 0.0859
+  },
+  {
+   "day": 344,
+   "followed": 1497,
+   "trades": 0.2779,
+   "active": 0.0855
+  },
+  {
+   "day": 345,
+   "followed": 1494,
+   "trades": 0.2784,
+   "active": 0.087
+  },
+  {
+   "day": 346,
+   "followed": 1492,
+   "trades": 0.2788,
+   "active": 0.0871
+  },
+  {
+   "day": 347,
+   "followed": 1489,
+   "trades": 0.2794,
+   "active": 0.0866
+  },
+  {
+   "day": 348,
+   "followed": 1485,
+   "trades": 0.2774,
+   "active": 0.0862
+  },
+  {
+   "day": 349,
+   "followed": 1485,
+   "trades": 0.2835,
+   "active": 0.0855
+  },
+  {
+   "day": 350,
+   "followed": 1484,
+   "trades": 0.2763,
+   "active": 0.0863
+  },
+  {
+   "day": 351,
+   "followed": 1480,
+   "trades": 0.273,
+   "active": 0.0838
+  },
+  {
+   "day": 352,
+   "followed": 1475,
+   "trades": 0.2766,
+   "active": 0.082
+  },
+  {
+   "day": 353,
+   "followed": 1472,
+   "trades": 0.2717,
+   "active": 0.0829
+  },
+  {
+   "day": 354,
+   "followed": 1471,
+   "trades": 0.2733,
+   "active": 0.0843
+  },
+  {
+   "day": 355,
+   "followed": 1470,
+   "trades": 0.2714,
+   "active": 0.081
+  },
+  {
+   "day": 356,
+   "followed": 1468,
+   "trades": 0.2636,
+   "active": 0.0845
+  },
+  {
+   "day": 357,
+   "followed": 1464,
+   "trades": 0.263,
+   "active": 0.0847
+  },
+  {
+   "day": 358,
+   "followed": 1464,
+   "trades": 0.2602,
+   "active": 0.0847
+  },
+  {
+   "day": 359,
+   "followed": 1461,
+   "trades": 0.2635,
+   "active": 0.0849
+  },
+  {
+   "day": 360,
+   "followed": 1461,
+   "trades": 0.2642,
+   "active": 0.0842
+  },
+  {
+   "day": 361,
+   "followed": 1460,
+   "trades": 0.2678,
+   "active": 0.0815
+  },
+  {
+   "day": 362,
+   "followed": 1458,
+   "trades": 0.2634,
+   "active": 0.0809
+  },
+  {
+   "day": 363,
+   "followed": 1456,
+   "trades": 0.2589,
+   "active": 0.0817
+  },
+  {
+   "day": 364,
+   "followed": 1455,
+   "trades": 0.2632,
+   "active": 0.0818
+  },
+  {
+   "day": 365,
+   "followed": 1453,
+   "trades": 0.2643,
+   "active": 0.0853
+  }
+ ]
+}
