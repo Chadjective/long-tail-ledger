@@ -94,3 +94,4 @@ dl dd { margin: 4px 0 0 0; }
   .av-row .right { margin-left: 0; }
   .events-list .e { grid-column: 2; }
 }
+.zeros { font-size: .75em; vertical-align: -.25em; line-height: 0; }

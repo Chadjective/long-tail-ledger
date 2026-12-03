@@ -1,6 +1,8 @@
 // Long Tail Ledger web client. No framework, no build step, no chart library.
 // Study figures come from /data/summary.json (built by site/summary.ts from the committed results).
 // Replay pages read /api/replay/<id>, which the server fetches live from CoinGecko and AVOID.NET.
+import { usd, usdFull, priceMarkup } from "./price.js";
+
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -15,16 +17,6 @@ const pctS = (x) => {
 };
 /** Distance below peak with one decimal, so −99.9% is not rounded to −100%. */
 const fromPeakText = (x) => (x === null || x === undefined ? "—" : x >= 0 ? "at peak" : "−" + (Math.abs(x) * 100).toFixed(1) + "%");
-const usd = (v) => {
-  if (v === null || v === undefined || !Number.isFinite(v)) return "—";
-  const a = Math.abs(v);
-  if (a >= 1e9) return "$" + (v / 1e9).toFixed(2) + "B";
-  if (a >= 1e6) return "$" + (v / 1e6).toFixed(2) + "M";
-  if (a >= 1e3) return "$" + (v / 1e3).toFixed(1) + "K";
-  if (a >= 1) return "$" + v.toFixed(2);
-  if (a === 0) return "$0";
-  return "$" + v.toPrecision(3);
-};
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const day = (d) => { if (!d) return "—"; const [y, m, dd] = String(d).split("-"); if (!m) return y; if (!dd) return `${MONTHS[Number(m) - 1]} ${y}`; return `${Number(dd)} ${MONTHS[Number(m) - 1]} ${y}`; };
 const daysText = (n) => (n === null || n === undefined ? "—" : n === 1 ? "1 day" : `${num(n)} days`);
@@ -159,13 +151,30 @@ function line(el, pts, { label = "Line chart", series, xTicks = [], labelAt = []
       s += `<path d="M${path}" fill="none" stroke="${sr.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
     }
     s += `<line class="axis" x1="${L}" x2="${W - R}" y1="${Y(0) + 0.5}" y2="${Y(0) + 0.5}"/>`;
-    for (const [d, key, text] of labelAt) {
+    // Point labels: each tries a few spots around its dot and takes the first one that stays inside
+    // the plot and clears every dot and every label already placed, so none collide at any width.
+    const marks = labelAt.map(([d, key, text]) => {
       const p = pts.find((q) => q.day === d), sr = series.find((x) => x.key === key);
-      if (!p || p[key] === null || !sr) continue;
-      const anchor = X(d) > W - 120 ? "end" : "start";
-      const above = series.length > 1 && sr === series[0];
-      s += `<circle cx="${X(d)}" cy="${Y(p[key])}" r="4.5" fill="${sr.color}" stroke="var(--surface)" stroke-width="2"/>`;
-      s += `<text class="val halo" x="${X(d) + (anchor === "end" ? -8 : 8)}" y="${Y(p[key]) + (above ? -10 : 18)}" text-anchor="${anchor}">${esc(text(p[key]))}</text>`;
+      return p && sr && p[key] !== null && p[key] !== undefined ? { x: X(d), y: Y(p[key]), sr, str: text(p[key]) } : null;
+    }).filter(Boolean);
+    const boxes = marks.map((m) => ({ x0: m.x - 6, x1: m.x + 6, y0: m.y - 6, y1: m.y + 6 }));
+    const hits = (b) => boxes.some((o) => b.x0 < o.x1 && o.x0 < b.x1 && b.y0 < o.y1 && o.y0 < b.y1);
+    for (const m of marks) {
+      s += `<circle cx="${m.x}" cy="${m.y}" r="4.5" fill="${m.sr.color}" stroke="var(--surface)" stroke-width="2"/>`;
+      const w = m.str.length * 6.7, above = series.length > 1 && m.sr === series[0];
+      const dys = above ? [-10, 18, -24, 32] : [18, -10, 32, -24];
+      const cands = [];
+      for (const dy of dys) for (const end of [m.x > W - R - w - 8, m.x <= W - R - w - 8]) cands.push({ dy, end });
+      let pick = null;
+      for (const c of cands) {
+        const tx = m.x + (c.end ? -8 : 8), ty = m.y + c.dy;
+        const b = { x0: c.end ? tx - w : tx, x1: c.end ? tx : tx + w, y0: ty - 10, y1: ty + 3 };
+        if (b.x0 < L + 2 || b.x1 > W - R + 2 || b.y0 < T - 2 || b.y1 > T + plotH - 1 || hits(b)) continue;
+        pick = { tx, ty, b, end: c.end }; break;
+      }
+      if (!pick) continue; // no free spot: the value is still in the tooltip and the table
+      boxes.push(pick.b);
+      s += `<text class="val halo" x="${pick.tx}" y="${pick.ty}" text-anchor="${pick.end ? "end" : "start"}">${esc(m.str)}</text>`;
     }
     s += `<line data-x class="axis" x1="0" x2="0" y1="${T}" y2="${T + plotH}" visibility="hidden"/>`;
     s += series.map((sr, i) => `<circle data-dot="${i}" r="4.5" fill="${sr.color}" stroke="var(--surface)" stroke-width="2" visibility="hidden"/>`).join("");
@@ -287,7 +296,7 @@ function dayChart(el, points, { label, color = "var(--c-text)", log = false, fmt
   const valueOn = new Map(points);
   const holder = {};
   const c = chart(el, (W) => {
-    const L = 58, R = 12, T = 16, B = 24, plotW = W - L - R, plotH = height - T - B;
+    const L = 58, R = 12, T = 16, B = log ? 30 : 24, plotW = W - L - R, plotH = height - T - B; // log ticks can carry a lowered zero count
     const vals = points.map(([, v]) => v).filter((v) => (log ? v > 0 : Number.isFinite(v)));
     let lo = Math.min(...vals), hi = Math.max(...vals);
     let Y, ticks = [];
@@ -305,7 +314,7 @@ function dayChart(el, points, { label, color = "var(--c-text)", log = false, fmt
     }
     const X = (d) => L + (daysBetween(firstD, d) / span) * plotW;
     let s = svgOpen(W, height, label);
-    for (const v of ticks) s += `<line class="grid" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end">${esc((tickFmt ?? fmt)(v))}</text>`;
+    for (const v of ticks) s += `<line class="grid" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end">${priceMarkup((tickFmt ?? fmt)(v), true)}</text>`;
     const y0 = Number(firstD.slice(0, 4)), y1 = Number(lastD.slice(0, 4));
     for (let y = y0 + 1; y <= y1; y++) { const x = X(`${y}-01-01`); s += `<line class="grid" x1="${x}" x2="${x}" y1="${T}" y2="${T + plotH}"/><text x="${x}" y="${height - 6}" text-anchor="middle">${y}</text>`; }
     if (daysBetween(firstD, `${y0 + 1}-01-01`) / span * plotW > 40) s += `<text x="${L}" y="${height - 6}">${y0}</text>`;
@@ -621,14 +630,14 @@ async function replayToken(S, id) {
   if (l) {
     h += `<div class="av-stats">
       <div class="av-stat"><div class="num">${day(l.firstDay)}${ref(l.receipt)}</div><div class="cap">first price</div></div>
-      <div class="av-stat"><div class="num">${day(l.peakDay)}</div><div class="cap">peak, day ${num(l.daysFirstToPeak)} (${usd(l.peakPrice)})</div></div>
+      <div class="av-stat"><div class="num">${day(l.peakDay)}</div><div class="cap">peak, day ${num(l.daysFirstToPeak)} (${priceMarkup(usd(l.peakPrice))})</div></div>
       <div class="av-stat"><div class="num" style="${l.collapseDay ? "color:var(--risk)" : "color:var(--good)"}">${l.collapseDay ? day(l.collapseDay) : "none"}</div><div class="cap">${l.collapseDay ? `collapse, ${daysText(l.daysPeakToCollapse)} after peak` : "no collapse (never at 10% of peak)"}</div></div>
-      <div class="av-stat"><div class="num">${fromPeakText(l.fromPeak)}</div><div class="cap">from peak on ${day(l.lastDay)} (${usd(l.lastPrice)})</div></div></div>`;
+      <div class="av-stat"><div class="num">${fromPeakText(l.fromPeak)}</div><div class="cap">from peak on ${day(l.lastDay)} (${priceMarkup(usd(l.lastPrice))})</div></div></div>`;
   }
   const chartEvents = r.events.filter((e) => e.onChart);
   r.events.forEach((e, i) => { e.n = i + 1; });
   if (r.price) {
-    h += card(`<p class="av-label">Daily price, USD (log scale)${ref(r.price.receipt)}</p>${legend([["linek", "var(--c-text)", r.price.source === "ohlcv" ? "Daily close, main on-chain pool" : "Daily price"], ["dotk", "var(--info)", "AVOID.NET event (numbered below)"], ["linek", "var(--risk)", "Collapse day"]])}<div class="chart" id="c-price"></div>`);
+    h += card(`<p class="av-label">Daily price, USD (log scale)${ref(r.price.receipt)}</p>${legend([["linek", "var(--c-text)", r.price.source === "ohlcv" ? "Daily close, main on-chain pool" : "Daily price"], ["dotk", "var(--info)", "AVOID.NET event (numbered below)"], ["linek", "var(--risk)", "Collapse day"]])}${r.price.points.some(([, v]) => v > 0 && v < 1e-4) ? `<p class="cap">Small prices are shortened: ${priceMarkup("$0.0₄1")} means four zeros after the decimal point, then 1: $0.00001. Hover the line for the full price.</p>` : ""}<div class="chart" id="c-price"></div>`);
   } else h += `<div class="av-callout">CoinGecko has no daily price history for this token.</div>`;
   h += card(`<p class="av-label">AVOID.NET events${r.eventsFrom === "study" ? " (as categorised in the study)" : r.eventsFrom === "avoid-live" ? " (live from AVOID.NET)" : ""}</p>` + (r.events.length
     ? `<ol class="events-list">${r.events.map((e) => `<li><span class="n">${e.n}</span><span class="d">${esc(day(e.date))}${e.onChart ? "" : "*"}</span><span class="e">${esc(e.event)} ${e.kind ? tag("neutral", e.kind) : ""} ${e.source_url ? `<a href="${esc(e.source_url)}" rel="noopener nofollow">source</a>` : ""}${ref(e.receipt)}</span></li>`).join("")}</ol>${r.events.some((e) => !e.onChart) ? `<p class="faint">* dated to the month or year only, so not placed on the chart.</p>` : ""}`
@@ -648,7 +657,7 @@ async function replayToken(S, id) {
   document.querySelectorAll("a[data-rr]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); $("#replay-receipts").open = true; document.getElementById(a.getAttribute("href").slice(1))?.scrollIntoView({ block: "center" }); }));
   const domain = r.price ? [r.price.points[0][0], r.price.points[r.price.points.length - 1][0]] : null;
   if (r.price) {
-    dayChart($("#c-price"), r.price.points, { label: `${t.symbol} daily price with AVOID.NET events`, log: true, fmt: usd, tickFmt: (v) => (v >= 0.01 ? usd(v) : `$1e${Math.round(Math.log10(v))}`), tipName: "price",
+    dayChart($("#c-price"), r.price.points, { label: `${t.symbol} daily price with AVOID.NET events`, log: true, fmt: usdFull, tickFmt: (v) => usd(v).replace(/\.00$/, ""), tipName: "price",
       markers: chartEvents.filter((e) => e.date >= domain[0] && e.date <= domain[1]).map((e) => ({ day: e.date, n: e.n, tip: `Event ${e.n} · ${day(e.date)}\n${truncate(e.event, 140)}` })),
       vlines: [l?.collapseDay ? { day: l.collapseDay, label: "collapse", color: "var(--risk)" } : null, l ? { day: l.peakDay, label: "peak", color: "var(--c-text-muted)" } : null].filter(Boolean) });
   }
