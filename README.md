@@ -4,6 +4,15 @@ What happens to Solana meme tokens after launch, and what tends to happen to
 price around the events AVOID.NET has recorded for them. Built for CoinGecko's
 Long Tail hackathon (Analytics track).
 
+**Live: https://long-tail-ledger-production.up.railway.app/** · Screenshots from the live site, 4 December 2026 (dark theme).
+
+![Findings: what happened to 3,826 Solana meme tokens](docs/images/ledger-home.png)
+*Findings: what happened to 3,826 Solana meme tokens.*
+
+<img src="docs/images/ledger-signs.png" width="49%" alt="Warning signs a week before a collapse, with their false-alarm rates"> <img src="docs/images/ledger-verify.png" width="49%" alt="Verify: check any family record against Solana from the browser">
+
+*Left: warning signs a week before a collapse, with their false-alarm rates. Right: verify: check any family record against Solana from the browser.*
+
 ## What is here
 
 - `scripts/snapshot.ts`: pulls every dataset through the shared engine into a
