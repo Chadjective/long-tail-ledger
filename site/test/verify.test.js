@@ -118,6 +118,16 @@ describe("RPC errors", () => {
     expect(r.records[0].key).toBe("2026-12-03");
     await expect(rpcAny(["https://a"], "getTransaction", [], f)).rejects.toMatchObject({ tried: [{ url: "https://a", kind: "refused" }] });
   });
+  it("waits and tries once more when the only problem was a rate limit", async () => {
+    let n = 0;
+    const f = fakeFetch((key) => (key === "https://b getTransaction" ? (n++ === 0 ? { status: 429, body: "{}" } : rpcOk(TX)) : undefined));
+    const r = await readRecord(SIG, { rpcs: ["https://b"], fetchFn: f, retryMs: 0 });
+    expect(r.status).toBe("found");
+    expect(r.tried.map((t) => t.kind)).toEqual(["rate-limit"]);
+    const always = fakeFetch(() => ({ status: 429, body: "{}" }));
+    await expect(rpcAny(["https://b"], "getTransaction", [], always, { retryMs: 0 })).rejects.toMatchObject({ kind: "rate-limit" });
+    expect(always.calls).toHaveLength(2);
+  });
   it("reports a transaction that is not on chain, or not signed by the recording wallet", async () => {
     expect((await readRecord(SIG, { rpcs: ["https://b"], fetchFn: fakeFetch({ "https://b getTransaction": rpcOk(null) }) })).status).toBe("not-found");
     const other = structuredClone(TX);
@@ -178,6 +188,9 @@ describe("checking content against the record", () => {
     // A server with the dated endpoint that does not know the day: 404, then today's list.
     const f2 = fakeFetch({ [`${R}/api/leaderboard?date=2026-12-03`]: { status: 404, body: {} }, [`${R}/api/leaderboard`]: { status: 200, body: now } });
     expect((await checkContent(rec, { subtle, fetchFn: f2 })).status).toBe("other-date");
+    // The dated endpoint says 404 and today's list cannot be read cross-origin: not available, not "blocked".
+    const f3 = fakeFetch({ [`${R}/api/leaderboard?date=2026-12-03`]: { status: 404, body: {} } });
+    expect((await checkContent(rec, { subtle, fetchFn: f3 })).status).toBe("not-available");
   });
   it("reports a same-day list that changed after it was recorded as no match", async () => {
     const recorded = list("2026-12-03T22:25:23.891Z"), changed = list("2026-12-03T23:59:00.000Z", 9);

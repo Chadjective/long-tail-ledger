@@ -102,14 +102,16 @@ server only serves the static files.
 
 All four formats are confirmed against the products' code (Sentinel
 `sentinel/src/record.ts`, `scorecard.ts`, `models.ts`; Repeat Winners
-`src/fingerprint.ts`). One assumption remains: that Repeat Winners'
-`/api/leaderboard?date=` will serve past days' lists. Today it ignores `date`
-and serves the current list, which the page detects from `generatedAt`. A 404
-is always reported as "not available", never as a mismatch.
+`src/fingerprint.ts`). Repeat Winners'
+`/api/leaderboard?date=` serves kept past lists (404 otherwise); the page
+still checks each list's own date from `generatedAt` and never compares a
+list from another day. A 404 is always reported as "not available", never as
+a mismatch.
 
 **Cross-origin reads.** A browser can only read a product's API if it sends
-`Access-Control-Allow-Origin`. Sentinel's API sends `*`; on 4 Dec 2026 Repeat
-Winners' does not. When it is missing, the page still verifies the transaction,
+`Access-Control-Allow-Origin`. On 4 Dec 2026 Sentinel's API and Repeat Winners'
+`/api/leaderboard?date=` send `*` (Repeat Winners' undated `/api/leaderboard`
+does not). When it is missing, the page still verifies the transaction,
 signer, time and memo, says plainly that the content was not checked and why,
 and offers a box to paste the content (opened in another tab) so the hash is
 still computed locally.

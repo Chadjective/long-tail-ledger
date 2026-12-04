@@ -202,6 +202,6 @@ export function renderVerify(app, arg) {
   });
   app.querySelector("#v-rpc-reset").addEventListener("click", () => { setCustomRpc(""); recentCache = null; renderVerify(app, arg); });
   wireSettingsLinks(app);
-  loadRecent(app);
-  if (sig) verify(app, sig);
+  // One request at a time: public RPCs rate-limit bursts from a single visitor.
+  if (sig) verify(app, sig).finally(() => loadRecent(app)); else loadRecent(app);
 }

@@ -14,8 +14,9 @@
 //       content: GET <sentinel>/api/warnings/<sha256>, the `warning` field (sentinel/src/server.ts)
 //   repeat-winners:v1:<YYYY-MM-DD>:<sha256>      repeat-winners src/fingerprint.ts
 //       content: the leaderboard exactly as /api/leaderboard serves it, dated by the UTC day of its
-//       `generatedAt`. Past dates: /api/leaderboard?date=YYYY-MM-DD (assumed; being added). A list
-//       whose own date is not the recorded date is never compared, only reported.
+//       `generatedAt`. Past dates: /api/leaderboard?date=YYYY-MM-DD (live since 4 Dec 2026; 404
+//       when no list is kept for that date). A list whose own date is not the recorded date is
+//       never compared, only reported.
 //   avoid-sentinel-scorecard:v1:<YYYY-MM-DD>:<sha256>   avoid-sentinel sentinel/src/scorecard.ts (4d0d9f8)
 //       content: <sentinel>/api/scorecard?date=YYYY-MM-DD, the whole body (served as the exact
 //       canonical text that was hashed). A `scorecard` field is also accepted, in case a wrapper is
@@ -114,12 +115,19 @@ export async function rpcCall(url, method, params, fetchFn = globalThis.fetch) {
   return body.result;
 }
 
-/** Try each RPC in turn; the first that answers wins. Returns the result, the RPC used and the failures. */
-export async function rpcAny(urls, method, params, fetchFn = globalThis.fetch) {
+/**
+ * Try each RPC in turn; the first that answers wins. Returns the result, the RPC used and the
+ * failures. When the only obstacle was a rate limit, waits `retryMs` and goes round once more.
+ */
+export async function rpcAny(urls, method, params, fetchFn = globalThis.fetch, { retryMs = 2500 } = {}) {
   const tried = [];
-  for (const url of urls) {
-    try { return { result: await rpcCall(url, method, params, fetchFn), rpc: url, tried }; }
-    catch (e) { if (!(e instanceof RpcError)) throw e; tried.push({ url, kind: e.kind, message: e.message }); }
+  for (let round = 0; round < 2; round++) {
+    for (const url of urls) {
+      try { return { result: await rpcCall(url, method, params, fetchFn), rpc: url, tried }; }
+      catch (e) { if (!(e instanceof RpcError)) throw e; tried.push({ url, kind: e.kind, message: e.message }); }
+    }
+    if (round === 0 && !tried.some((t) => t.kind === "rate-limit")) break;
+    if (round === 0) await new Promise((r) => setTimeout(r, retryMs));
   }
   const err = new RpcError(tried.at(-1)?.kind ?? "network", "No Solana RPC answered.", urls.at(-1));
   err.tried = tried;
@@ -180,7 +188,7 @@ export function contentPlan(rec, bases = PRODUCT_BASES) {
         attempts: [`${R}/api/leaderboard?date=${rec.key}`, `${R}/api/leaderboard`],
         fields: [null, "leaderboard"],
         dateOf: (v) => (v?.generatedAt ? isoDay(v.generatedAt) : v?.date ?? null),
-        notFound: `Content for ${rec.key} is not available yet: Repeat Winners does not serve past days' lists.`,
+        notFound: `Content for ${rec.key} is not available yet: Repeat Winners does not serve a list for that date.`,
       };
     case "sentinel-scorecard":
       return {
@@ -239,12 +247,16 @@ export async function compareContent(rec, body, plan, subtle) {
 export async function checkContent(rec, { fetchFn = globalThis.fetch, subtle, bases } = {}) {
   const plan = contentPlan(rec, bases);
   if (!plan) return { status: "error", message: "Unknown record kind." };
-  let lastOther = null;
+  let lastOther = null, had404 = false;
   for (const url of plan.attempts) {
     let res;
     try { res = await fetchFn(url, { headers: { accept: "application/json" } }); }
-    catch { return { status: "blocked", url, publicUrl: plan.attempts[0] }; }
-    if (res.status === 404) continue;
+    catch {
+      // The record's own address said "no such record"; a blocked fallback does not change that.
+      if (had404) return { status: "not-available", note: plan.notFound, registrationOnly: !!plan.registrationOnly, publicUrl: plan.attempts[0] };
+      return { status: "blocked", url, publicUrl: plan.attempts[0] };
+    }
+    if (res.status === 404) { had404 = true; continue; }
     if (!res.ok) return { status: "error", url, publicUrl: plan.attempts[0], message: `The API answered HTTP ${res.status}.` };
     let body;
     try { body = await res.json(); } catch { return { status: "error", url, publicUrl: plan.attempts[0], message: "The API's answer is not JSON." }; }
@@ -276,8 +288,8 @@ export async function checkPasted(rec, text, subtle) {
  *   { signature, rpc, tried, tx: readTransaction(..), records: parseMemos(..)[], fromRecordingWallet, status }
  * status: "found" | "not-found" | "failed-tx" | "no-record"
  */
-export async function readRecord(signature, { rpcs = DEFAULT_RPCS, fetchFn = globalThis.fetch } = {}) {
-  const { result, rpc, tried } = await rpcAny(rpcs, "getTransaction", [signature, { encoding: "jsonParsed", maxSupportedTransactionVersion: 0, commitment: "confirmed" }], fetchFn);
+export async function readRecord(signature, { rpcs = DEFAULT_RPCS, fetchFn = globalThis.fetch, retryMs } = {}) {
+  const { result, rpc, tried } = await rpcAny(rpcs, "getTransaction", [signature, { encoding: "jsonParsed", maxSupportedTransactionVersion: 0, commitment: "confirmed" }], fetchFn, { retryMs });
   if (!result) return { signature, rpc, tried, status: "not-found" };
   const tx = readTransaction(result);
   const records = tx.memos.flatMap(parseMemos);
@@ -287,8 +299,8 @@ export async function readRecord(signature, { rpcs = DEFAULT_RPCS, fetchFn = glo
 }
 
 /** The recording wallet's latest records, from getSignaturesForAddress (memos come with it: one call). */
-export async function recentRecords({ rpcs = DEFAULT_RPCS, fetchFn = globalThis.fetch, limit = 25, wallet = RECORDING_WALLET } = {}) {
-  const { result, rpc, tried } = await rpcAny(rpcs, "getSignaturesForAddress", [wallet, { limit }], fetchFn);
+export async function recentRecords({ rpcs = DEFAULT_RPCS, fetchFn = globalThis.fetch, limit = 25, wallet = RECORDING_WALLET, retryMs } = {}) {
+  const { result, rpc, tried } = await rpcAny(rpcs, "getSignaturesForAddress", [wallet, { limit }], fetchFn, { retryMs });
   const rows = (result ?? []).map((s) => ({
     signature: s.signature,
     blockTime: s.blockTime ? new Date(s.blockTime * 1000).toISOString() : null,
