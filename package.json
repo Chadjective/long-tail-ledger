@@ -14,7 +14,8 @@
     "snapshot": "tsx scripts/snapshot.ts",
     "study": "tsx scripts/study.ts",
     "start": "tsx site/server.ts",
-    "survival": "tsx scripts/pumpfun-survival.ts"
+    "survival": "tsx scripts/pumpfun-survival.ts",
+    "export-training": "tsx scripts/export-training.ts"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
