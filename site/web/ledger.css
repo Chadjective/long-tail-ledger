@@ -95,3 +95,39 @@ dl dd { margin: 4px 0 0 0; }
   .events-list .e { grid-column: 2; }
 }
 .zeros { font-size: .75em; vertical-align: -.25em; line-height: 0; }
+
+/* ---------- Verify page ---------- */
+#v-result { margin: 24px 0 8px; }
+#v-result .verdict .v-title { margin: 0 0 4px; font-size: 15px; }
+#v-result .verdict .v-title .av-tag { font-size: 13px; }
+#v-result .verdict p { margin: 4px 0; }
+.steps .av-row { display: block; }
+.steps .av-row > a { margin-left: 10px; font-size: 13px; }
+.steps p { margin: 6px 0; }
+.memo { display: inline-block; word-break: break-all; }
+.hashes { display: grid; gap: 6px; margin: 8px 0; }
+.hashes > div { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 2px 12px; align-items: baseline; }
+.hashes .av-label { margin: 0; }
+.hashes .same { color: var(--c-ok); }
+.hashes .differs { color: var(--c-critical); }
+.wallet .addr { font-size: 14px; }
+.v-sec { margin-top: 32px; }
+.recent a.av-row { text-decoration: none; color: inherit; }
+.recent a.av-row:hover { background: var(--c-bg-elevated); }
+.recent .go { font-size: 13px; color: var(--c-text-muted); }
+.paste { display: grid; gap: 8px; margin-top: 10px; }
+.paste .av-label { margin: 0; }
+.paste textarea { font-size: 12px; resize: vertical; }
+.paste .av-btn { justify-self: start; }
+#v-settings summary { margin: 0; }
+#v-settings .av-search { margin: 8px 0; max-width: none; }
+@media (max-width: 560px) {
+  .hashes > div { grid-template-columns: minmax(0, 1fr); }
+  .steps .av-row > a { margin-left: 0; display: inline-block; margin-top: 4px; }
+  .recent .av-row .grow .av-tag { display: table; margin-bottom: 4px; }
+  .recent .av-row .right { width: 100%; justify-content: space-between; }
+  .formats thead { display: none; }
+  .formats tr, .formats td { display: block; }
+  .formats tr { border-bottom: var(--dash); padding: 6px 0; }
+  .formats td { border: 0; padding: 3px 0; word-break: break-all; }
+}

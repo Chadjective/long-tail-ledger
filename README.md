@@ -52,7 +52,7 @@ say "live data not configured" and everything else works.
 Pages (hash routes): Findings `#/`, Lifecycle, News, Warning signs (links to
 AVOID Sentinel, which uses the same thresholds live), Celebrities, Replay
 `#/replay/<coingecko id>`, Pump.fun survival, Method and receipts, Data
-(downloads). Charts are hand-drawn inline SVG (no chart library), greyscale
+(downloads), Verify `#/verify/<signature>` (below). Charts are hand-drawn inline SVG (no chart library), greyscale
 with risk colours only where a value means collapse or survival, with
 hover/keyboard tooltips and a table view.
 
@@ -69,6 +69,55 @@ CSV downloads hold derived results only (lifecycle bands and peak timing,
 event-study rows and groups, signal rates, celebrity outcomes, pump.fun
 survival). The raw CoinGecko snapshot is not redistributed, under CoinGecko's
 API terms.
+
+## Verify (`#/verify`)
+
+"Don't trust our servers." The AVOID.NET family products fingerprint their
+records and write the hash to Solana with the SPL Memo program, all from one
+recording wallet, `G8dBjgEtEgw3g5Mh7T1RiUpAMvyF6WtqPqw458FFeUTN`. The Verify
+page lets anyone check a record **in their own browser**; the Long Tail Ledger
+server only serves the static files.
+
+1. Paste a transaction signature (or an explorer link), or pick one of the
+   wallet's recent records. The recent list is one `getSignaturesForAddress`
+   call (memos come with it).
+2. The browser calls `getTransaction` (mainnet, `jsonParsed`) on a public RPC:
+   `api.mainnet-beta.solana.com`, then `solana-rpc.publicnode.com` if the
+   first refuses or rate-limits. Visitors can set their own RPC under
+   "RPC settings" (kept in their browser). Errors say which RPC failed and why
+   (unreachable or blocked cross-origin, HTTP 429, HTTP 403).
+3. It reads the block time, the signer (flagged if it is not the recording
+   wallet) and the memo, and identifies the product.
+4. It fetches the content from that product's public API, writes it as
+   canonical JSON (object keys sorted at every level, no whitespace, the same
+   rule as Sentinel's and Repeat Winners' `canonicalJson`), hashes it with Web
+   Crypto, and shows **match** or **no match** with both hashes.
+
+| Memo | Content checked against |
+|---|---|
+| `avoid-sentinel:v1:<mint>:<sha256>` | Sentinel `/api/warnings/<sha256>`, its `warning` field |
+| `repeat-winners:v1:<YYYY-MM-DD>:<sha256>` | Repeat Winners `/api/leaderboard?date=<date>`, then `/api/leaderboard`; compared only when the list's own date (UTC day of `generatedAt`) is the recorded date, otherwise "content for that date not available yet" |
+| `avoid-sentinel-scorecard:v1:<YYYY-MM-DD>:<sha256>` | Sentinel `/api/scorecard?date=<date>`, the whole body (the exact canonical text that was hashed) |
+| `avoid-sentinel-model:v1:<name>:<sha256>` | Sentinel `/api/models/<sha256>`, the whole body; if not served, the registration only |
+
+All four formats are confirmed against the products' code (Sentinel
+`sentinel/src/record.ts`, `scorecard.ts`, `models.ts`; Repeat Winners
+`src/fingerprint.ts`). One assumption remains: that Repeat Winners'
+`/api/leaderboard?date=` will serve past days' lists. Today it ignores `date`
+and serves the current list, which the page detects from `generatedAt`. A 404
+is always reported as "not available", never as a mismatch.
+
+**Cross-origin reads.** A browser can only read a product's API if it sends
+`Access-Control-Allow-Origin`. Sentinel's API sends `*`; on 4 Dec 2026 Repeat
+Winners' does not. When it is missing, the page still verifies the transaction,
+signer, time and memo, says plainly that the content was not checked and why,
+and offers a box to paste the content (opened in another tab) so the hash is
+still computed locally.
+
+The logic is in `site/web/verify-core.js` (no DOM; `fetch` and
+`crypto.subtle` are passed in) with tests in `site/test/verify.test.js`
+(Node's webcrypto, a fake fetch, and the real 3 Dec Repeat Winners
+transaction as a fixture). The page is `site/web/verify-page.js`.
 
 ## Pump.fun survival
 

@@ -2,6 +2,7 @@
 // Study figures come from /data/summary.json (built by site/summary.ts from the committed results).
 // Replay pages read /api/replay/<id>, which the server fetches live from CoinGecko and AVOID.NET.
 import { usd, usdFull, priceMarkup } from "./price.js";
+import { renderVerify } from "./verify-page.js";
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -730,6 +731,9 @@ PAGES.data = async (S) => {
   $("#app").innerHTML = h;
 };
 
+// Verify runs entirely in the browser (Solana RPC + the products' public APIs); it needs no study data.
+PAGES.verify = (S, arg) => renderVerify($("#app"), arg);
+
 // ---------- router ----------
 let SUMMARY = null;
 async function route() {
@@ -738,7 +742,7 @@ async function route() {
   const page = PAGES[name] ? name : "findings";
   document.querySelectorAll(".av-nav a").forEach((a) => a.classList.toggle("active", a.dataset.route === page));
   charts = []; hideTip();
-  if (!SUMMARY) return;
+  if (!SUMMARY && page !== "verify") return;
   window.scrollTo(0, 0);
   await PAGES[page](SUMMARY, parts[1] ? decodeURIComponent(parts[1]) : null);
   const navName = document.querySelector(`.av-nav a[data-route="${page}"]`).textContent;
@@ -748,5 +752,7 @@ window.addEventListener("hashchange", route);
 fetch("/data/summary.json").then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }).then((s) => {
   SUMMARY = s;
   $("#asof").textContent = `Results as of ${day(s.asOf)}`;
-  route();
-}).catch((e) => { $("#app").innerHTML = `<p class="error">Could not load the study results (${esc(e.message)}).</p>`; });
+  if (!isVerify()) route();
+}).catch((e) => { if (!isVerify()) $("#app").innerHTML = `<p class="error">Could not load the study results (${esc(e.message)}).</p>`; });
+const isVerify = () => /^#\/?verify(\/|$)/.test(location.hash);
+if (isVerify()) route();
