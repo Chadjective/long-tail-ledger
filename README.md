@@ -13,6 +13,10 @@ Long Tail hackathon (Analytics track).
 
 *Left: warning signs a week before a collapse, with their false-alarm rates. Right: verify: check any family record against Solana from the browser.*
 
+## Built for this hackathon
+
+A new project, entered in the **Analytics** track only. All of the code in this repository was written for CoinGecko's Long Tail hackathon, starting on 3 December 2026 (see the commit history). [AVOID.NET](https://avoid.net), an existing crypto risk index, is used only as an outside data source (its public API for dated events), the same way CoinGecko is. Nothing here changes it, and the only thing taken from it is its colour and font settings, copied into the shared style file (`avoid-theme.css`). It shares a small data library (`engine/`, written on 3 December) and the visual style with the other AVOID.NET family entries, each a separate product in a different track: AVOID Sentinel (AI Agents), Long Tail Ledger (Analytics), Wallet Hindsight (Consumer) and Repeat Winners (Trading).
+
 ## What is here
 
 - `scripts/snapshot.ts`: pulls every dataset through the shared engine into a
