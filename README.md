@@ -17,6 +17,22 @@ Long Tail hackathon (Analytics track).
 
 A new project, entered in the **Analytics** track only. All of the code in this repository was written for CoinGecko's Long Tail hackathon, starting on 3 December 2026 (see the commit history). [AVOID.NET](https://avoid.net), an existing crypto risk index, is used only as an outside data source (its public API for dated events), the same way CoinGecko is. Nothing here changes it, and the only thing taken from it is its colour and font settings, copied into the shared style file (`avoid-theme.css`). It shares a small data library (`engine/`, written on 3 December) and the visual style with the other AVOID.NET family entries, each a separate product in a different track: AVOID Sentinel (AI Agents), Long Tail Ledger (Analytics), Wallet Hindsight (Consumer) and Repeat Winners (Trading).
 
+
+## Prediction, recorded on Solana before the outcome
+
+`#/prediction`. On 7 Dec 2026 the study made a falsifiable prediction: of the 207
+tokens in the study that had not collapsed by 6 Dec 2026, about 30 would collapse
+within 14 days (by 20 Dec; most likely 23 to 36) and about 54 within 30 days (by
+5 Jan 2027; most likely 47 to 62), from the study's own measured collapse rates by
+age and distance below peak. The file `data/predictions/2026-12-07.json` (built by
+`npm run prediction -- 2026-12-07`) is canonical JSON; its SHA-256 is recorded on
+Solana as `long-tail-ledger-prediction:v1:2026-12-07:<sha256>`
+([transaction](https://explorer.solana.com/tx/2H4bj7WbDuZvxoWc211pXkc2uhPex9qLFZFcav9qQoSRK6nPJBnyza8EfSTjHb12HszieUSVU6jUoiKqvEHNx6pC)),
+and the Verify page checks it. 24 tokens collapsed between the study snapshot (3 Dec)
+and the baseline, so they were left out rather than counted; 15 more had no recent
+price. The server records each prediction once: a committed `<date>.record.json`
+holds the signature, and before that it searches the wallet's history for the memo.
+
 ## What is here
 
 - `scripts/snapshot.ts`: pulls every dataset through the shared engine into a

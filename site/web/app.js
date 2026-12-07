@@ -731,6 +731,32 @@ PAGES.data = async (S) => {
   $("#app").innerHTML = h;
 };
 
+PAGES.prediction = async () => {
+  let recs = [];
+  try { recs = await (await fetch("/api/predictions")).json(); } catch { /* shown as empty */ }
+  const rec = recs[recs.length - 1];
+  if (!rec) { $("#app").innerHTML = `<p class="muted">No prediction yet.</p>`; return; }
+  let P;
+  try { P = await (await fetch(rec.json)).json(); } catch (e) { $("#app").innerHTML = `<p class="error">Could not load the prediction (${esc(e.message)}).</p>`; return; }
+  const today = new Date().toISOString().slice(0, 10);
+  const pctS = (x) => (x * 100).toFixed(0) + "%";
+  let h = `<p class="av-label">Prediction</p><h1>A prediction, recorded before the outcome</h1>`;
+  h += `<p class="lede prose" style="margin-left:0">A study is only as good as what it predicts. On ${esc(day(P.recordDate))} we wrote down how many of the study's surviving tokens would collapse in the next 14 and 30 days, fingerprinted the file and recorded the fingerprint on Solana. It cannot be changed after the fact; this page will show whether it held.</p>`;
+  h += `<div class="av-callout info"><p class="prose">${esc(P.statement)}</p></div>`;
+  h += `<div class="av-table-wrap"><table class="av-table"><thead><tr><th>Checkpoint</th><th class="num">Expected collapses</th><th class="num">Most likely (80%)</th><th>Result</th></tr></thead><tbody>`;
+  for (const e of P.expectations) h += `<tr><td>${e.horizon} days · ${esc(day(e.checkpoint))}</td><td class="num">${e.expected.toFixed(1)}</td><td class="num">${e.range80[0]} to ${e.range80[1]}</td><td>${today > e.checkpoint ? "being checked" : `checked after ${esc(day(e.checkpoint))}`}</td></tr>`;
+  h += `</tbody></table></div>`;
+  h += `<h2>On Solana</h2><div class="av-table-wrap"><table class="av-table"><tbody>
+    <tr><td>Memo</td><td class="mono">${esc(rec.memo)}</td></tr>
+    <tr><td>Transaction</td><td>${rec.signature ? `<a href="${esc(rec.explorerUrl)}" rel="noopener">view on Solana Explorer</a> · <a href="#/verify/${esc(rec.signature)}">verify it here</a>` : esc(rec.note ?? "being recorded")}</td></tr>
+    <tr><td>The exact file</td><td><a href="${esc(rec.json)}">${esc(rec.json)}</a> (its SHA-256 is the hash in the memo)</td></tr></tbody></table></div>`;
+  h += `<h2>How the numbers were made</h2><ul class="prose">${Object.entries(P.rules).map(([k, v]) => `<li><b>${esc(k)}:</b> ${esc(v)}</li>`).join("")}</ul>`;
+  h += `<details class="receipts"><summary>The ${P.cohort.length} tokens, with each one's chance</summary><div class="av-table-wrap"><table class="av-table"><thead><tr><th>Token</th><th class="num">Below peak</th><th class="num">Age (days)</th><th class="num">Chance, 14 days</th><th class="num">Chance, 30 days</th></tr></thead><tbody>${P.cohort.map((t) => `<tr><td>${esc(t.symbol)} <span class="muted mono">${esc(t.id)}</span></td><td class="num">${pctS(t.fromPeak)}</td><td class="num">${t.ageDays}</td><td class="num">${pctS(t.chance["14"])}</td><td class="num">${pctS(t.chance["30"])}</td></tr>`).join("")}</tbody></table></div></details>`;
+  h += `<details class="receipts"><summary>${P.leftOut.length} tokens left out at the start, and why</summary><ul>${P.leftOut.map((t) => `<li>${esc(t.symbol)} <span class="muted mono">${esc(t.id)}</span>: ${t.reason === "collapsed_before_baseline" ? `collapsed on ${esc(t.collapseDay)}, between the study snapshot and the baseline` : "no CoinGecko price in the 7 days up to the baseline"}</li>`).join("")}</ul></details>`;
+  h += `<p class="prose muted">Built with <code>npm run prediction</code> from ${P.sources.responses.length} CoinGecko responses (URL and SHA-256 of each are in the file) and the study's training panel (SHA-256 ${esc(P.sources.panelSha256.slice(0, 16))}…). Not financial advice. Data provided by <a href="https://www.coingecko.com/en/api">CoinGecko</a>.</p>`;
+  $("#app").innerHTML = h;
+};
+
 // Verify runs entirely in the browser (Solana RPC + the products' public APIs); it needs no study data.
 PAGES.verify = (S, arg) => renderVerify($("#app"), arg);
 

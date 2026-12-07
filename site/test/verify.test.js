@@ -228,3 +228,18 @@ describe("checking content against the record", () => {
     expect((await checkPasted(rec, "{oops", subtle)).status).toBe("error");
   });
 });
+
+describe("Long Tail Ledger prediction records", () => {
+  const text = readFileSync(new URL("../../data/predictions/2026-12-07.json", import.meta.url), "utf8");
+  const memo = `long-tail-ledger-prediction:v1:2026-12-07:${nodeSha(text)}`;
+  it("recognises the memo and points at the prediction file", () => {
+    const [rec] = parseMemos(`Memo (len 106): "${memo}"`);
+    expect(rec).toMatchObject({ kind: "ledger-prediction", key: "2026-12-07", sha256: nodeSha(text) });
+    expect(contentPlan(rec).attempts[0]).toBe("https://long-tail-ledger-production.up.railway.app/data/predictions/2026-12-07.json");
+  });
+  it("the committed file matches its fingerprint when pasted", async () => {
+    const [rec] = parseMemos(memo);
+    const r = await checkPasted(rec, text, subtle);
+    expect(r.status).toBe("match");
+  });
+});

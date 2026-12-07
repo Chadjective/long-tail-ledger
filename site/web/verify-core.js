@@ -21,6 +21,8 @@
 //       content: <sentinel>/api/scorecard?date=YYYY-MM-DD, the whole body (served as the exact
 //       canonical text that was hashed). A `scorecard` field is also accepted, in case a wrapper is
 //       ever served. 404 = no scorecard for that date.
+//   long-tail-ledger-prediction:v1:<YYYY-MM-DD>:<sha256>   long-tail-ledger site/recordPrediction.ts
+//       content: <ledger>/data/predictions/YYYY-MM-DD.json, the whole body (canonical JSON, as hashed).
 //   avoid-sentinel-model:v1:<name>:<sha256>      avoid-sentinel sentinel/src/models.ts (4d0d9f8)
 //       content: <sentinel>/api/models/<sha256>, the whole body. When the file is not served
 //       (404), only the registration (the memo itself) is shown.
@@ -33,6 +35,7 @@ export const DEFAULT_RPCS = ["https://api.mainnet-beta.solana.com", "https://sol
 export const PRODUCT_BASES = {
   sentinel: "https://avoid-sentinel-production.up.railway.app",
   repeatWinners: "https://repeat-winners-production.up.railway.app",
+  ledger: "https://long-tail-ledger-production.up.railway.app",
 };
 
 const B58 = "[1-9A-HJ-NP-Za-km-z]";
@@ -40,11 +43,12 @@ const SIGNATURE = new RegExp(`^${B58}{64,90}$`);
 const DAY = "(\\d{4}-\\d{2}-\\d{2})";
 const HASH = "([0-9a-f]{64})";
 
-/** The four record kinds. `key` names what the third memo field is. */
+/** The record kinds. `key` names what the third memo field is. */
 export const KINDS = {
   "sentinel-warning": { prefix: "avoid-sentinel:v1", product: "AVOID Sentinel", what: "warning", keyName: "token", re: `(${B58}{32,44})`, confirmed: true },
   "repeat-winners-list": { prefix: "repeat-winners:v1", product: "Repeat Winners", what: "daily leaderboard", keyName: "date", re: DAY, confirmed: true },
   "sentinel-scorecard": { prefix: "avoid-sentinel-scorecard:v1", product: "AVOID Sentinel", what: "daily scorecard", keyName: "date", re: DAY, confirmed: true },
+  "ledger-prediction": { prefix: "long-tail-ledger-prediction:v1", product: "Long Tail Ledger", what: "prediction", keyName: "date", re: DAY, confirmed: true },
   "sentinel-model": { prefix: "avoid-sentinel-model:v1", product: "AVOID Sentinel", what: "pre-registered warning model", keyName: "model", re: "([a-z0-9][a-z0-9._-]{0,47})", confirmed: true },
 };
 
@@ -196,6 +200,13 @@ export function contentPlan(rec, bases = PRODUCT_BASES) {
         fields: [null, "scorecard"],
         dateOf: (v) => v?.date ?? (v?.generatedAt ? isoDay(v.generatedAt) : null),
         notFound: `Content for ${rec.key} is not available: Sentinel has no scorecard for that date.`,
+      };
+    case "ledger-prediction":
+      return {
+        attempts: [`${bases.ledger ?? PRODUCT_BASES.ledger}/data/predictions/${rec.key}.json`],
+        fields: [null],
+        dateOf: (v) => v?.recordDate ?? null,
+        notFound: `Long Tail Ledger does not serve a prediction dated ${rec.key}.`,
       };
     case "sentinel-model":
       return {

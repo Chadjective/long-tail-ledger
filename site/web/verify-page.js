@@ -160,7 +160,7 @@ export function renderVerify(app, arg) {
   const cr = memRpc ?? customRpc();
   app.innerHTML = `
   <section class="av-hero"><p class="av-label">Verify</p><h1>Don't trust our servers. Check the chain.</h1>
-    <p class="lede">Every AVOID.NET family record (a Sentinel warning or daily scorecard, a Repeat Winners daily list) is fingerprinted and written to Solana. Paste a transaction and your browser checks it: no Long Tail Ledger server involved.</p>
+    <p class="lede">Every AVOID.NET family record (a Sentinel warning or daily scorecard, a Repeat Winners daily list, a Long Tail Ledger prediction) is fingerprinted and written to Solana. Paste a transaction and your browser checks it: no Long Tail Ledger server involved.</p>
     <form class="av-search" id="v-form" autocomplete="off"><input type="text" id="v-sig" aria-label="Solana transaction signature or explorer link" placeholder="Transaction signature or explorer link" value="${esc(arg ?? "")}"><button class="av-btn primary" type="submit">Verify</button></form>
     ${arg && !sig ? `<p class="error">That is not a Solana transaction signature.</p>` : ""}
   </section>
@@ -179,6 +179,7 @@ export function renderVerify(app, arg) {
     <tr><td class="mono">avoid-sentinel:v1:&lt;token&gt;:&lt;sha256&gt;</td><td>Sentinel warning</td><td class="mono">${host(PRODUCT_BASES.sentinel)}/api/warnings/&lt;sha256&gt; (its <code>warning</code> field)</td></tr>
     <tr><td class="mono">repeat-winners:v1:&lt;date&gt;:&lt;sha256&gt;</td><td>Repeat Winners daily list</td><td class="mono">${host(PRODUCT_BASES.repeatWinners)}/api/leaderboard?date=&lt;date&gt;, only if the list served is for that date</td></tr>
     <tr><td class="mono">avoid-sentinel-scorecard:v1:&lt;date&gt;:&lt;sha256&gt;</td><td>Sentinel daily scorecard</td><td class="mono">${host(PRODUCT_BASES.sentinel)}/api/scorecard?date=&lt;date&gt; (the whole body)</td></tr>
+    <tr><td class="mono">long-tail-ledger-prediction:v1:&lt;date&gt;:&lt;sha256&gt;</td><td>Long Tail Ledger prediction</td><td class="mono">${host(PRODUCT_BASES.ledger)}/data/predictions/&lt;date&gt;.json</td></tr>
     <tr><td class="mono">avoid-sentinel-model:v1:&lt;name&gt;:&lt;sha256&gt;</td><td>Pre-registered warning model</td><td class="mono">${host(PRODUCT_BASES.sentinel)}/api/models/&lt;sha256&gt; if served; otherwise registration only</td></tr>
   </tbody></table></div></section>
   <details class="av-card" id="v-settings"><summary class="av-label">RPC settings</summary>
