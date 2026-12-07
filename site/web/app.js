@@ -449,6 +449,7 @@ PAGES.findings = (S) => {
   let h = `<section class="av-hero"><p class="av-label">Long Tail Ledger · results as of ${day(S.asOf)}</p><h1>${esc(S.headline.title)}</h1>`;
   h += `<p class="lede">Every Solana meme token CoinGecko lists, followed from first price to today, with what happened around AVOID.NET's dated events.</p>`;
   h += `<form class="picker" id="pick"><select id="pick-token" aria-label="Replay a token">${S.replay.map((t) => `<option value="${esc(t.id)}">${esc(t.symbol)} · ${esc(t.person ?? t.name)}</option>`).join("")}</select><button class="av-btn" type="submit">Replay a token →</button></form>`;
+  h += `<p class="av-label" style="text-align:center;margin-top:16px">Where is my token in its life?</p>` + lifeForm();
   h += `<p class="hero-stats"><b>${num(S.method.universe.tokens)}</b> tokens listed · <b>${num(S.lifecycle.withHistory)}</b> measured · <b>${num(S.lifecycle.collapsed.n)}</b> collapsed · <b>${num(S.events.used)}</b> AVOID.NET events measured</p><p class="faint" style="text-align:center">snapshot ${esc(S.method.snapshot.fingerprint.slice(0, 12))}… · <a href="#/method">method and receipts →</a></p></section>`;
   h += `<p class="av-label" style="margin-top:32px">Findings</p>`;
   S.findings.forEach((f, i) => {
@@ -457,6 +458,7 @@ PAGES.findings = (S) => {
   h += filesNote(S, ["/data/summary.json", "/data/results/lifecycle.json", "/data/results/event-study.json", "/data/results/signals.json"]);
   $("#app").innerHTML = h;
   $("#pick").addEventListener("submit", (e) => { e.preventDefault(); location.hash = `#/replay/${$("#pick-token").value}`; });
+  wireLifeForm();
   const cap = (k, t) => { const e = $(`#cap-${k}`); if (e) e.textContent = t; };
   const has = (k) => $(`#fc-${k}`);
   if (has("collapse")) { cap("collapse", "How far below its peak each token is today (red: collapsed)"); bandChart(has("collapse"), S, { compact: true }); }
@@ -715,8 +717,9 @@ npm start                                   # this website, on PORT (default 300
     <li>Event groups are small (the largest has ${num(Math.max(...S.events.categories.map((c) => c.n)))} events). Read them as cases, not rules.</li>
     <li>Liquidity: ${esc(M.liquidity)}</li>
     <li>Warning signs are measured on the past and are not predictions or financial advice.</li></ul>`;
+  h += `<div class="prose"><h2 id="coingecko">How we use CoinGecko</h2><p>The whole study is built from CoinGecko data: which Solana meme tokens exist, their daily prices from first listing to today, and on-chain detail for a deeper sample.</p><div class="av-table-wrap"><table class="av-table"><thead><tr><th>CoinGecko endpoint</th><th>What it gives us</th></tr></thead><tbody><tr><td><code>/coins/markets?category=solana-meme-coins and pump-fun</code></td><td>The study&#x27;s token list: every token CoinGecko listed in those categories on the snapshot day.</td></tr><tr><td><code>/coins/list?include_platform=true</code></td><td>Each coin&#x27;s Solana token address.</td></tr><tr><td><code>/coins/{id}/market_chart</code></td><td>Daily prices of every token and of SOL: lifecycle, news study, warning signs, Pump.fun survival, the prediction, replays and &quot;Where is my token in its life?&quot;.</td></tr><tr><td><code>/onchain/networks/solana/tokens/{token}/info</code></td><td>&quot;Where is my token in its life?&quot;: finds the listed coin for a pasted address. Token details for the deeper sample.</td></tr><tr><td><code>/onchain/networks/solana/tokens/{token}/holders_chart</code></td><td>Holder-count history for the deeper sample and replays.</td></tr><tr><td><code>/onchain/networks/solana/tokens/{token}/pools</code></td><td>Each token&#x27;s largest pool.</td></tr><tr><td><code>/onchain/networks/solana/pools/{pool}/liquidity_events</code></td><td>Liquidity added and removed, where CoinGecko tracks the pool.</td></tr><tr><td><code>/onchain/networks/solana/tokens/{token}/ohlcv/day</code></td><td>Replay prices for tokens with no listed-coin chart.</td></tr><tr><td><code>/key</code></td><td>Checking the plan&#x27;s remaining calls while the snapshot is pulled.</td></tr></tbody></table></div><ul><li><b>Receipts.</b> Every figure links to the exact CoinGecko request, when it was made and the SHA-256 fingerprint of the response. API keys travel only in request headers, so receipts are safe to show.</li><li><b>Fresh data.</b> A response is reused for 1 minute to 12 hours depending on how fast that data changes, and never after 24 hours, as CoinGecko's API terms ask.</li><li><b>Nothing raw is published.</b> Raw CoinGecko responses are never committed to the repository or offered as downloads; only figures calculated from them are.</li></ul><p>Data provided by <a href="https://www.coingecko.com/en/api" rel="noopener">CoinGecko</a>.</p></div>`;
   h += `<h2>Endpoints used by the study</h2><div class="av-table-wrap"><table class="av-table"><thead><tr><th>Source and endpoint</th><th class="num">Responses</th></tr></thead><tbody>${M.endpoints.map((e) => `<tr><td><b>${esc(e.source === "coingecko" ? "CoinGecko" : "AVOID.NET")}</b> ${esc(e.endpoint)}<div class="mono muted">${esc(e.example.replace(/^https:\/\/[^/]+/, ""))}</div></td><td class="num">${num(e.count)}</td></tr>`).join("")}</tbody></table></div>`;
-  h += `<p class="prose">The study pages make no CoinGecko calls: they only serve results computed from the snapshot. Replay pages call CoinGecko on the server when opened (<code>coins/{id}/market_chart</code>, or on-chain <code>ohlcv/day</code> when there is no chart; <code>holders_chart</code>; <code>pools</code>; <code>liquidity_events</code> where tracked) and AVOID.NET's public API, keep the result in memory for at most six hours, and show a receipt for each response.</p>`;
+  h += `<p class="prose">The study pages make no CoinGecko calls: they only serve results computed from the snapshot. Replay pages call CoinGecko on the server when opened (<code>coins/{id}/market_chart</code>, or on-chain <code>ohlcv/day</code> when there is no chart; <code>holders_chart</code>; <code>pools</code>; <code>liquidity_events</code> where tracked) and AVOID.NET's public API, keep the result in memory for at most six hours, and show a receipt for each response. "Where is my token in its life?" calls <code>tokens/{token}/info</code> and <code>coins/{id}/market_chart</code> the same way.</p>`;
   h += `<h2>Attribution and licence</h2><p class="prose">Data provided by <a href="${esc(S.links.coingeckoApi)}" rel="noopener">CoinGecko</a>. Raw CoinGecko responses are not published (CoinGecko API terms); only figures calculated from them. Event timelines come from <a href="${esc(S.links.avoid)}" rel="noopener">AVOID.NET</a>'s public API. Code and results: <a href="${esc(S.links.repo)}" rel="noopener">github.com/Chadjective/long-tail-ledger</a>, MIT licence. Downloads are on the <a href="#/data">Data</a> page.</p>`;
   $("#app").innerHTML = h;
 };
@@ -755,6 +758,76 @@ PAGES.prediction = async () => {
   h += `<details class="receipts"><summary>${P.leftOut.length} tokens left out at the start, and why</summary><ul>${P.leftOut.map((t) => `<li>${esc(t.symbol)} <span class="muted mono">${esc(t.id)}</span>: ${t.reason === "collapsed_before_baseline" ? `collapsed on ${esc(t.collapseDay)}, between the study snapshot and the baseline` : "no CoinGecko price in the 7 days up to the baseline"}</li>`).join("")}</ul></details>`;
   h += `<p class="prose muted">Built with <code>npm run prediction</code> from ${P.sources.responses.length} CoinGecko responses (URL and SHA-256 of each are in the file) and the study's training panel (SHA-256 ${esc(P.sources.panelSha256.slice(0, 16))}…). Not financial advice. Data provided by <a href="https://www.coingecko.com/en/api">CoinGecko</a>.</p>`;
   $("#app").innerHTML = h;
+};
+
+
+// ---------- Where is my token in its life? ----------
+const STAGE_TEXT = {
+  "near peak": ["ok", "Near its peak", "Within 25% of its highest daily close."],
+  sliding: ["warning", "Sliding", "25% to 75% below its highest daily close."],
+  "deep below peak": ["warning", "Deep below its peak", "75% to 90% below its highest daily close: one more big drop from a collapse."],
+  collapsed: ["critical", "Collapsed", "Has closed at or below 10% of its highest daily close."],
+};
+const lifeForm = (value = "") => `<form class="picker" id="life-form"><input type="text" id="life-mint" placeholder="Paste a Solana token address" aria-label="Solana token address" value="${esc(value)}" autocomplete="off" spellcheck="false"><button class="av-btn" type="submit">Where is it in its life? →</button></form>`;
+const wireLifeForm = () => $("#life-form")?.addEventListener("submit", (e) => { e.preventDefault(); const v = $("#life-mint").value.trim(); if (v) location.hash = `#/life/${encodeURIComponent(v)}`; });
+
+function lifeTimeline(r) {
+  const w = 480, h = 78, x0 = 8, x1 = w - 8, span = Math.max(1, daysBetween(r.firstDay, r.day));
+  const x = (d) => x0 + ((x1 - x0) * daysBetween(r.firstDay, d)) / span;
+  const anchor = (X) => (X < w * 0.2 ? "start" : X > w * 0.8 ? "end" : "middle");
+  const label = (X, y, color, text) => `<text x="${X}" y="${y}" text-anchor="${anchor(X)}" font-size="12" fill="${color}">${esc(text)}</text>`;
+  const tick = (X, color) => `<line x1="${X}" x2="${X}" y1="32" y2="48" stroke="${color}" stroke-width="2"/>`;
+  let g = `<svg viewBox="0 0 ${w} ${h}" width="100%" style="max-width:${w}px;display:block" role="img" aria-label="Timeline from first price on ${esc(r.firstDay)} to ${esc(r.day)}">`;
+  g += `<line x1="${x0}" x2="${x1}" y1="40" y2="40" stroke="var(--c-border, #ccc)" stroke-width="4" stroke-linecap="round"/>`;
+  if (r.collapseDay) g += `<line x1="${x(r.collapseDay)}" x2="${x1}" y1="40" y2="40" stroke="var(--risk)" stroke-width="4" stroke-linecap="round"/>`;
+  const P = x(r.peakDay), F = x(r.firstDay);
+  g += tick(F, "var(--c-text-muted, #777)") + label(F, 68, "var(--c-text-muted, #777)", `first price ${day(r.firstDay)}`);
+  g += tick(P, "var(--good)") + label(P, 20, "var(--good)", `peak ${day(r.peakDay)}`);
+  if (r.collapseDay) { const C = x(r.collapseDay); g += tick(C, "var(--risk)") + label(C, Math.abs(C - F) < 160 ? 20 : 68, "var(--risk)", `collapse ${day(r.collapseDay)}`); }
+  g += `<circle cx="${x1 - 2}" cy="40" r="6" fill="var(--c-text)"/>` + label(x1, Math.abs(x1 - P) < 160 ? 68 : 20, "var(--c-text)", "now");
+  return g + `</svg>`;
+}
+
+const sharePct = (x) => (x > 0.995 && x < 1 ? "over 99%" : pct(x));
+PAGES.life = async (S, arg) => {
+  let h = `<p class="av-label">Your token</p><h1>Where is my token in its life?</h1>`;
+  h += `<p class="lede prose" style="margin-left:0">Paste a Solana meme token's address. You get its age, how far it is below its highest price, and what happened next to the study's tokens when they were in the same spot. A record of the past, not a forecast, and not financial advice.</p>`;
+  h += lifeForm(arg ?? "");
+  if (!arg) { h += `<p class="faint">Try <a href="#/life/G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG">BIRB</a> or <a href="#/life/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm">WIF</a>.</p>`; $("#app").innerHTML = h; wireLifeForm(); return; }
+  $("#app").innerHTML = h + `<p class="skeleton">Fetching the token's daily prices from CoinGecko…</p>`; wireLifeForm();
+  let r;
+  try { const res = await fetch(`/api/life?mint=${encodeURIComponent(arg)}`); r = await res.json(); if (!res.ok) throw new Error(r.error || `HTTP ${res.status}`); }
+  catch (e) { $("#app").innerHTML = h + `<p class="error">${esc(e.message)}</p>`; wireLifeForm(); return; }
+  const name = r.coin ? `${esc(r.coin.name ?? r.coin.id)}${r.coin.symbol ? ` (${esc(r.coin.symbol)})` : ""}` : `<span class="mono">${esc(r.mint)}</span>`;
+  let o = `<section class="av-card"><p class="av-label">Result</p><h2 style="margin-top:0">${name}</h2>`;
+  if (r.status !== "ok") {
+    o += r.notes.map((n) => `<p class="muted">${esc(n)}</p>`).join("");
+  } else {
+    const [kind, label, about] = STAGE_TEXT[r.stage];
+    o += `<p>${tag(kind, label)} <span class="muted">${esc(about)}</span></p>`;
+    o += `<div class="chart">${lifeTimeline(r)}</div>`;
+    o += `<div class="av-stats"><div class="av-stat"><div class="num">${daysText(r.ageDays)}</div><div class="cap">old (since CoinGecko's first daily price)</div></div>`;
+    o += `<div class="av-stat"><div class="num" style="${r.stage === "collapsed" ? "color:var(--risk)" : ""}">${fromPeakText(r.fromPeak)}</div><div class="cap">from its peak, ${daysText(r.daysSincePeak)} ago</div></div>`;
+    if (r.study.collapsedByThisAge) o += `<div class="av-stat"><div class="num">${sharePct(r.study.collapsedByThisAge.share)}</div><div class="cap">of the study's tokens had collapsed by this age</div></div>`;
+    o += `</div>`;
+    if (r.stage === "collapsed") {
+      o += `<p class="prose">It collapsed on ${day(r.collapseDay)}, ${daysText(daysBetween(r.peakDay, r.collapseDay))} after its peak. Among the study's ${num(S.lifecycle.withHistory)} tokens, ${pct(r.study.collapsedShare)} collapsed, a median of ${daysText(r.study.medianPeakToCollapse)} after their peak.</p>`;
+    } else {
+      if (r.study.collapsedByThisAge) o += `<p class="prose">By ${daysText(r.ageDays)} old, ${sharePct(r.study.collapsedByThisAge.share)} of the study's tokens had already collapsed. This one has not, so it is among the survivors so far.</p>`;
+      if (r.record.length) {
+        const [a, b] = r.record;
+        o += `<p class="av-label" style="margin-top:20px">What happened next to tokens in the same spot</p>`;
+        o += `<p class="prose">The study has <b>${num(a.cases)}</b> moments when one of its tokens was the same age band (${esc(r.bands.age.replace("..", " to ").replace("+", " or more"))} days) and the same distance below its peak (${esc(r.bands.fromPeak.split("..").map((v) => Math.round(Math.abs(Number(v)) * 100) + "%").reverse().join(" to "))} below) and had not collapsed. Afterwards:</p>`;
+        o += `<div class="av-stats">${r.record.map((x) => `<div class="av-stat"><div class="num">${Math.round(x.rate * 100)} in 100</div><div class="cap">collapsed within ${x.horizon} days (${num(x.collapsed)} of ${num(x.cases)})</div></div>`).join("")}</div>`;
+        o += `<p class="faint">These are the same rates as the <a href="#/prediction">prediction recorded on Solana</a>. They describe what happened to past tokens; this token may do better or worse.</p>`;
+      }
+      o += r.notes.map((n) => `<p class="muted">${esc(n)}</p>`).join("");
+    }
+  }
+  o += `<p class="faint small">${r.study.inStudy ? "This token is one of the study's tokens. " : ""}Measured at the ${day(r.day)} daily close. Prices: CoinGecko ${r.coin ? `<a href="https://www.coingecko.com/en/coins/${encodeURIComponent(r.coin.id)}" rel="noopener">${esc(r.coin.id)}</a>` : ""}, fetched ${esc(r.fetchedAt.slice(0, 16).replace("T", " "))} UTC, kept in memory for up to 6 hours and never stored. <a href="https://avoid-sentinel-production.up.railway.app/#/?mint=${encodeURIComponent(r.mint)}" rel="noopener">Full risk brief on AVOID Sentinel →</a></p>`;
+  o += `<details class="receipts" id="life-receipts"><summary>Receipts (${r.receipts.length})</summary><ol>${r.receipts.map((x) => `<li>${esc(x.source)} ${esc(x.endpoint)} · ${esc(x.url)} · fetched ${esc(x.fetchedAt)} · sha256 ${esc(x.bodySha256)}</li>`).join("")}</ol></details>`;
+  o += `</section>`;
+  $("#app").innerHTML = h + o; wireLifeForm();
 };
 
 // Verify runs entirely in the browser (Solana RPC + the products' public APIs); it needs no study data.

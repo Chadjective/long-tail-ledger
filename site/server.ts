@@ -16,6 +16,7 @@
  *   /data/csv/*.csv             derived results as CSV, attribution first
  *   /api/replay                 replay token list and whether live data is configured
  *   /api/replay/<coingecko id>  one token's replay (CoinGecko + AVOID.NET, with receipts)
+ *   /api/life?mint=<address>    where a token is in its life, against the study's record (site/life.ts)
  *   /api/health                 status
  *   everything else             the static site
  */
@@ -33,6 +34,8 @@ import { AvoidClient } from "../engine/src/avoid.js";
 import { loadConfig } from "../engine/src/config.js";
 import { HttpError } from "../engine/src/http.js";
 import { loadPredictions, recordPredictions } from "./recordPrediction.js";
+import { Life } from "./life.js";
+import { collapseRates } from "./prediction.js";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const PUBLIC_DIR = fileURLToPath(new URL("./web/", import.meta.url));
@@ -59,6 +62,16 @@ const replay = apiKey
   ? new Replay(summary.replay, new CoinGecko({ apiKey, baseUrl: config.coingeckoBaseUrl, perMinute: 100 }), new AvoidClient({ baseUrl: config.avoidApiBase }), committedEvents(ROOT, inputs.manifest))
   : null;
 if (replay) setInterval(() => replay.sweep(), 600_000).unref();
+
+// ---- "Where is my token in its life?": two CoinGecko calls per new token, derived figures only. ----
+const life = apiKey
+  ? new Life(new CoinGecko({ apiKey, baseUrl: config.coingeckoBaseUrl, perMinute: 60 }), collapseRates(readFileSync(join(ROOT, "data/training/panel.csv"), "utf8")),
+      { tokens: inputs.lifecycle.tokens as any, medianPeakToCollapse: inputs.lifecycle.daysPeakToCollapse.median ?? 0, collapsedShare: inputs.lifecycle.collapsed.share })
+  : null;
+if (life) setInterval(() => life.sweep(), 600_000).unref();
+/** All visitors together: at most this many new token look-ups an hour, so CoinGecko use stays small. */
+const LIFE_GLOBAL_PER_HOUR = 300;
+let lifeWindow = { start: Date.now(), n: 0 };
 
 // ---- Predictions: committed files, each fingerprinted on Solana once. ----
 const CLUSTER = process.env.SOLANA_CLUSTER || "mainnet-beta";
@@ -118,6 +131,15 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
   if (p === "/api/health") return sendJson(res, 200, { ok: true, asOf: summary.asOf, snapshotFingerprint: summary.method.snapshot.fingerprint, files: summary.method.files, liveData: !!replay });
   if (p === "/api/predictions") return sendJson(res, 200, predictions.map(({ date, sha256, memo, json, signature, explorerUrl, recordedAt, note }) => ({ date, sha256, memo, json, signature, explorerUrl, recordedAt, note })), { "cache-control": "public, max-age=60" });
   if (p === "/api/replay") return sendJson(res, 200, { configured: !!replay, tokens: summary.replay }, { "cache-control": "public, max-age=300" });
+  if (p === "/api/life") {
+    const mint = url.searchParams.get("mint")?.trim() ?? "";
+    if (!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(mint)) return sendJson(res, 400, { error: "Paste a Solana token address." });
+    if (!life) return sendJson(res, 503, { error: "Live data not configured.", configured: false });
+    if (!replayAllowed(clientIp(req), 60)) return sendJson(res, 429, { error: "Too many look-ups this hour. Try again later." });
+    if (Date.now() - lifeWindow.start > 3_600_000) lifeWindow = { start: Date.now(), n: 0 };
+    if (++lifeWindow.n > LIFE_GLOBAL_PER_HOUR) return sendJson(res, 429, { error: "The hourly look-up allowance is used up. Try again later." });
+    return sendJson(res, 200, await life.get(mint), { "cache-control": "public, max-age=3600" });
+  }
   const rp = p.match(/^\/api\/replay\/([a-z0-9-]{1,80})$/);
   if (rp) {
     const id = rp[1]!;

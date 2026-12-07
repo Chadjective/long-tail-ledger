@@ -99,6 +99,28 @@ event-study rows and groups, signal rates, celebrity outcomes, pump.fun
 survival). The raw CoinGecko snapshot is not redistributed, under CoinGecko's
 API terms.
 
+## Where is my token in its life? (`#/life`)
+
+Paste a Solana token address (on the front page or at `#/life/<address>`) and
+see the token's age (days since CoinGecko's first daily price), how far it is
+below its highest daily close, and what stage that puts it in: near its peak,
+sliding, deep below its peak, or collapsed (a close at or below 10% of the
+peak). It then shows:
+
+- what share of the study's tokens had already collapsed by the same age;
+- for tokens not yet collapsed, what happened next to the study's tokens in the
+  same spot (same age band and distance-below-peak band, from
+  `data/training/panel.csv`): how many collapsed within 14 and 30 days. These
+  are the same rates the recorded prediction uses.
+
+It is a record of the past, not a forecast, and not financial advice. Each new
+token costs two CoinGecko calls (`tokens/{token}/info` to find the listed coin,
+then `coins/{id}/market_chart`); only derived figures are returned, kept in
+memory for at most six hours and never written to disk. Tokens CoinGecko lists
+on-chain only get a note instead of a comparison, since the study measured
+listed coins. API: `GET /api/life?mint=<address>` (60 look-ups an hour per
+visitor, 300 an hour in total). Code: `site/life.ts`.
+
 ## Verify (`#/verify`)
 
 "Don't trust our servers." The AVOID.NET family products fingerprint their
@@ -177,6 +199,28 @@ npm run snapshot         # about 5,700 CoinGecko calls, 15 minutes
 npm run study
 npm run survival
 ```
+
+## How we use CoinGecko
+
+The whole study is built from CoinGecko data: which Solana meme tokens exist, their daily prices from first listing to today, and on-chain detail for a deeper sample.
+
+| CoinGecko endpoint | What it gives us |
+|---|---|
+| `/coins/markets?category=solana-meme-coins and pump-fun` | The study's token list: every token CoinGecko listed in those categories on the snapshot day. |
+| `/coins/list?include_platform=true` | Each coin's Solana token address. |
+| `/coins/{id}/market_chart` | Daily prices of every token and of SOL: lifecycle, news study, warning signs, Pump.fun survival, the prediction, replays and "Where is my token in its life?". |
+| `/onchain/networks/solana/tokens/{token}/info` | "Where is my token in its life?": finds the listed coin for a pasted address. Token details for the deeper sample. |
+| `/onchain/networks/solana/tokens/{token}/holders_chart` | Holder-count history for the deeper sample and replays. |
+| `/onchain/networks/solana/tokens/{token}/pools` | Each token's largest pool. |
+| `/onchain/networks/solana/pools/{pool}/liquidity_events` | Liquidity added and removed, where CoinGecko tracks the pool. |
+| `/onchain/networks/solana/tokens/{token}/ohlcv/day` | Replay prices for tokens with no listed-coin chart. |
+| `/key` | Checking the plan's remaining calls while the snapshot is pulled. |
+
+- **Receipts.** Every figure links to the exact CoinGecko request, when it was made and the SHA-256 fingerprint of the response. API keys travel only in request headers, so receipts are safe to show.
+- **Fresh data.** A response is reused for 1 minute to 12 hours depending on how fast that data changes, and never after 24 hours, as CoinGecko's API terms ask.
+- **Nothing raw is published.** Raw CoinGecko responses are never committed to the repository or offered as downloads; only figures calculated from them are.
+
+Data provided by [CoinGecko](https://www.coingecko.com/en/api).
 
 ## Data and attribution
 
