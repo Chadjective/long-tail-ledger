@@ -15,7 +15,8 @@
     "study": "tsx scripts/study.ts",
     "start": "tsx site/server.ts",
     "survival": "tsx scripts/pumpfun-survival.ts",
-    "export-training": "tsx scripts/export-training.ts"
+    "export-training": "tsx scripts/export-training.ts",
+    "prediction": "tsx scripts/prediction.ts"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
@@ -24,6 +25,10 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
+    "@solana/web3.js": "^1.99.0",
     "tsx": "^4.23.15"
+  },
+  "overrides": {
+    "jayson": "^5.1.0"
   }
 }

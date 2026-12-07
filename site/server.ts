@@ -32,6 +32,7 @@ import { CoinGecko } from "../engine/src/coingecko.js";
 import { AvoidClient } from "../engine/src/avoid.js";
 import { loadConfig } from "../engine/src/config.js";
 import { HttpError } from "../engine/src/http.js";
+import { loadPredictions, recordPredictions } from "./recordPrediction.js";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const PUBLIC_DIR = fileURLToPath(new URL("./web/", import.meta.url));
@@ -58,6 +59,14 @@ const replay = apiKey
   ? new Replay(summary.replay, new CoinGecko({ apiKey, baseUrl: config.coingeckoBaseUrl, perMinute: 100 }), new AvoidClient({ baseUrl: config.avoidApiBase }), committedEvents(ROOT, inputs.manifest))
   : null;
 if (replay) setInterval(() => replay.sweep(), 600_000).unref();
+
+// ---- Predictions: committed files, each fingerprinted on Solana once. ----
+const CLUSTER = process.env.SOLANA_CLUSTER || "mainnet-beta";
+const predictions = loadPredictions(ROOT, CLUSTER);
+for (const pr of predictions) data.set(pr.json.slice("/data/".length), asset(readFileSync(join(ROOT, pr.json.slice(1))), TYPES[".json"]!));
+if (process.env.LEDGER_DISABLE_RECORDING !== "1") {
+  void recordPredictions(predictions, { secret: process.env.LEDGER_WALLET_SECRET || null, rpcUrl: process.env.SOLANA_RPC_URL || "https://api.mainnet-beta.solana.com", cluster: CLUSTER });
+}
 
 // ---- A light per-IP limit; nothing here is expensive, it only stops floods. ----
 function limiter(windowMs: number) {
@@ -107,6 +116,7 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
   const p = url.pathname;
 
   if (p === "/api/health") return sendJson(res, 200, { ok: true, asOf: summary.asOf, snapshotFingerprint: summary.method.snapshot.fingerprint, files: summary.method.files, liveData: !!replay });
+  if (p === "/api/predictions") return sendJson(res, 200, predictions.map(({ date, sha256, memo, json, signature, explorerUrl, recordedAt, note }) => ({ date, sha256, memo, json, signature, explorerUrl, recordedAt, note })), { "cache-control": "public, max-age=60" });
   if (p === "/api/replay") return sendJson(res, 200, { configured: !!replay, tokens: summary.replay }, { "cache-control": "public, max-age=300" });
   const rp = p.match(/^\/api\/replay\/([a-z0-9-]{1,80})$/);
   if (rp) {
