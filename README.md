@@ -109,9 +109,10 @@ peak). It then shows:
 
 - what share of the study's tokens had already collapsed by the same age;
 - for tokens not yet collapsed, what happened next to the study's tokens in the
-  same spot (same age band and distance-below-peak band, from
-  `data/training/panel.csv`): how many collapsed within 14 and 30 days. These
-  are the same rates the recorded prediction uses.
+  same spot (same age band and distance-below-peak band): how many collapsed
+  within 14 and 30 days. The rates are read from the latest prediction file
+  (`data/predictions/<date>.json`), so they are exactly the ones recorded on
+  Solana.
 
 It is a record of the past, not a forecast, and not financial advice. Each new
 token costs two CoinGecko calls (`tokens/{token}/info` to find the listed coin,

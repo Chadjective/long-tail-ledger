@@ -63,16 +63,6 @@ const replay = apiKey
   : null;
 if (replay) setInterval(() => replay.sweep(), 600_000).unref();
 
-// ---- "Where is my token in its life?": two CoinGecko calls per new token, derived figures only. ----
-const life = apiKey
-  ? new Life(new CoinGecko({ apiKey, baseUrl: config.coingeckoBaseUrl, perMinute: 60 }), collapseRates(readFileSync(join(ROOT, "data/training/panel.csv"), "utf8")),
-      { tokens: inputs.lifecycle.tokens as any, medianPeakToCollapse: inputs.lifecycle.daysPeakToCollapse.median ?? 0, collapsedShare: inputs.lifecycle.collapsed.share })
-  : null;
-if (life) setInterval(() => life.sweep(), 600_000).unref();
-/** All visitors together: at most this many new token look-ups an hour, so CoinGecko use stays small. */
-const LIFE_GLOBAL_PER_HOUR = 300;
-let lifeWindow = { start: Date.now(), n: 0 };
-
 // ---- Predictions: committed files, each fingerprinted on Solana once. ----
 const CLUSTER = process.env.SOLANA_CLUSTER || "mainnet-beta";
 const predictions = loadPredictions(ROOT, CLUSTER);
@@ -80,6 +70,27 @@ for (const pr of predictions) data.set(pr.json.slice("/data/".length), asset(rea
 if (process.env.LEDGER_DISABLE_RECORDING !== "1") {
   void recordPredictions(predictions, { secret: process.env.LEDGER_WALLET_SECRET || null, rpcUrl: process.env.SOLANA_RPC_URL || "https://api.mainnet-beta.solana.com", cluster: CLUSTER });
 }
+
+/**
+ * The study's collapse rates, as recorded in the latest prediction file (committed and
+ * fingerprinted on Solana). data/training/panel.csv, which they are computed from, is not
+ * committed, so it is used only when present and the prediction file is missing.
+ */
+function lifeRates() {
+  const latest = [...predictions].sort((a, b) => b.date.localeCompare(a.date))[0];
+  if (latest) return JSON.parse(readFileSync(join(ROOT, latest.json.slice(1)), "utf8")).rates;
+  return collapseRates(readFileSync(join(ROOT, "data/training/panel.csv"), "utf8"));
+}
+
+// ---- "Where is my token in its life?": two CoinGecko calls per new token, derived figures only. ----
+const life = apiKey
+  ? new Life(new CoinGecko({ apiKey, baseUrl: config.coingeckoBaseUrl, perMinute: 60 }), lifeRates(),
+      { tokens: inputs.lifecycle.tokens as any, medianPeakToCollapse: inputs.lifecycle.daysPeakToCollapse.median ?? 0, collapsedShare: inputs.lifecycle.collapsed.share })
+  : null;
+if (life) setInterval(() => life.sweep(), 600_000).unref();
+/** All visitors together: at most this many new token look-ups an hour, so CoinGecko use stays small. */
+const LIFE_GLOBAL_PER_HOUR = 300;
+let lifeWindow = { start: Date.now(), n: 0 };
 
 // ---- A light per-IP limit; nothing here is expensive, it only stops floods. ----
 function limiter(windowMs: number) {

@@ -10,9 +10,9 @@
  *   age          days since CoinGecko's first daily price (not the true launch)
  *   from peak    last close against the highest close so far
  *   collapsed    a daily close at or below 10% of the highest close up to that day
- * The record for "tokens like this" is the study's training panel (data/training/panel.csv):
- * the share of not-yet-collapsed tokens in the same age band and distance-below-peak band
- * that collapsed within 14 and 30 days (the same rates the recorded prediction uses).
+ * The record for "tokens like this" is the share of the study's not-yet-collapsed tokens in
+ * the same age band and distance-below-peak band that collapsed within 14 and 30 days: the
+ * rates in the latest recorded prediction file (see lifeRates in server.ts).
  */
 import type { CoinGecko } from "../engine/src/coingecko.js";
 import { HttpError } from "../engine/src/http.js";
