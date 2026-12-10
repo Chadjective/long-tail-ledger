@@ -1,0 +1,28 @@
+# Live check of all four AVOID.NET family products against docs/SUCCESS_CRITERIA.md.
+# Runs after Sentinel's daily scorecard (about 00:40 UTC) and after Repeat Winners' daily
+# list (about 20:15 UTC). A failed check fails the run, and GitHub emails the repository owner.
+# Public URLs and public Solana RPCs only: no secrets are used.
+name: Family check
+on:
+  schedule:
+    - cron: "23 1 * * *"
+    - cron: "47 21 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/family-check.mjs --json family-check.json
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: family-check
+          path: family-check.json
+          retention-days: 30

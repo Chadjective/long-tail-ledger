@@ -16,7 +16,8 @@
     "start": "tsx site/server.ts",
     "survival": "tsx scripts/pumpfun-survival.ts",
     "export-training": "tsx scripts/export-training.ts",
-    "prediction": "tsx scripts/prediction.ts"
+    "prediction": "tsx scripts/prediction.ts",
+    "family-check": "node scripts/family-check.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",

@@ -191,6 +191,14 @@ SHA-256, and writes `data/results/pumpfun-survival.json`. Definitions:
 
 Tests for the site's calculations are in `site/test/` (`npm test`).
 
+## Checks
+
+`npm run family-check` checks all four live products (sites up, daily records on Solana and
+matching, the main features answering, the recording wallet's balance) against written
+success criteria. GitHub runs it twice a day and emails the owner if anything fails; each
+repository also runs its test suite on every push. Criteria and the hands-on checklist:
+[docs/SUCCESS_CRITERIA.md](docs/SUCCESS_CRITERIA.md).
+
 ## Rebuild
 
 ```bash
